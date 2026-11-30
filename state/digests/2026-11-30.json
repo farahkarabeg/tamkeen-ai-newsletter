@@ -1,0 +1,478 @@
+{
+  "id": "2026-11-30",
+  "generated_at_iso": "2026-11-30T19:24:50.824047+00:00",
+  "date_range_label": "30 November 2026",
+  "subtitle": "Monday, 30 November 2026",
+  "editor_note": "Welcome to this edition of our AI digest. This week's stories centre on a growing debate about how fast AI should advance and who should set the rules, alongside notable scientific breakthroughs and fresh questions about security and data protection. As always, we aim to keep you informed on developments that shape education, public services, and the wider region.",
+  "items": [
+    {
+      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "source_name": "The Verge — AI",
+      "published_iso": "2026-11-30T15:10:04+00:00",
+      "summary": "Dario Amodei, the chief executive of AI company Anthropic, has renewed his call for governments to slow down the pace of AI development, even though his own company keeps releasing advanced new models. In a detailed public post, he outlined ideas for laws that would regulate the most powerful 'frontier' AI systems, including what he describes as a 'speed limit' on using AI to help build the next generation of even more capable models. The underlying concern is that the technology may be advancing faster than society's ability to manage its risks safely. This is notable because it comes from an industry leader rather than an outside critic, highlighting the tension between commercial competition and caution. For public-sector bodies, it reflects a wider conversation about how and when governments should step in to set guardrails for AI.",
+      "why_it_matters": "",
+      "relevance": 6
+    },
+    {
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "source_name": "TechCrunch — AI",
+      "published_iso": "2026-11-30T15:59:45+00:00",
+      "summary": "Anthropic has announced that it is delaying the early training of its next AI model by six weeks, a move that aligns with CEO Dario Amodei's public argument for slowing down frontier AI. At the same time, the company has been promoting draft legislation and lobbying for new rules, and a leaked version of a proposed bill has drawn attention. Some critics argue that the company's actions and influence efforts tell a more complicated story than its public message of caution suggests, raising questions about whether such proposals could also serve the company's commercial interests. The episode shows how closely intertwined business strategy, public messaging, and policy advocacy have become in the AI sector. For policymakers, it is a reminder to examine who benefits when private companies help shape the rules that govern their own industry.",
+      "why_it_matters": "",
+      "relevance": 6
+    },
+    {
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "source_name": "MIT Technology Review — AI",
+      "published_iso": "2026-11-30T18:19:07+00:00",
+      "summary": "AI tools have reportedly helped make progress on one of the most important unsolved problems in mathematics, a development discussed at a conference held in the UK's Houses of Parliament. Timothy Gowers, a Cambridge mathematician and winner of the Fields Medal — mathematics' most prestigious award — was among those reflecting on what this means for the field. The breakthrough suggests that AI is beginning to contribute to genuinely difficult intellectual work, not just routine tasks, which raises questions about how researchers and educators will adapt. For education and human-capital institutions, this points to a future where AI becomes a collaborator in research and learning, potentially reshaping how advanced skills are taught and valued. It also prompts careful thought about how to maintain human understanding and verification when machines assist with complex reasoning.",
+      "why_it_matters": "",
+      "relevance": 6
+    },
+    {
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "source_name": "MIT Technology Review — AI",
+      "published_iso": "2026-11-30T16:40:30+00:00",
+      "summary": "This explainer examines concerns that advances in AI and mathematics could eventually weaken the encryption that protects much of the world's digital information. The article reports a rumour that a leading AI lab may have found a mathematical method making it far easier to factor very large numbers — the difficult calculation that underpins many common encryption systems. If such a breakthrough were real, it could in theory allow previously secure data, from financial records to government communications, to be unlocked. While the report is unconfirmed, it underlines why organisations are increasingly thinking about 'future-proof' security methods that would resist more powerful computing. For public-sector bodies handling sensitive information, this is an early signal to monitor developments in data protection and encryption standards.",
+      "why_it_matters": "",
+      "relevance": 6
+    },
+    {
+      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "source_name": "The Verge — AI",
+      "published_iso": "2026-11-30T15:03:11+00:00",
+      "summary": "Nvidia, the world's leading maker of advanced AI chips, says it will strengthen its efforts to prevent banned countries from obtaining its most powerful processors. CEO Jensen Huang announced plans to improve the company's compliance, training, and operational processes, and to create three senior roles: a Chief Compliance Officer, a Chief Security Officer, and a Vice President overseeing global intelligence and national security. The move responds to ongoing government export controls designed to limit access to cutting-edge AI hardware for security reasons. It reflects how central these specialised chips have become to AI development and to international policy and trade tensions. For governments and institutions across the Gulf and beyond, the availability of such hardware is an important factor in building national AI capabilities, making these export rules relevant to long-term planning.",
+      "why_it_matters": "",
+      "relevance": 5
+    }
+  ],
+  "adaptive_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "warning",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "● DRAFT — for Policy & Strategy review",
+            "weight": "Bolder",
+            "wrap": true,
+            "color": "Warning"
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Monday, 30 November 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "Welcome to this edition of our AI digest. This week's stories centre on a growing debate about how fast AI should advance and who should set the rules, alongside notable scientific breakthroughs and fresh questions about security and data protection. As always, we aim to keep you informed on developments that shape education, public services, and the wider region.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. Anthropic’s CEO is still calling for someone to put the brakes on AI](https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Dario Amodei, the chief executive of AI company Anthropic, has renewed his call for governments to slow down the pace of AI development, even though his own company keeps releasing advanced new models. In a detailed public post, he outlined ideas for laws that would regulate the most powerful 'frontier' AI systems, including what he describes as a 'speed limit' on using AI to help build the next generation of even more capable models. The underlying concern is that the technology may be advancing faster than society's ability to manage its risks safely. This is notable because it comes from an industry leader rather than an outside critic, highlighting the tension between commercial competition and caution. For public-sector bodies, it reflects a wider conversation about how and when governments should step in to set guardrails for AI.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 30 Nov 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. Anthropic delays its next AI model as Amodei calls for laws to slow the frontier](https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Anthropic has announced that it is delaying the early training of its next AI model by six weeks, a move that aligns with CEO Dario Amodei's public argument for slowing down frontier AI. At the same time, the company has been promoting draft legislation and lobbying for new rules, and a leaked version of a proposed bill has drawn attention. Some critics argue that the company's actions and influence efforts tell a more complicated story than its public message of caution suggests, raising questions about whether such proposals could also serve the company's commercial interests. The episode shows how closely intertwined business strategy, public messaging, and policy advocacy have become in the AI sector. For policymakers, it is a reminder to examine who benefits when private companies help shape the rules that govern their own industry.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 30 Nov 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. AI has helped crack the No. 1 problem in math. What now?](https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "AI tools have reportedly helped make progress on one of the most important unsolved problems in mathematics, a development discussed at a conference held in the UK's Houses of Parliament. Timothy Gowers, a Cambridge mathematician and winner of the Fields Medal — mathematics' most prestigious award — was among those reflecting on what this means for the field. The breakthrough suggests that AI is beginning to contribute to genuinely difficult intellectual work, not just routine tasks, which raises questions about how researchers and educators will adapt. For education and human-capital institutions, this points to a future where AI becomes a collaborator in research and learning, potentially reshaping how advanced skills are taught and valued. It also prompts careful thought about how to maintain human understanding and verification when machines assist with complex reasoning.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "MIT Technology Review — AI · 30 Nov 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. Here’s what you need to know about AI’s potential threat to encryption](https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "This explainer examines concerns that advances in AI and mathematics could eventually weaken the encryption that protects much of the world's digital information. The article reports a rumour that a leading AI lab may have found a mathematical method making it far easier to factor very large numbers — the difficult calculation that underpins many common encryption systems. If such a breakthrough were real, it could in theory allow previously secure data, from financial records to government communications, to be unlocked. While the report is unconfirmed, it underlines why organisations are increasingly thinking about 'future-proof' security methods that would resist more powerful computing. For public-sector bodies handling sensitive information, this is an early signal to monitor developments in data protection and encryption standards.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "MIT Technology Review — AI · 30 Nov 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. Now Jensen Huang says Nvidia will get tough on AI export controls](https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Nvidia, the world's leading maker of advanced AI chips, says it will strengthen its efforts to prevent banned countries from obtaining its most powerful processors. CEO Jensen Huang announced plans to improve the company's compliance, training, and operational processes, and to create three senior roles: a Chief Compliance Officer, a Chief Security Officer, and a Vice President overseeing global intelligence and national security. The move responds to ongoing government export controls designed to limit access to cutting-edge AI hardware for security reasons. It reflects how central these specialised chips have become to AI development and to international policy and trade tensions. For governments and institutions across the Gulf and beyond, the availability of such hardware is an important factor in building national AI capabilities, making these export rules relevant to long-term planning.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 30 Nov 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "plain_text": "*** DRAFT — for Policy & Strategy review ***\n\nAI Pulse — Weekly AI News Digest\nMonday, 30 November 2026\n============================================================\nWelcome to this edition of our AI digest. This week's stories centre on a growing debate about how fast AI should advance and who should set the rules, alongside notable scientific breakthroughs and fresh questions about security and data protection. As always, we aim to keep you informed on developments that shape education, public services, and the wider region.\n\n1. Anthropic’s CEO is still calling for someone to put the brakes on AI\n   https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown\n   Dario Amodei, the chief executive of AI company Anthropic, has renewed his call for governments to slow down the pace of AI development, even though his own company keeps releasing advanced new models. In a detailed public post, he outlined ideas for laws that would regulate the most powerful 'frontier' AI systems, including what he describes as a 'speed limit' on using AI to help build the next generation of even more capable models. The underlying concern is that the technology may be advancing faster than society's ability to manage its risks safely. This is notable because it comes from an industry leader rather than an outside critic, highlighting the tension between commercial competition and caution. For public-sector bodies, it reflects a wider conversation about how and when governments should step in to set guardrails for AI.\n   (The Verge — AI · 30 Nov 2026)\n\n2. Anthropic delays its next AI model as Amodei calls for laws to slow the frontier\n   https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/\n   Anthropic has announced that it is delaying the early training of its next AI model by six weeks, a move that aligns with CEO Dario Amodei's public argument for slowing down frontier AI. At the same time, the company has been promoting draft legislation and lobbying for new rules, and a leaked version of a proposed bill has drawn attention. Some critics argue that the company's actions and influence efforts tell a more complicated story than its public message of caution suggests, raising questions about whether such proposals could also serve the company's commercial interests. The episode shows how closely intertwined business strategy, public messaging, and policy advocacy have become in the AI sector. For policymakers, it is a reminder to examine who benefits when private companies help shape the rules that govern their own industry.\n   (TechCrunch — AI · 30 Nov 2026)\n\n3. AI has helped crack the No. 1 problem in math. What now?\n   https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/\n   AI tools have reportedly helped make progress on one of the most important unsolved problems in mathematics, a development discussed at a conference held in the UK's Houses of Parliament. Timothy Gowers, a Cambridge mathematician and winner of the Fields Medal — mathematics' most prestigious award — was among those reflecting on what this means for the field. The breakthrough suggests that AI is beginning to contribute to genuinely difficult intellectual work, not just routine tasks, which raises questions about how researchers and educators will adapt. For education and human-capital institutions, this points to a future where AI becomes a collaborator in research and learning, potentially reshaping how advanced skills are taught and valued. It also prompts careful thought about how to maintain human understanding and verification when machines assist with complex reasoning.\n   (MIT Technology Review — AI · 30 Nov 2026)\n\n4. Here’s what you need to know about AI’s potential threat to encryption\n   https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/\n   This explainer examines concerns that advances in AI and mathematics could eventually weaken the encryption that protects much of the world's digital information. The article reports a rumour that a leading AI lab may have found a mathematical method making it far easier to factor very large numbers — the difficult calculation that underpins many common encryption systems. If such a breakthrough were real, it could in theory allow previously secure data, from financial records to government communications, to be unlocked. While the report is unconfirmed, it underlines why organisations are increasingly thinking about 'future-proof' security methods that would resist more powerful computing. For public-sector bodies handling sensitive information, this is an early signal to monitor developments in data protection and encryption standards.\n   (MIT Technology Review — AI · 30 Nov 2026)\n\n5. Now Jensen Huang says Nvidia will get tough on AI export controls\n   https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance\n   Nvidia, the world's leading maker of advanced AI chips, says it will strengthen its efforts to prevent banned countries from obtaining its most powerful processors. CEO Jensen Huang announced plans to improve the company's compliance, training, and operational processes, and to create three senior roles: a Chief Compliance Officer, a Chief Security Officer, and a Vice President overseeing global intelligence and national security. The move responds to ongoing government export controls designed to limit access to cutting-edge AI hardware for security reasons. It reflects how central these specialised chips have become to AI development and to international policy and trade tensions. For governments and institutions across the Gulf and beyond, the availability of such hardware is an important factor in building national AI capabilities, making these export rules relevant to long-term planning.\n   (The Verge — AI · 30 Nov 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy.",
+  "broadcast_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Monday, 30 November 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "Welcome to this edition of our AI digest. This week's stories centre on a growing debate about how fast AI should advance and who should set the rules, alongside notable scientific breakthroughs and fresh questions about security and data protection. As always, we aim to keep you informed on developments that shape education, public services, and the wider region.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. Anthropic’s CEO is still calling for someone to put the brakes on AI](https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Dario Amodei, the chief executive of AI company Anthropic, has renewed his call for governments to slow down the pace of AI development, even though his own company keeps releasing advanced new models. In a detailed public post, he outlined ideas for laws that would regulate the most powerful 'frontier' AI systems, including what he describes as a 'speed limit' on using AI to help build the next generation of even more capable models. The underlying concern is that the technology may be advancing faster than society's ability to manage its risks safely. This is notable because it comes from an industry leader rather than an outside critic, highlighting the tension between commercial competition and caution. For public-sector bodies, it reflects a wider conversation about how and when governments should step in to set guardrails for AI.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 30 Nov 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. Anthropic delays its next AI model as Amodei calls for laws to slow the frontier](https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Anthropic has announced that it is delaying the early training of its next AI model by six weeks, a move that aligns with CEO Dario Amodei's public argument for slowing down frontier AI. At the same time, the company has been promoting draft legislation and lobbying for new rules, and a leaked version of a proposed bill has drawn attention. Some critics argue that the company's actions and influence efforts tell a more complicated story than its public message of caution suggests, raising questions about whether such proposals could also serve the company's commercial interests. The episode shows how closely intertwined business strategy, public messaging, and policy advocacy have become in the AI sector. For policymakers, it is a reminder to examine who benefits when private companies help shape the rules that govern their own industry.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 30 Nov 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. AI has helped crack the No. 1 problem in math. What now?](https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "AI tools have reportedly helped make progress on one of the most important unsolved problems in mathematics, a development discussed at a conference held in the UK's Houses of Parliament. Timothy Gowers, a Cambridge mathematician and winner of the Fields Medal — mathematics' most prestigious award — was among those reflecting on what this means for the field. The breakthrough suggests that AI is beginning to contribute to genuinely difficult intellectual work, not just routine tasks, which raises questions about how researchers and educators will adapt. For education and human-capital institutions, this points to a future where AI becomes a collaborator in research and learning, potentially reshaping how advanced skills are taught and valued. It also prompts careful thought about how to maintain human understanding and verification when machines assist with complex reasoning.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "MIT Technology Review — AI · 30 Nov 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. Here’s what you need to know about AI’s potential threat to encryption](https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "This explainer examines concerns that advances in AI and mathematics could eventually weaken the encryption that protects much of the world's digital information. The article reports a rumour that a leading AI lab may have found a mathematical method making it far easier to factor very large numbers — the difficult calculation that underpins many common encryption systems. If such a breakthrough were real, it could in theory allow previously secure data, from financial records to government communications, to be unlocked. While the report is unconfirmed, it underlines why organisations are increasingly thinking about 'future-proof' security methods that would resist more powerful computing. For public-sector bodies handling sensitive information, this is an early signal to monitor developments in data protection and encryption standards.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "MIT Technology Review — AI · 30 Nov 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. Now Jensen Huang says Nvidia will get tough on AI export controls](https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Nvidia, the world's leading maker of advanced AI chips, says it will strengthen its efforts to prevent banned countries from obtaining its most powerful processors. CEO Jensen Huang announced plans to improve the company's compliance, training, and operational processes, and to create three senior roles: a Chief Compliance Officer, a Chief Security Officer, and a Vice President overseeing global intelligence and national security. The move responds to ongoing government export controls designed to limit access to cutting-edge AI hardware for security reasons. It reflects how central these specialised chips have become to AI development and to international policy and trade tensions. For governments and institutions across the Gulf and beyond, the availability of such hardware is an important factor in building national AI capabilities, making these export rules relevant to long-term planning.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 30 Nov 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "broadcast_text": "AI Pulse — Weekly AI News Digest\nMonday, 30 November 2026\n============================================================\nWelcome to this edition of our AI digest. This week's stories centre on a growing debate about how fast AI should advance and who should set the rules, alongside notable scientific breakthroughs and fresh questions about security and data protection. As always, we aim to keep you informed on developments that shape education, public services, and the wider region.\n\n1. Anthropic’s CEO is still calling for someone to put the brakes on AI\n   https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown\n   Dario Amodei, the chief executive of AI company Anthropic, has renewed his call for governments to slow down the pace of AI development, even though his own company keeps releasing advanced new models. In a detailed public post, he outlined ideas for laws that would regulate the most powerful 'frontier' AI systems, including what he describes as a 'speed limit' on using AI to help build the next generation of even more capable models. The underlying concern is that the technology may be advancing faster than society's ability to manage its risks safely. This is notable because it comes from an industry leader rather than an outside critic, highlighting the tension between commercial competition and caution. For public-sector bodies, it reflects a wider conversation about how and when governments should step in to set guardrails for AI.\n   (The Verge — AI · 30 Nov 2026)\n\n2. Anthropic delays its next AI model as Amodei calls for laws to slow the frontier\n   https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/\n   Anthropic has announced that it is delaying the early training of its next AI model by six weeks, a move that aligns with CEO Dario Amodei's public argument for slowing down frontier AI. At the same time, the company has been promoting draft legislation and lobbying for new rules, and a leaked version of a proposed bill has drawn attention. Some critics argue that the company's actions and influence efforts tell a more complicated story than its public message of caution suggests, raising questions about whether such proposals could also serve the company's commercial interests. The episode shows how closely intertwined business strategy, public messaging, and policy advocacy have become in the AI sector. For policymakers, it is a reminder to examine who benefits when private companies help shape the rules that govern their own industry.\n   (TechCrunch — AI · 30 Nov 2026)\n\n3. AI has helped crack the No. 1 problem in math. What now?\n   https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/\n   AI tools have reportedly helped make progress on one of the most important unsolved problems in mathematics, a development discussed at a conference held in the UK's Houses of Parliament. Timothy Gowers, a Cambridge mathematician and winner of the Fields Medal — mathematics' most prestigious award — was among those reflecting on what this means for the field. The breakthrough suggests that AI is beginning to contribute to genuinely difficult intellectual work, not just routine tasks, which raises questions about how researchers and educators will adapt. For education and human-capital institutions, this points to a future where AI becomes a collaborator in research and learning, potentially reshaping how advanced skills are taught and valued. It also prompts careful thought about how to maintain human understanding and verification when machines assist with complex reasoning.\n   (MIT Technology Review — AI · 30 Nov 2026)\n\n4. Here’s what you need to know about AI’s potential threat to encryption\n   https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/\n   This explainer examines concerns that advances in AI and mathematics could eventually weaken the encryption that protects much of the world's digital information. The article reports a rumour that a leading AI lab may have found a mathematical method making it far easier to factor very large numbers — the difficult calculation that underpins many common encryption systems. If such a breakthrough were real, it could in theory allow previously secure data, from financial records to government communications, to be unlocked. While the report is unconfirmed, it underlines why organisations are increasingly thinking about 'future-proof' security methods that would resist more powerful computing. For public-sector bodies handling sensitive information, this is an early signal to monitor developments in data protection and encryption standards.\n   (MIT Technology Review — AI · 30 Nov 2026)\n\n5. Now Jensen Huang says Nvidia will get tough on AI export controls\n   https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance\n   Nvidia, the world's leading maker of advanced AI chips, says it will strengthen its efforts to prevent banned countries from obtaining its most powerful processors. CEO Jensen Huang announced plans to improve the company's compliance, training, and operational processes, and to create three senior roles: a Chief Compliance Officer, a Chief Security Officer, and a Vice President overseeing global intelligence and national security. The move responds to ongoing government export controls designed to limit access to cutting-edge AI hardware for security reasons. It reflects how central these specialised chips have become to AI development and to international policy and trade tensions. For governments and institutions across the Gulf and beyond, the availability of such hardware is an important factor in building national AI capabilities, making these export rules relevant to long-term planning.\n   (The Verge — AI · 30 Nov 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy."
+}
