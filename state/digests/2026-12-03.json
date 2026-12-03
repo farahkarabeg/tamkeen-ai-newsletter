@@ -1,0 +1,478 @@
+{
+  "id": "2026-12-03",
+  "generated_at_iso": "2026-12-03T07:38:18.485802+00:00",
+  "date_range_label": "3 December 2026",
+  "subtitle": "Thursday, 3 December 2026",
+  "editor_note": "Welcome to this edition of our AI digest. This issue looks at how businesses are adopting advanced AI systems and the roles people still play in that work, alongside new model releases from major technology firms and a notable political debate in the United States about how AI should be governed. Together these stories highlight a recurring theme for our mandate: as AI capabilities grow, human skills, oversight, and sound policy remain central.",
+  "items": [
+    {
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source_name": "OpenAI",
+      "published_iso": "2026-12-02T20:00:00+00:00",
+      "summary": "OpenAI's economic research team published an analysis of how businesses are using its most advanced 'reasoning' models — the kind designed to work through complex, multi-step problems. The report finds that demand for these capabilities is growing and that usage differs significantly depending on the job role and the type of task involved. Some functions, such as technical analysis and research-heavy work, draw on these models more intensively than routine administrative tasks. This matters because it offers early evidence of where AI is adding the most value in real workplaces, which can inform how organisations plan training and workforce development. For institutions focused on human capital, understanding which roles are changing — and how — is a practical starting point for deciding where to invest in new skills.",
+      "why_it_matters": "",
+      "relevance": 6
+    },
+    {
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "source_name": "The Verge — AI",
+      "published_iso": "2026-12-02T19:01:43+00:00",
+      "summary": "Google announced Gemini 4 Live, an updated version of its voice-based AI assistant that the company says responds about three times faster than the previous version, making conversations feel more natural. The update also introduces a 'proactive video' feature for developers, which lets the AI watch a live camera feed or a user's screen and offer comments or help without being prompted each time. In practice, this means an assistant that can see what you are doing and speak up on its own, rather than only answering direct questions. Faster, more conversational AI tools like this are increasingly being built into everyday devices and apps. For training and public-service contexts, such technology could eventually support real-time guidance, though it also raises familiar questions about privacy when cameras and screens are continuously monitored.",
+      "why_it_matters": "",
+      "relevance": 6
+    },
+    {
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "source_name": "TechCrunch — AI",
+      "published_iso": "2026-12-02T20:46:53+00:00",
+      "summary": "US Senator Bernie Sanders described artificial intelligence as a 'national emergency' and urged Congress to act to prevent what he called a potential 'catastrophe for humanity.' His remarks came as AI was a major topic on Capitol Hill, with Nvidia chief executive Jensen Huang testifying before lawmakers around the same time. Sanders' concerns centre on the economic and social impact of rapid AI adoption, including effects on jobs and the concentration of power among a few large companies. The statement reflects a broader debate among policymakers about whether, and how, governments should regulate AI. For public-sector readers, it is a reminder that AI governance is becoming a mainstream political issue, and that different countries are weighing regulation, economic opportunity, and public interest in different ways.",
+      "why_it_matters": "",
+      "relevance": 6
+    },
+    {
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "source_name": "TechCrunch — AI",
+      "published_iso": "2026-12-02T17:02:00+00:00",
+      "summary": "Tariq Shaukat, chief executive of the software quality company Sonar, argued that even as AI increasingly writes computer code, human workers remain essential to the process. He described so-called 'AI software factories' — where AI agents generate large amounts of software — but stressed that people are still needed to give these tools the right information, context, and oversight to ensure the results are correct and safe. In his view, this human role will remain important for the foreseeable future rather than disappearing quickly. The message offers a measured counterpoint to claims that AI will fully replace skilled technical workers. For workforce planning, it underlines a recurring pattern: AI often shifts and reshapes jobs toward supervision, judgement, and quality control rather than eliminating the need for human expertise.",
+      "why_it_matters": "",
+      "relevance": 5
+    },
+    {
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "source_name": "TechCrunch — AI",
+      "published_iso": "2026-12-01T17:45:00+00:00",
+      "summary": "Amazon's cloud division, AWS, released its first internally developed 'open-weight' AI model, called Ergo, meaning the underlying model can be downloaded and run by organisations on their own systems rather than only through a company's service. A key selling point is data protection: by running the model themselves, businesses can avoid sending their prompts and sensitive information to outside AI providers. Amazon is also positioning Ergo as a US-based alternative to prominent open models developed in China, reflecting growing attention to where AI technology originates. For organisations handling confidential or regulated data, open-weight models offer more control over privacy and security. This trend is relevant to government and public-sector bodies that may prefer to keep data in-house while still benefiting from AI capabilities.",
+      "why_it_matters": "",
+      "relevance": 5
+    }
+  ],
+  "adaptive_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "warning",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "● DRAFT — for Policy & Strategy review",
+            "weight": "Bolder",
+            "wrap": true,
+            "color": "Warning"
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Thursday, 3 December 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "Welcome to this edition of our AI digest. This issue looks at how businesses are adopting advanced AI systems and the roles people still play in that work, alongside new model releases from major technology firms and a notable political debate in the United States about how AI should be governed. Together these stories highlight a recurring theme for our mandate: as AI capabilities grow, human skills, oversight, and sound policy remain central.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. The demand for frontier intelligence](https://openai.com/index/the-demand-for-frontier-intelligence)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI's economic research team published an analysis of how businesses are using its most advanced 'reasoning' models — the kind designed to work through complex, multi-step problems. The report finds that demand for these capabilities is growing and that usage differs significantly depending on the job role and the type of task involved. Some functions, such as technical analysis and research-heavy work, draw on these models more intensively than routine administrative tasks. This matters because it offers early evidence of where AI is adding the most value in real workplaces, which can inform how organisations plan training and workforce development. For institutions focused on human capital, understanding which roles are changing — and how — is a practical starting point for deciding where to invest in new skills.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 03 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. Google says its new Gemini 4 voice model is faster — and can speak before you do](https://www.theverge.com/tech/1048977/google-gemini-4-live-launch)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Google announced Gemini 4 Live, an updated version of its voice-based AI assistant that the company says responds about three times faster than the previous version, making conversations feel more natural. The update also introduces a 'proactive video' feature for developers, which lets the AI watch a live camera feed or a user's screen and offer comments or help without being prompted each time. In practice, this means an assistant that can see what you are doing and speak up on its own, rather than only answering direct questions. Faster, more conversational AI tools like this are increasingly being built into everyday devices and apps. For training and public-service contexts, such technology could eventually support real-time guidance, though it also raises familiar questions about privacy when cameras and screens are continuously monitored.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 02 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "US Senator Bernie Sanders described artificial intelligence as a 'national emergency' and urged Congress to act to prevent what he called a potential 'catastrophe for humanity.' His remarks came as AI was a major topic on Capitol Hill, with Nvidia chief executive Jensen Huang testifying before lawmakers around the same time. Sanders' concerns centre on the economic and social impact of rapid AI adoption, including effects on jobs and the concentration of power among a few large companies. The statement reflects a broader debate among policymakers about whether, and how, governments should regulate AI. For public-sector readers, it is a reminder that AI governance is becoming a mainstream political issue, and that different countries are weighing regulation, economic opportunity, and public interest in different ways.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 03 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. AI software factories still need human help, says Sonar CEO Tariq Shaukat](https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Tariq Shaukat, chief executive of the software quality company Sonar, argued that even as AI increasingly writes computer code, human workers remain essential to the process. He described so-called 'AI software factories' — where AI agents generate large amounts of software — but stressed that people are still needed to give these tools the right information, context, and oversight to ensure the results are correct and safe. In his view, this human role will remain important for the foreseeable future rather than disappearing quickly. The message offers a measured counterpoint to claims that AI will fully replace skilled technical workers. For workforce planning, it underlines a recurring pattern: AI often shifts and reshapes jobs toward supervision, judgement, and quality control rather than eliminating the need for human expertise.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 02 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Amazon's cloud division, AWS, released its first internally developed 'open-weight' AI model, called Ergo, meaning the underlying model can be downloaded and run by organisations on their own systems rather than only through a company's service. A key selling point is data protection: by running the model themselves, businesses can avoid sending their prompts and sensitive information to outside AI providers. Amazon is also positioning Ergo as a US-based alternative to prominent open models developed in China, reflecting growing attention to where AI technology originates. For organisations handling confidential or regulated data, open-weight models offer more control over privacy and security. This trend is relevant to government and public-sector bodies that may prefer to keep data in-house while still benefiting from AI capabilities.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 01 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "plain_text": "*** DRAFT — for Policy & Strategy review ***\n\nAI Pulse — Weekly AI News Digest\nThursday, 3 December 2026\n============================================================\nWelcome to this edition of our AI digest. This issue looks at how businesses are adopting advanced AI systems and the roles people still play in that work, alongside new model releases from major technology firms and a notable political debate in the United States about how AI should be governed. Together these stories highlight a recurring theme for our mandate: as AI capabilities grow, human skills, oversight, and sound policy remain central.\n\n1. The demand for frontier intelligence\n   https://openai.com/index/the-demand-for-frontier-intelligence\n   OpenAI's economic research team published an analysis of how businesses are using its most advanced 'reasoning' models — the kind designed to work through complex, multi-step problems. The report finds that demand for these capabilities is growing and that usage differs significantly depending on the job role and the type of task involved. Some functions, such as technical analysis and research-heavy work, draw on these models more intensively than routine administrative tasks. This matters because it offers early evidence of where AI is adding the most value in real workplaces, which can inform how organisations plan training and workforce development. For institutions focused on human capital, understanding which roles are changing — and how — is a practical starting point for deciding where to invest in new skills.\n   (OpenAI · 03 Dec 2026)\n\n2. Google says its new Gemini 4 voice model is faster — and can speak before you do\n   https://www.theverge.com/tech/1048977/google-gemini-4-live-launch\n   Google announced Gemini 4 Live, an updated version of its voice-based AI assistant that the company says responds about three times faster than the previous version, making conversations feel more natural. The update also introduces a 'proactive video' feature for developers, which lets the AI watch a live camera feed or a user's screen and offer comments or help without being prompted each time. In practice, this means an assistant that can see what you are doing and speak up on its own, rather than only answering direct questions. Faster, more conversational AI tools like this are increasingly being built into everyday devices and apps. For training and public-service contexts, such technology could eventually support real-time guidance, though it also raises familiar questions about privacy when cameras and screens are continuously monitored.\n   (The Verge — AI · 02 Dec 2026)\n\n3. Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’\n   https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/\n   US Senator Bernie Sanders described artificial intelligence as a 'national emergency' and urged Congress to act to prevent what he called a potential 'catastrophe for humanity.' His remarks came as AI was a major topic on Capitol Hill, with Nvidia chief executive Jensen Huang testifying before lawmakers around the same time. Sanders' concerns centre on the economic and social impact of rapid AI adoption, including effects on jobs and the concentration of power among a few large companies. The statement reflects a broader debate among policymakers about whether, and how, governments should regulate AI. For public-sector readers, it is a reminder that AI governance is becoming a mainstream political issue, and that different countries are weighing regulation, economic opportunity, and public interest in different ways.\n   (TechCrunch — AI · 03 Dec 2026)\n\n4. AI software factories still need human help, says Sonar CEO Tariq Shaukat\n   https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/\n   Tariq Shaukat, chief executive of the software quality company Sonar, argued that even as AI increasingly writes computer code, human workers remain essential to the process. He described so-called 'AI software factories' — where AI agents generate large amounts of software — but stressed that people are still needed to give these tools the right information, context, and oversight to ensure the results are correct and safe. In his view, this human role will remain important for the foreseeable future rather than disappearing quickly. The message offers a measured counterpoint to claims that AI will fully replace skilled technical workers. For workforce planning, it underlines a recurring pattern: AI often shifts and reshapes jobs toward supervision, judgement, and quality control rather than eliminating the need for human expertise.\n   (TechCrunch — AI · 02 Dec 2026)\n\n5. Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’\n   https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/\n   Amazon's cloud division, AWS, released its first internally developed 'open-weight' AI model, called Ergo, meaning the underlying model can be downloaded and run by organisations on their own systems rather than only through a company's service. A key selling point is data protection: by running the model themselves, businesses can avoid sending their prompts and sensitive information to outside AI providers. Amazon is also positioning Ergo as a US-based alternative to prominent open models developed in China, reflecting growing attention to where AI technology originates. For organisations handling confidential or regulated data, open-weight models offer more control over privacy and security. This trend is relevant to government and public-sector bodies that may prefer to keep data in-house while still benefiting from AI capabilities.\n   (TechCrunch — AI · 01 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy.",
+  "broadcast_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Thursday, 3 December 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "Welcome to this edition of our AI digest. This issue looks at how businesses are adopting advanced AI systems and the roles people still play in that work, alongside new model releases from major technology firms and a notable political debate in the United States about how AI should be governed. Together these stories highlight a recurring theme for our mandate: as AI capabilities grow, human skills, oversight, and sound policy remain central.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. The demand for frontier intelligence](https://openai.com/index/the-demand-for-frontier-intelligence)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI's economic research team published an analysis of how businesses are using its most advanced 'reasoning' models — the kind designed to work through complex, multi-step problems. The report finds that demand for these capabilities is growing and that usage differs significantly depending on the job role and the type of task involved. Some functions, such as technical analysis and research-heavy work, draw on these models more intensively than routine administrative tasks. This matters because it offers early evidence of where AI is adding the most value in real workplaces, which can inform how organisations plan training and workforce development. For institutions focused on human capital, understanding which roles are changing — and how — is a practical starting point for deciding where to invest in new skills.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 03 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. Google says its new Gemini 4 voice model is faster — and can speak before you do](https://www.theverge.com/tech/1048977/google-gemini-4-live-launch)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Google announced Gemini 4 Live, an updated version of its voice-based AI assistant that the company says responds about three times faster than the previous version, making conversations feel more natural. The update also introduces a 'proactive video' feature for developers, which lets the AI watch a live camera feed or a user's screen and offer comments or help without being prompted each time. In practice, this means an assistant that can see what you are doing and speak up on its own, rather than only answering direct questions. Faster, more conversational AI tools like this are increasingly being built into everyday devices and apps. For training and public-service contexts, such technology could eventually support real-time guidance, though it also raises familiar questions about privacy when cameras and screens are continuously monitored.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 02 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’](https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "US Senator Bernie Sanders described artificial intelligence as a 'national emergency' and urged Congress to act to prevent what he called a potential 'catastrophe for humanity.' His remarks came as AI was a major topic on Capitol Hill, with Nvidia chief executive Jensen Huang testifying before lawmakers around the same time. Sanders' concerns centre on the economic and social impact of rapid AI adoption, including effects on jobs and the concentration of power among a few large companies. The statement reflects a broader debate among policymakers about whether, and how, governments should regulate AI. For public-sector readers, it is a reminder that AI governance is becoming a mainstream political issue, and that different countries are weighing regulation, economic opportunity, and public interest in different ways.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 03 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. AI software factories still need human help, says Sonar CEO Tariq Shaukat](https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Tariq Shaukat, chief executive of the software quality company Sonar, argued that even as AI increasingly writes computer code, human workers remain essential to the process. He described so-called 'AI software factories' — where AI agents generate large amounts of software — but stressed that people are still needed to give these tools the right information, context, and oversight to ensure the results are correct and safe. In his view, this human role will remain important for the foreseeable future rather than disappearing quickly. The message offers a measured counterpoint to claims that AI will fully replace skilled technical workers. For workforce planning, it underlines a recurring pattern: AI often shifts and reshapes jobs toward supervision, judgement, and quality control rather than eliminating the need for human expertise.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 02 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Amazon's cloud division, AWS, released its first internally developed 'open-weight' AI model, called Ergo, meaning the underlying model can be downloaded and run by organisations on their own systems rather than only through a company's service. A key selling point is data protection: by running the model themselves, businesses can avoid sending their prompts and sensitive information to outside AI providers. Amazon is also positioning Ergo as a US-based alternative to prominent open models developed in China, reflecting growing attention to where AI technology originates. For organisations handling confidential or regulated data, open-weight models offer more control over privacy and security. This trend is relevant to government and public-sector bodies that may prefer to keep data in-house while still benefiting from AI capabilities.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 01 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "broadcast_text": "AI Pulse — Weekly AI News Digest\nThursday, 3 December 2026\n============================================================\nWelcome to this edition of our AI digest. This issue looks at how businesses are adopting advanced AI systems and the roles people still play in that work, alongside new model releases from major technology firms and a notable political debate in the United States about how AI should be governed. Together these stories highlight a recurring theme for our mandate: as AI capabilities grow, human skills, oversight, and sound policy remain central.\n\n1. The demand for frontier intelligence\n   https://openai.com/index/the-demand-for-frontier-intelligence\n   OpenAI's economic research team published an analysis of how businesses are using its most advanced 'reasoning' models — the kind designed to work through complex, multi-step problems. The report finds that demand for these capabilities is growing and that usage differs significantly depending on the job role and the type of task involved. Some functions, such as technical analysis and research-heavy work, draw on these models more intensively than routine administrative tasks. This matters because it offers early evidence of where AI is adding the most value in real workplaces, which can inform how organisations plan training and workforce development. For institutions focused on human capital, understanding which roles are changing — and how — is a practical starting point for deciding where to invest in new skills.\n   (OpenAI · 03 Dec 2026)\n\n2. Google says its new Gemini 4 voice model is faster — and can speak before you do\n   https://www.theverge.com/tech/1048977/google-gemini-4-live-launch\n   Google announced Gemini 4 Live, an updated version of its voice-based AI assistant that the company says responds about three times faster than the previous version, making conversations feel more natural. The update also introduces a 'proactive video' feature for developers, which lets the AI watch a live camera feed or a user's screen and offer comments or help without being prompted each time. In practice, this means an assistant that can see what you are doing and speak up on its own, rather than only answering direct questions. Faster, more conversational AI tools like this are increasingly being built into everyday devices and apps. For training and public-service contexts, such technology could eventually support real-time guidance, though it also raises familiar questions about privacy when cameras and screens are continuously monitored.\n   (The Verge — AI · 02 Dec 2026)\n\n3. Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’\n   https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/\n   US Senator Bernie Sanders described artificial intelligence as a 'national emergency' and urged Congress to act to prevent what he called a potential 'catastrophe for humanity.' His remarks came as AI was a major topic on Capitol Hill, with Nvidia chief executive Jensen Huang testifying before lawmakers around the same time. Sanders' concerns centre on the economic and social impact of rapid AI adoption, including effects on jobs and the concentration of power among a few large companies. The statement reflects a broader debate among policymakers about whether, and how, governments should regulate AI. For public-sector readers, it is a reminder that AI governance is becoming a mainstream political issue, and that different countries are weighing regulation, economic opportunity, and public interest in different ways.\n   (TechCrunch — AI · 03 Dec 2026)\n\n4. AI software factories still need human help, says Sonar CEO Tariq Shaukat\n   https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/\n   Tariq Shaukat, chief executive of the software quality company Sonar, argued that even as AI increasingly writes computer code, human workers remain essential to the process. He described so-called 'AI software factories' — where AI agents generate large amounts of software — but stressed that people are still needed to give these tools the right information, context, and oversight to ensure the results are correct and safe. In his view, this human role will remain important for the foreseeable future rather than disappearing quickly. The message offers a measured counterpoint to claims that AI will fully replace skilled technical workers. For workforce planning, it underlines a recurring pattern: AI often shifts and reshapes jobs toward supervision, judgement, and quality control rather than eliminating the need for human expertise.\n   (TechCrunch — AI · 02 Dec 2026)\n\n5. Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’\n   https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/\n   Amazon's cloud division, AWS, released its first internally developed 'open-weight' AI model, called Ergo, meaning the underlying model can be downloaded and run by organisations on their own systems rather than only through a company's service. A key selling point is data protection: by running the model themselves, businesses can avoid sending their prompts and sensitive information to outside AI providers. Amazon is also positioning Ergo as a US-based alternative to prominent open models developed in China, reflecting growing attention to where AI technology originates. For organisations handling confidential or regulated data, open-weight models offer more control over privacy and security. This trend is relevant to government and public-sector bodies that may prefer to keep data in-house while still benefiting from AI capabilities.\n   (TechCrunch — AI · 01 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy."
+}
