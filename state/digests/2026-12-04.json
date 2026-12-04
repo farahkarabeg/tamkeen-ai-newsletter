@@ -1,0 +1,478 @@
+{
+  "id": "2026-12-04",
+  "generated_at_iso": "2026-12-04T14:58:14.631635+00:00",
+  "date_range_label": "4 December 2026",
+  "subtitle": "Friday, 4 December 2026",
+  "editor_note": "This edition focuses on a theme that sits close to Tamkeen's mandate: how organisations and governments can put AI to work responsibly. From practical questions about when to let machines act on their own and when to keep a person in charge, to deeper reflections on human accountability and the technical work of keeping systems safe, these stories offer useful context for public-sector teams thinking about adoption. We close with a look at how major technology firms are preparing today's digital infrastructure for tomorrow's security challenges.",
+  "items": [
+    {
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "source_name": "MIT Technology Review — AI",
+      "published_iso": "2026-12-03T14:00:00+00:00",
+      "summary": "This article argues that as organisations roll out AI across many tasks and teams, good governance needs to be designed in from the start rather than added later. It draws on a design principle — that the best systems work smoothly without forcing people to struggle with confusing controls — and applies it to how AI oversight should function at scale. The point is that rules, checks and accountability should be built into the 'blueprint' of an AI deployment, so that staff can use the tools easily while risks are still managed in the background. For a public-sector institution, this is a reminder that planning governance early is more effective than trying to retrofit controls onto systems already in wide use. It is notable because it reframes AI governance as a design challenge, not just a compliance exercise.",
+      "why_it_matters": "",
+      "relevance": 7
+    },
+    {
+      "title": "Building for two complementary modes of AI work",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "source_name": "MIT Technology Review — AI",
+      "published_iso": "2026-12-03T14:00:00+00:00",
+      "summary": "This piece looks at a practical question many organisations now face: when should an AI system simply assist a human, and when should it be allowed to act on its own? The authors suggest a simple test — ask whether having a person involved would actually improve the result before granting the AI more independence. They cite a forecast from the research firm Gartner that AI could handle 80% of common customer-service issues by 2029, showing why this question is becoming urgent for many employers. The article frames two complementary modes of work: AI as a helper under human direction, and AI operating more autonomously for routine, lower-risk tasks. For workforce planning, this matters because it helps managers decide which jobs change, which stay human-led, and where staff should focus their skills.",
+      "why_it_matters": "",
+      "relevance": 7
+    },
+    {
+      "title": "A philosopher’s take on AI: Responsibility must rest in human hands",
+      "url": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/",
+      "source_name": "Microsoft AI",
+      "published_iso": "2026-12-03T18:08:41+00:00",
+      "summary": "In this feature, a philosopher makes the case that moral and legal responsibility for AI decisions must always remain with people, not machines. The core argument is that AI tools can support and inform human judgement, but they cannot be held accountable the way a person or an organisation can, so humans must stay answerable for the outcomes. This perspective pushes back against the idea of treating AI as an independent decision-maker, especially in areas that affect people's lives and rights. For government bodies, the message is clear and practical: clear lines of human accountability should accompany any use of AI in public services. The article is notable for bringing an ethical, people-centred lens to debates that are often dominated by technical detail.",
+      "why_it_matters": "",
+      "relevance": 6
+    },
+    {
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "source_name": "OpenAI",
+      "published_iso": "2026-12-03T12:00:00+00:00",
+      "summary": "OpenAI published an explanation of how it tries to measure whether its AI systems behave as intended — an idea known as 'alignment.' The company describes three main methods: fixed tests that check behaviour against set standards, ongoing monitoring during both training and real-world use, and deliberate attempts to probe the system for weaknesses, known as adversarial auditing. Importantly, the piece is candid about the limits of each approach, acknowledging that no single method can fully guarantee a model is safe or trustworthy. This kind of transparency helps non-specialists understand that measuring AI safety is a continuous and imperfect process rather than a one-time stamp of approval. For organisations evaluating AI tools, it underlines the importance of asking vendors how safety is tested and what those tests can and cannot confirm.",
+      "why_it_matters": "",
+      "relevance": 5
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "source_name": "OpenAI",
+      "published_iso": "2026-12-02T08:00:00+00:00",
+      "summary": "A group of major technology companies — including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle — issued a joint statement supporting a faster shift to new 'post-quantum' encryption standards developed by the U.S. National Institute of Standards and Technology (NIST). The concern is that future quantum computers could eventually break much of the encryption that protects today's data and communications, so systems need to be upgraded before that becomes possible. By aligning behind common standards, these firms aim to make the transition smoother and more consistent across the digital infrastructure many organisations rely on. While this is a technical and forward-looking issue, it matters to any institution that stores sensitive information, as encryption changes will eventually ripple through government and business systems. It is notable as a rare show of industry-wide agreement on a long-term security priority.",
+      "why_it_matters": "",
+      "relevance": 5
+    }
+  ],
+  "adaptive_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "warning",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "● DRAFT — for Policy & Strategy review",
+            "weight": "Bolder",
+            "wrap": true,
+            "color": "Warning"
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Friday, 4 December 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "This edition focuses on a theme that sits close to Tamkeen's mandate: how organisations and governments can put AI to work responsibly. From practical questions about when to let machines act on their own and when to keep a person in charge, to deeper reflections on human accountability and the technical work of keeping systems safe, these stories offer useful context for public-sector teams thinking about adoption. We close with a look at how major technology firms are preparing today's digital infrastructure for tomorrow's security challenges.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. Rethinking governance for AI at scale](https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "This article argues that as organisations roll out AI across many tasks and teams, good governance needs to be designed in from the start rather than added later. It draws on a design principle — that the best systems work smoothly without forcing people to struggle with confusing controls — and applies it to how AI oversight should function at scale. The point is that rules, checks and accountability should be built into the 'blueprint' of an AI deployment, so that staff can use the tools easily while risks are still managed in the background. For a public-sector institution, this is a reminder that planning governance early is more effective than trying to retrofit controls onto systems already in wide use. It is notable because it reframes AI governance as a design challenge, not just a compliance exercise.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "MIT Technology Review — AI · 03 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. Building for two complementary modes of AI work](https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "This piece looks at a practical question many organisations now face: when should an AI system simply assist a human, and when should it be allowed to act on its own? The authors suggest a simple test — ask whether having a person involved would actually improve the result before granting the AI more independence. They cite a forecast from the research firm Gartner that AI could handle 80% of common customer-service issues by 2029, showing why this question is becoming urgent for many employers. The article frames two complementary modes of work: AI as a helper under human direction, and AI operating more autonomously for routine, lower-risk tasks. For workforce planning, this matters because it helps managers decide which jobs change, which stay human-led, and where staff should focus their skills.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "MIT Technology Review — AI · 03 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. A philosopher’s take on AI: Responsibility must rest in human hands](https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "In this feature, a philosopher makes the case that moral and legal responsibility for AI decisions must always remain with people, not machines. The core argument is that AI tools can support and inform human judgement, but they cannot be held accountable the way a person or an organisation can, so humans must stay answerable for the outcomes. This perspective pushes back against the idea of treating AI as an independent decision-maker, especially in areas that affect people's lives and rights. For government bodies, the message is clear and practical: clear lines of human accountability should accompany any use of AI in public services. The article is notable for bringing an ethical, people-centred lens to debates that are often dominated by technical detail.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "Microsoft AI · 03 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. How we measure alignment](https://openai.com/index/how-we-measure-alignment)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI published an explanation of how it tries to measure whether its AI systems behave as intended — an idea known as 'alignment.' The company describes three main methods: fixed tests that check behaviour against set standards, ongoing monitoring during both training and real-world use, and deliberate attempts to probe the system for weaknesses, known as adversarial auditing. Importantly, the piece is candid about the limits of each approach, acknowledging that no single method can fully guarantee a model is safe or trustworthy. This kind of transparency helps non-specialists understand that measuring AI safety is a continuous and imperfect process rather than a one-time stamp of approval. For organisations evaluating AI tools, it underlines the importance of asking vendors how safety is tested and what those tests can and cannot confirm.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 03 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "A group of major technology companies — including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle — issued a joint statement supporting a faster shift to new 'post-quantum' encryption standards developed by the U.S. National Institute of Standards and Technology (NIST). The concern is that future quantum computers could eventually break much of the encryption that protects today's data and communications, so systems need to be upgraded before that becomes possible. By aligning behind common standards, these firms aim to make the transition smoother and more consistent across the digital infrastructure many organisations rely on. While this is a technical and forward-looking issue, it matters to any institution that stores sensitive information, as encryption changes will eventually ripple through government and business systems. It is notable as a rare show of industry-wide agreement on a long-term security priority.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 02 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "plain_text": "*** DRAFT — for Policy & Strategy review ***\n\nAI Pulse — Weekly AI News Digest\nFriday, 4 December 2026\n============================================================\nThis edition focuses on a theme that sits close to Tamkeen's mandate: how organisations and governments can put AI to work responsibly. From practical questions about when to let machines act on their own and when to keep a person in charge, to deeper reflections on human accountability and the technical work of keeping systems safe, these stories offer useful context for public-sector teams thinking about adoption. We close with a look at how major technology firms are preparing today's digital infrastructure for tomorrow's security challenges.\n\n1. Rethinking governance for AI at scale\n   https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/\n   This article argues that as organisations roll out AI across many tasks and teams, good governance needs to be designed in from the start rather than added later. It draws on a design principle — that the best systems work smoothly without forcing people to struggle with confusing controls — and applies it to how AI oversight should function at scale. The point is that rules, checks and accountability should be built into the 'blueprint' of an AI deployment, so that staff can use the tools easily while risks are still managed in the background. For a public-sector institution, this is a reminder that planning governance early is more effective than trying to retrofit controls onto systems already in wide use. It is notable because it reframes AI governance as a design challenge, not just a compliance exercise.\n   (MIT Technology Review — AI · 03 Dec 2026)\n\n2. Building for two complementary modes of AI work\n   https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/\n   This piece looks at a practical question many organisations now face: when should an AI system simply assist a human, and when should it be allowed to act on its own? The authors suggest a simple test — ask whether having a person involved would actually improve the result before granting the AI more independence. They cite a forecast from the research firm Gartner that AI could handle 80% of common customer-service issues by 2029, showing why this question is becoming urgent for many employers. The article frames two complementary modes of work: AI as a helper under human direction, and AI operating more autonomously for routine, lower-risk tasks. For workforce planning, this matters because it helps managers decide which jobs change, which stay human-led, and where staff should focus their skills.\n   (MIT Technology Review — AI · 03 Dec 2026)\n\n3. A philosopher’s take on AI: Responsibility must rest in human hands\n   https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/\n   In this feature, a philosopher makes the case that moral and legal responsibility for AI decisions must always remain with people, not machines. The core argument is that AI tools can support and inform human judgement, but they cannot be held accountable the way a person or an organisation can, so humans must stay answerable for the outcomes. This perspective pushes back against the idea of treating AI as an independent decision-maker, especially in areas that affect people's lives and rights. For government bodies, the message is clear and practical: clear lines of human accountability should accompany any use of AI in public services. The article is notable for bringing an ethical, people-centred lens to debates that are often dominated by technical detail.\n   (Microsoft AI · 03 Dec 2026)\n\n4. How we measure alignment\n   https://openai.com/index/how-we-measure-alignment\n   OpenAI published an explanation of how it tries to measure whether its AI systems behave as intended — an idea known as 'alignment.' The company describes three main methods: fixed tests that check behaviour against set standards, ongoing monitoring during both training and real-world use, and deliberate attempts to probe the system for weaknesses, known as adversarial auditing. Importantly, the piece is candid about the limits of each approach, acknowledging that no single method can fully guarantee a model is safe or trustworthy. This kind of transparency helps non-specialists understand that measuring AI safety is a continuous and imperfect process rather than a one-time stamp of approval. For organisations evaluating AI tools, it underlines the importance of asking vendors how safety is tested and what those tests can and cannot confirm.\n   (OpenAI · 03 Dec 2026)\n\n5. Joint statement on transition to post-quantum cryptography\n   https://openai.com/index/joint-statement-post-quantum-cryptography\n   A group of major technology companies — including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle — issued a joint statement supporting a faster shift to new 'post-quantum' encryption standards developed by the U.S. National Institute of Standards and Technology (NIST). The concern is that future quantum computers could eventually break much of the encryption that protects today's data and communications, so systems need to be upgraded before that becomes possible. By aligning behind common standards, these firms aim to make the transition smoother and more consistent across the digital infrastructure many organisations rely on. While this is a technical and forward-looking issue, it matters to any institution that stores sensitive information, as encryption changes will eventually ripple through government and business systems. It is notable as a rare show of industry-wide agreement on a long-term security priority.\n   (OpenAI · 02 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy.",
+  "broadcast_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Friday, 4 December 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "This edition focuses on a theme that sits close to Tamkeen's mandate: how organisations and governments can put AI to work responsibly. From practical questions about when to let machines act on their own and when to keep a person in charge, to deeper reflections on human accountability and the technical work of keeping systems safe, these stories offer useful context for public-sector teams thinking about adoption. We close with a look at how major technology firms are preparing today's digital infrastructure for tomorrow's security challenges.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. Rethinking governance for AI at scale](https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "This article argues that as organisations roll out AI across many tasks and teams, good governance needs to be designed in from the start rather than added later. It draws on a design principle — that the best systems work smoothly without forcing people to struggle with confusing controls — and applies it to how AI oversight should function at scale. The point is that rules, checks and accountability should be built into the 'blueprint' of an AI deployment, so that staff can use the tools easily while risks are still managed in the background. For a public-sector institution, this is a reminder that planning governance early is more effective than trying to retrofit controls onto systems already in wide use. It is notable because it reframes AI governance as a design challenge, not just a compliance exercise.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "MIT Technology Review — AI · 03 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. Building for two complementary modes of AI work](https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "This piece looks at a practical question many organisations now face: when should an AI system simply assist a human, and when should it be allowed to act on its own? The authors suggest a simple test — ask whether having a person involved would actually improve the result before granting the AI more independence. They cite a forecast from the research firm Gartner that AI could handle 80% of common customer-service issues by 2029, showing why this question is becoming urgent for many employers. The article frames two complementary modes of work: AI as a helper under human direction, and AI operating more autonomously for routine, lower-risk tasks. For workforce planning, this matters because it helps managers decide which jobs change, which stay human-led, and where staff should focus their skills.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "MIT Technology Review — AI · 03 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. A philosopher’s take on AI: Responsibility must rest in human hands](https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "In this feature, a philosopher makes the case that moral and legal responsibility for AI decisions must always remain with people, not machines. The core argument is that AI tools can support and inform human judgement, but they cannot be held accountable the way a person or an organisation can, so humans must stay answerable for the outcomes. This perspective pushes back against the idea of treating AI as an independent decision-maker, especially in areas that affect people's lives and rights. For government bodies, the message is clear and practical: clear lines of human accountability should accompany any use of AI in public services. The article is notable for bringing an ethical, people-centred lens to debates that are often dominated by technical detail.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "Microsoft AI · 03 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. How we measure alignment](https://openai.com/index/how-we-measure-alignment)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI published an explanation of how it tries to measure whether its AI systems behave as intended — an idea known as 'alignment.' The company describes three main methods: fixed tests that check behaviour against set standards, ongoing monitoring during both training and real-world use, and deliberate attempts to probe the system for weaknesses, known as adversarial auditing. Importantly, the piece is candid about the limits of each approach, acknowledging that no single method can fully guarantee a model is safe or trustworthy. This kind of transparency helps non-specialists understand that measuring AI safety is a continuous and imperfect process rather than a one-time stamp of approval. For organisations evaluating AI tools, it underlines the importance of asking vendors how safety is tested and what those tests can and cannot confirm.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 03 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. Joint statement on transition to post-quantum cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "A group of major technology companies — including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle — issued a joint statement supporting a faster shift to new 'post-quantum' encryption standards developed by the U.S. National Institute of Standards and Technology (NIST). The concern is that future quantum computers could eventually break much of the encryption that protects today's data and communications, so systems need to be upgraded before that becomes possible. By aligning behind common standards, these firms aim to make the transition smoother and more consistent across the digital infrastructure many organisations rely on. While this is a technical and forward-looking issue, it matters to any institution that stores sensitive information, as encryption changes will eventually ripple through government and business systems. It is notable as a rare show of industry-wide agreement on a long-term security priority.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 02 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "broadcast_text": "AI Pulse — Weekly AI News Digest\nFriday, 4 December 2026\n============================================================\nThis edition focuses on a theme that sits close to Tamkeen's mandate: how organisations and governments can put AI to work responsibly. From practical questions about when to let machines act on their own and when to keep a person in charge, to deeper reflections on human accountability and the technical work of keeping systems safe, these stories offer useful context for public-sector teams thinking about adoption. We close with a look at how major technology firms are preparing today's digital infrastructure for tomorrow's security challenges.\n\n1. Rethinking governance for AI at scale\n   https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/\n   This article argues that as organisations roll out AI across many tasks and teams, good governance needs to be designed in from the start rather than added later. It draws on a design principle — that the best systems work smoothly without forcing people to struggle with confusing controls — and applies it to how AI oversight should function at scale. The point is that rules, checks and accountability should be built into the 'blueprint' of an AI deployment, so that staff can use the tools easily while risks are still managed in the background. For a public-sector institution, this is a reminder that planning governance early is more effective than trying to retrofit controls onto systems already in wide use. It is notable because it reframes AI governance as a design challenge, not just a compliance exercise.\n   (MIT Technology Review — AI · 03 Dec 2026)\n\n2. Building for two complementary modes of AI work\n   https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/\n   This piece looks at a practical question many organisations now face: when should an AI system simply assist a human, and when should it be allowed to act on its own? The authors suggest a simple test — ask whether having a person involved would actually improve the result before granting the AI more independence. They cite a forecast from the research firm Gartner that AI could handle 80% of common customer-service issues by 2029, showing why this question is becoming urgent for many employers. The article frames two complementary modes of work: AI as a helper under human direction, and AI operating more autonomously for routine, lower-risk tasks. For workforce planning, this matters because it helps managers decide which jobs change, which stay human-led, and where staff should focus their skills.\n   (MIT Technology Review — AI · 03 Dec 2026)\n\n3. A philosopher’s take on AI: Responsibility must rest in human hands\n   https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/\n   In this feature, a philosopher makes the case that moral and legal responsibility for AI decisions must always remain with people, not machines. The core argument is that AI tools can support and inform human judgement, but they cannot be held accountable the way a person or an organisation can, so humans must stay answerable for the outcomes. This perspective pushes back against the idea of treating AI as an independent decision-maker, especially in areas that affect people's lives and rights. For government bodies, the message is clear and practical: clear lines of human accountability should accompany any use of AI in public services. The article is notable for bringing an ethical, people-centred lens to debates that are often dominated by technical detail.\n   (Microsoft AI · 03 Dec 2026)\n\n4. How we measure alignment\n   https://openai.com/index/how-we-measure-alignment\n   OpenAI published an explanation of how it tries to measure whether its AI systems behave as intended — an idea known as 'alignment.' The company describes three main methods: fixed tests that check behaviour against set standards, ongoing monitoring during both training and real-world use, and deliberate attempts to probe the system for weaknesses, known as adversarial auditing. Importantly, the piece is candid about the limits of each approach, acknowledging that no single method can fully guarantee a model is safe or trustworthy. This kind of transparency helps non-specialists understand that measuring AI safety is a continuous and imperfect process rather than a one-time stamp of approval. For organisations evaluating AI tools, it underlines the importance of asking vendors how safety is tested and what those tests can and cannot confirm.\n   (OpenAI · 03 Dec 2026)\n\n5. Joint statement on transition to post-quantum cryptography\n   https://openai.com/index/joint-statement-post-quantum-cryptography\n   A group of major technology companies — including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle — issued a joint statement supporting a faster shift to new 'post-quantum' encryption standards developed by the U.S. National Institute of Standards and Technology (NIST). The concern is that future quantum computers could eventually break much of the encryption that protects today's data and communications, so systems need to be upgraded before that becomes possible. By aligning behind common standards, these firms aim to make the transition smoother and more consistent across the digital infrastructure many organisations rely on. While this is a technical and forward-looking issue, it matters to any institution that stores sensitive information, as encryption changes will eventually ripple through government and business systems. It is notable as a rare show of industry-wide agreement on a long-term security priority.\n   (OpenAI · 02 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy."
+}
