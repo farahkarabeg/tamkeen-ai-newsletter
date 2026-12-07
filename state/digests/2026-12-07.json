@@ -1,0 +1,478 @@
+{
+  "id": "2026-12-07",
+  "generated_at_iso": "2026-12-07T19:48:21.466929+00:00",
+  "date_range_label": "7 December 2026",
+  "subtitle": "Monday, 7 December 2026",
+  "editor_note": "This edition centres on a developing story at the intersection of AI and digital security: leading AI companies have reported weaknesses in some of the cryptography that protects online information, prompting questions about how such findings should be communicated to the public and governments. We also include a reflective piece on the pace of AI development itself. Together these stories matter for how institutions safeguard data and plan responsibly for the years ahead.",
+  "items": [
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source_name": "OpenAI",
+      "published_iso": "2026-12-05T09:00:00+00:00",
+      "summary": "OpenAI and Anthropic, two major AI companies, issued a joint statement saying their research has uncovered weaknesses in some of the cryptography that protects information exchanged online, such as banking details and confidential records. Cryptography relies on difficult mathematical problems that computers struggle to solve, and the companies found that certain current methods are less secure than previously assumed. Importantly, they stress these are not an immediate threat and that they disclosed their findings to the US government before going public. They also point out that newer standards developed by the US National Institute of Standards and Technology (NIST), known as post-quantum cryptography, are unaffected, and they urge organisations to adopt these stronger standards sooner. For public-sector institutions, the key takeaway is a reminder to review how sensitive data is protected and to plan for upgrading to the latest security standards.",
+      "why_it_matters": "",
+      "relevance": 8
+    },
+    {
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source_name": "MIT Technology Review — AI",
+      "published_iso": "2026-12-07T18:28:21+00:00",
+      "summary": "This analysis from MIT Technology Review examines not the cryptography findings themselves but how they were communicated, arguing the episode revealed a growing problem. When OpenAI and Anthropic announced weaknesses in widely used encryption, the lack of clear detail created confusion and alarm, since cryptography normally only makes headlines when something goes wrong. The piece notes that as AI companies make increasingly consequential discoveries, deciding what to reveal, when, and in what language becomes a serious challenge. Too little information fuels speculation, while too much could help malicious actors. The article suggests this communication gap between technical experts, governments, and the public is unlikely to disappear, which is relevant for any institution that must interpret and act on fast-moving AI news.",
+      "why_it_matters": "",
+      "relevance": 7
+    },
+    {
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source_name": "MIT Technology Review — AI",
+      "published_iso": "2026-12-07T11:21:08+00:00",
+      "summary": "In an interview with MIT Technology Review, OpenAI's chief scientist Jakub Pachocki expressed growing concern about the direction of AI development, saying the industry may need to establish a 'stopping point.' His main worry is an 'arms race' in which companies and countries push AI capabilities forward too quickly without adequate checks, potentially producing systems that are difficult to control. The comments are notable because they come from a senior figure at one of the field's leading companies, rather than an outside critic. Pachocki's remarks reflect a broader debate about how fast AI should advance and what safeguards should accompany that progress. For policymakers and public institutions, such statements underline the importance of governance, oversight, and responsible planning around AI.",
+      "why_it_matters": "",
+      "relevance": 7
+    },
+    {
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source_name": "The Verge — AI",
+      "published_iso": "2026-12-05T19:49:32+00:00",
+      "summary": "The Verge reports that OpenAI and Anthropic separately identified weaknesses in the cryptography underpinning internet security and then released a joint statement about their findings. According to the article, these flaws are rooted in the mathematics behind current cryptographic systems rather than in any single product or company. Both firms say they immediately disclosed the weaknesses to the US government, and they confirmed they were the unnamed 'frontier AI companies' referenced in earlier official discussions. The coverage highlights how advanced AI tools are increasingly capable of probing the foundations of digital security. This is significant because it shows AI being used to test the limits of systems that societies and governments rely on every day.",
+      "why_it_matters": "",
+      "relevance": 6
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source_name": "TechCrunch — AI",
+      "published_iso": "2026-12-05T20:22:40+00:00",
+      "summary": "TechCrunch reports on the same joint statement, emphasising the companies' reassurance that the newly found cryptography vulnerabilities 'aren't an immediate threat.' The underlying research reportedly raised concerns at US federal security agencies, which is why the companies chose to address it publicly and in a coordinated way. The message is intended to calm fears while still acknowledging that the findings are real and worth taking seriously. The companies encourage organisations to move toward stronger, future-proof encryption standards rather than to panic. For a non-technical audience, the practical point is that there is no cause for alarm today, but it is a timely signal to keep security practices up to date and to follow guidance from trusted standards bodies.",
+      "why_it_matters": "",
+      "relevance": 6
+    }
+  ],
+  "adaptive_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "warning",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "● DRAFT — for Policy & Strategy review",
+            "weight": "Bolder",
+            "wrap": true,
+            "color": "Warning"
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Monday, 7 December 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "This edition centres on a developing story at the intersection of AI and digital security: leading AI companies have reported weaknesses in some of the cryptography that protects online information, prompting questions about how such findings should be communicated to the public and governments. We also include a reflective piece on the pace of AI development itself. Together these stories matter for how institutions safeguard data and plan responsibly for the years ahead.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI and Anthropic, two major AI companies, issued a joint statement saying their research has uncovered weaknesses in some of the cryptography that protects information exchanged online, such as banking details and confidential records. Cryptography relies on difficult mathematical problems that computers struggle to solve, and the companies found that certain current methods are less secure than previously assumed. Importantly, they stress these are not an immediate threat and that they disclosed their findings to the US government before going public. They also point out that newer standards developed by the US National Institute of Standards and Technology (NIST), known as post-quantum cryptography, are unaffected, and they urge organisations to adopt these stronger standards sooner. For public-sector institutions, the key takeaway is a reminder to review how sensitive data is protected and to plan for upgrading to the latest security standards.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 05 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. AI’s cryptography scare exposed a communication problem that isn’t going away](https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "This analysis from MIT Technology Review examines not the cryptography findings themselves but how they were communicated, arguing the episode revealed a growing problem. When OpenAI and Anthropic announced weaknesses in widely used encryption, the lack of clear detail created confusion and alarm, since cryptography normally only makes headlines when something goes wrong. The piece notes that as AI companies make increasingly consequential discoveries, deciding what to reveal, when, and in what language becomes a serious challenge. Too little information fuels speculation, while too much could help malicious actors. The article suggests this communication gap between technical experts, governments, and the public is unlikely to disappear, which is relevant for any institution that must interpret and act on fast-moving AI news.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "MIT Technology Review — AI · 07 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. OpenAI’s chief scientist: “We must establish a stopping point”](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "In an interview with MIT Technology Review, OpenAI's chief scientist Jakub Pachocki expressed growing concern about the direction of AI development, saying the industry may need to establish a 'stopping point.' His main worry is an 'arms race' in which companies and countries push AI capabilities forward too quickly without adequate checks, potentially producing systems that are difficult to control. The comments are notable because they come from a senior figure at one of the field's leading companies, rather than an outside critic. Pachocki's remarks reflect a broader debate about how fast AI should advance and what safeguards should accompany that progress. For policymakers and public institutions, such statements underline the importance of governance, oversight, and responsible planning around AI.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "MIT Technology Review — AI · 07 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. OpenAI and Anthropic found ‘weaknesses’ in internet cryptography](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge reports that OpenAI and Anthropic separately identified weaknesses in the cryptography underpinning internet security and then released a joint statement about their findings. According to the article, these flaws are rooted in the mathematics behind current cryptographic systems rather than in any single product or company. Both firms say they immediately disclosed the weaknesses to the US government, and they confirmed they were the unnamed 'frontier AI companies' referenced in earlier official discussions. The coverage highlights how advanced AI tools are increasingly capable of probing the foundations of digital security. This is significant because it shows AI being used to test the limits of systems that societies and governments rely on every day.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 05 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch reports on the same joint statement, emphasising the companies' reassurance that the newly found cryptography vulnerabilities 'aren't an immediate threat.' The underlying research reportedly raised concerns at US federal security agencies, which is why the companies chose to address it publicly and in a coordinated way. The message is intended to calm fears while still acknowledging that the findings are real and worth taking seriously. The companies encourage organisations to move toward stronger, future-proof encryption standards rather than to panic. For a non-technical audience, the practical point is that there is no cause for alarm today, but it is a timely signal to keep security practices up to date and to follow guidance from trusted standards bodies.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 06 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "plain_text": "*** DRAFT — for Policy & Strategy review ***\n\nAI Pulse — Weekly AI News Digest\nMonday, 7 December 2026\n============================================================\nThis edition centres on a developing story at the intersection of AI and digital security: leading AI companies have reported weaknesses in some of the cryptography that protects online information, prompting questions about how such findings should be communicated to the public and governments. We also include a reflective piece on the pace of AI development itself. Together these stories matter for how institutions safeguard data and plan responsibly for the years ahead.\n\n1. Joint statement from OpenAI and Anthropic on recent advances in cryptography\n   https://openai.com/index/joint-statement-recent-advances-cryptography\n   OpenAI and Anthropic, two major AI companies, issued a joint statement saying their research has uncovered weaknesses in some of the cryptography that protects information exchanged online, such as banking details and confidential records. Cryptography relies on difficult mathematical problems that computers struggle to solve, and the companies found that certain current methods are less secure than previously assumed. Importantly, they stress these are not an immediate threat and that they disclosed their findings to the US government before going public. They also point out that newer standards developed by the US National Institute of Standards and Technology (NIST), known as post-quantum cryptography, are unaffected, and they urge organisations to adopt these stronger standards sooner. For public-sector institutions, the key takeaway is a reminder to review how sensitive data is protected and to plan for upgrading to the latest security standards.\n   (OpenAI · 05 Dec 2026)\n\n2. AI’s cryptography scare exposed a communication problem that isn’t going away\n   https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/\n   This analysis from MIT Technology Review examines not the cryptography findings themselves but how they were communicated, arguing the episode revealed a growing problem. When OpenAI and Anthropic announced weaknesses in widely used encryption, the lack of clear detail created confusion and alarm, since cryptography normally only makes headlines when something goes wrong. The piece notes that as AI companies make increasingly consequential discoveries, deciding what to reveal, when, and in what language becomes a serious challenge. Too little information fuels speculation, while too much could help malicious actors. The article suggests this communication gap between technical experts, governments, and the public is unlikely to disappear, which is relevant for any institution that must interpret and act on fast-moving AI news.\n   (MIT Technology Review — AI · 07 Dec 2026)\n\n3. OpenAI’s chief scientist: “We must establish a stopping point”\n   https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/\n   In an interview with MIT Technology Review, OpenAI's chief scientist Jakub Pachocki expressed growing concern about the direction of AI development, saying the industry may need to establish a 'stopping point.' His main worry is an 'arms race' in which companies and countries push AI capabilities forward too quickly without adequate checks, potentially producing systems that are difficult to control. The comments are notable because they come from a senior figure at one of the field's leading companies, rather than an outside critic. Pachocki's remarks reflect a broader debate about how fast AI should advance and what safeguards should accompany that progress. For policymakers and public institutions, such statements underline the importance of governance, oversight, and responsible planning around AI.\n   (MIT Technology Review — AI · 07 Dec 2026)\n\n4. OpenAI and Anthropic found ‘weaknesses’ in internet cryptography\n   https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography\n   The Verge reports that OpenAI and Anthropic separately identified weaknesses in the cryptography underpinning internet security and then released a joint statement about their findings. According to the article, these flaws are rooted in the mathematics behind current cryptographic systems rather than in any single product or company. Both firms say they immediately disclosed the weaknesses to the US government, and they confirmed they were the unnamed 'frontier AI companies' referenced in earlier official discussions. The coverage highlights how advanced AI tools are increasingly capable of probing the foundations of digital security. This is significant because it shows AI being used to test the limits of systems that societies and governments rely on every day.\n   (The Verge — AI · 05 Dec 2026)\n\n5. OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’\n   https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/\n   TechCrunch reports on the same joint statement, emphasising the companies' reassurance that the newly found cryptography vulnerabilities 'aren't an immediate threat.' The underlying research reportedly raised concerns at US federal security agencies, which is why the companies chose to address it publicly and in a coordinated way. The message is intended to calm fears while still acknowledging that the findings are real and worth taking seriously. The companies encourage organisations to move toward stronger, future-proof encryption standards rather than to panic. For a non-technical audience, the practical point is that there is no cause for alarm today, but it is a timely signal to keep security practices up to date and to follow guidance from trusted standards bodies.\n   (TechCrunch — AI · 06 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy.",
+  "broadcast_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Monday, 7 December 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "This edition centres on a developing story at the intersection of AI and digital security: leading AI companies have reported weaknesses in some of the cryptography that protects online information, prompting questions about how such findings should be communicated to the public and governments. We also include a reflective piece on the pace of AI development itself. Together these stories matter for how institutions safeguard data and plan responsibly for the years ahead.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI and Anthropic, two major AI companies, issued a joint statement saying their research has uncovered weaknesses in some of the cryptography that protects information exchanged online, such as banking details and confidential records. Cryptography relies on difficult mathematical problems that computers struggle to solve, and the companies found that certain current methods are less secure than previously assumed. Importantly, they stress these are not an immediate threat and that they disclosed their findings to the US government before going public. They also point out that newer standards developed by the US National Institute of Standards and Technology (NIST), known as post-quantum cryptography, are unaffected, and they urge organisations to adopt these stronger standards sooner. For public-sector institutions, the key takeaway is a reminder to review how sensitive data is protected and to plan for upgrading to the latest security standards.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 05 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. AI’s cryptography scare exposed a communication problem that isn’t going away](https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "This analysis from MIT Technology Review examines not the cryptography findings themselves but how they were communicated, arguing the episode revealed a growing problem. When OpenAI and Anthropic announced weaknesses in widely used encryption, the lack of clear detail created confusion and alarm, since cryptography normally only makes headlines when something goes wrong. The piece notes that as AI companies make increasingly consequential discoveries, deciding what to reveal, when, and in what language becomes a serious challenge. Too little information fuels speculation, while too much could help malicious actors. The article suggests this communication gap between technical experts, governments, and the public is unlikely to disappear, which is relevant for any institution that must interpret and act on fast-moving AI news.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "MIT Technology Review — AI · 07 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. OpenAI’s chief scientist: “We must establish a stopping point”](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "In an interview with MIT Technology Review, OpenAI's chief scientist Jakub Pachocki expressed growing concern about the direction of AI development, saying the industry may need to establish a 'stopping point.' His main worry is an 'arms race' in which companies and countries push AI capabilities forward too quickly without adequate checks, potentially producing systems that are difficult to control. The comments are notable because they come from a senior figure at one of the field's leading companies, rather than an outside critic. Pachocki's remarks reflect a broader debate about how fast AI should advance and what safeguards should accompany that progress. For policymakers and public institutions, such statements underline the importance of governance, oversight, and responsible planning around AI.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "MIT Technology Review — AI · 07 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. OpenAI and Anthropic found ‘weaknesses’ in internet cryptography](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge reports that OpenAI and Anthropic separately identified weaknesses in the cryptography underpinning internet security and then released a joint statement about their findings. According to the article, these flaws are rooted in the mathematics behind current cryptographic systems rather than in any single product or company. Both firms say they immediately disclosed the weaknesses to the US government, and they confirmed they were the unnamed 'frontier AI companies' referenced in earlier official discussions. The coverage highlights how advanced AI tools are increasingly capable of probing the foundations of digital security. This is significant because it shows AI being used to test the limits of systems that societies and governments rely on every day.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 05 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch reports on the same joint statement, emphasising the companies' reassurance that the newly found cryptography vulnerabilities 'aren't an immediate threat.' The underlying research reportedly raised concerns at US federal security agencies, which is why the companies chose to address it publicly and in a coordinated way. The message is intended to calm fears while still acknowledging that the findings are real and worth taking seriously. The companies encourage organisations to move toward stronger, future-proof encryption standards rather than to panic. For a non-technical audience, the practical point is that there is no cause for alarm today, but it is a timely signal to keep security practices up to date and to follow guidance from trusted standards bodies.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 06 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "broadcast_text": "AI Pulse — Weekly AI News Digest\nMonday, 7 December 2026\n============================================================\nThis edition centres on a developing story at the intersection of AI and digital security: leading AI companies have reported weaknesses in some of the cryptography that protects online information, prompting questions about how such findings should be communicated to the public and governments. We also include a reflective piece on the pace of AI development itself. Together these stories matter for how institutions safeguard data and plan responsibly for the years ahead.\n\n1. Joint statement from OpenAI and Anthropic on recent advances in cryptography\n   https://openai.com/index/joint-statement-recent-advances-cryptography\n   OpenAI and Anthropic, two major AI companies, issued a joint statement saying their research has uncovered weaknesses in some of the cryptography that protects information exchanged online, such as banking details and confidential records. Cryptography relies on difficult mathematical problems that computers struggle to solve, and the companies found that certain current methods are less secure than previously assumed. Importantly, they stress these are not an immediate threat and that they disclosed their findings to the US government before going public. They also point out that newer standards developed by the US National Institute of Standards and Technology (NIST), known as post-quantum cryptography, are unaffected, and they urge organisations to adopt these stronger standards sooner. For public-sector institutions, the key takeaway is a reminder to review how sensitive data is protected and to plan for upgrading to the latest security standards.\n   (OpenAI · 05 Dec 2026)\n\n2. AI’s cryptography scare exposed a communication problem that isn’t going away\n   https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/\n   This analysis from MIT Technology Review examines not the cryptography findings themselves but how they were communicated, arguing the episode revealed a growing problem. When OpenAI and Anthropic announced weaknesses in widely used encryption, the lack of clear detail created confusion and alarm, since cryptography normally only makes headlines when something goes wrong. The piece notes that as AI companies make increasingly consequential discoveries, deciding what to reveal, when, and in what language becomes a serious challenge. Too little information fuels speculation, while too much could help malicious actors. The article suggests this communication gap between technical experts, governments, and the public is unlikely to disappear, which is relevant for any institution that must interpret and act on fast-moving AI news.\n   (MIT Technology Review — AI · 07 Dec 2026)\n\n3. OpenAI’s chief scientist: “We must establish a stopping point”\n   https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/\n   In an interview with MIT Technology Review, OpenAI's chief scientist Jakub Pachocki expressed growing concern about the direction of AI development, saying the industry may need to establish a 'stopping point.' His main worry is an 'arms race' in which companies and countries push AI capabilities forward too quickly without adequate checks, potentially producing systems that are difficult to control. The comments are notable because they come from a senior figure at one of the field's leading companies, rather than an outside critic. Pachocki's remarks reflect a broader debate about how fast AI should advance and what safeguards should accompany that progress. For policymakers and public institutions, such statements underline the importance of governance, oversight, and responsible planning around AI.\n   (MIT Technology Review — AI · 07 Dec 2026)\n\n4. OpenAI and Anthropic found ‘weaknesses’ in internet cryptography\n   https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography\n   The Verge reports that OpenAI and Anthropic separately identified weaknesses in the cryptography underpinning internet security and then released a joint statement about their findings. According to the article, these flaws are rooted in the mathematics behind current cryptographic systems rather than in any single product or company. Both firms say they immediately disclosed the weaknesses to the US government, and they confirmed they were the unnamed 'frontier AI companies' referenced in earlier official discussions. The coverage highlights how advanced AI tools are increasingly capable of probing the foundations of digital security. This is significant because it shows AI being used to test the limits of systems that societies and governments rely on every day.\n   (The Verge — AI · 05 Dec 2026)\n\n5. OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’\n   https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/\n   TechCrunch reports on the same joint statement, emphasising the companies' reassurance that the newly found cryptography vulnerabilities 'aren't an immediate threat.' The underlying research reportedly raised concerns at US federal security agencies, which is why the companies chose to address it publicly and in a coordinated way. The message is intended to calm fears while still acknowledging that the findings are real and worth taking seriously. The companies encourage organisations to move toward stronger, future-proof encryption standards rather than to panic. For a non-technical audience, the practical point is that there is no cause for alarm today, but it is a timely signal to keep security practices up to date and to follow guidance from trusted standards bodies.\n   (TechCrunch — AI · 06 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy."
+}
