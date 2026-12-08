@@ -1,0 +1,478 @@
+{
+  "id": "2026-12-08",
+  "generated_at_iso": "2026-12-08T18:40:28.783068+00:00",
+  "date_range_label": "8 December 2026",
+  "subtitle": "Tuesday, 8 December 2026",
+  "editor_note": "This edition covers a notable call for stronger AI oversight from a major technology leader, alongside practical developments in how AI tools are built, connected, and used day to day. We also look at new image-editing capabilities that are becoming accessible to non-specialists. Together these stories highlight both the governance questions and the fast-moving workplace tools that shape our mandate.",
+  "items": [
+    {
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "source_name": "The Verge — AI",
+      "published_iso": "2026-12-08T18:21:20+00:00",
+      "summary": "Microsoft President Brad Smith told an audience in Washington, DC, that \"humanity has lost control, collectively, over the AI we have created,\" and urged lawmakers to act quickly. Speaking as the balance of power in the US Congress shifts, he framed the issue as one requiring new legislation rather than voluntary measures alone. Smith noted that IT teams across sectors — including universities, utilities, and others — are already grappling with the pace and spread of AI systems. The remarks are notable because they come from a senior figure at one of the world's largest AI companies, rather than an outside critic. For public-sector institutions, the comments underline a growing international debate about how governments should regulate AI. They also signal that even industry leaders see a need for clearer rules and public oversight.",
+      "why_it_matters": "",
+      "relevance": 7
+    },
+    {
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source_name": "OpenAI",
+      "published_iso": "2026-12-08T08:00:00+00:00",
+      "summary": "OpenAI published a customer story describing how Perplexity, an AI-powered search company, uses OpenAI's tools to build and operate its service. According to the account, Perplexity's users rely on advanced OpenAI models to complete complex research and information tasks, while its own engineers use OpenAI's coding tools, Codex and Daybreak, to develop and secure their software. The story is essentially a business case study showing how one company layers different AI products to run its operations. It illustrates a broader trend of organisations combining AI models for both customer-facing features and internal engineering work. For non-technical readers, the main takeaway is that AI is increasingly used not just by end-users but also behind the scenes to build and safeguard software. Such examples help explain how AI tools are being woven into everyday business processes.",
+      "why_it_matters": "",
+      "relevance": 4
+    },
+    {
+      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "source_name": "The Verge — AI",
+      "published_iso": "2026-12-08T17:00:00+00:00",
+      "summary": "Google announced Nano Banana 3, a new AI image-generation model, together with an updated image experience in its Gemini app. A key addition is the ability to create a \"custom style\" that can be applied consistently across images, along with simple editing tweaks that previously required more advanced tools like Photoshop or Canva. The goal is to make design-style edits accessible to people without specialist software or training. This matters because it lowers the barrier for staff in communications, education, and other roles to produce polished visuals quickly. It also reflects a wider push by major technology companies to put creative tools directly into everyday apps. As these features spread, organisations may need to consider guidance on appropriate and responsible use of AI-generated imagery.",
+      "why_it_matters": "",
+      "relevance": 4
+    },
+    {
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "source_name": "The Verge — AI",
+      "published_iso": "2026-12-07T18:26:12+00:00",
+      "summary": "OpenAI, Nvidia, Microsoft, and Notion announced backing for a new initiative to help AI \"agents\" — software that can carry out tasks on a user's behalf — work together across different platforms. The companies committed to adopting \"Interoperable Context\" standards that would let agents share skills, plugins, and instructions with one another. The aim is to avoid a fragmented landscape where tools from different providers cannot communicate, much like agreeing on common standards for email or web pages. This is notable because cooperation among major competitors signals that connected, task-performing AI is expected to become a significant part of how software works. For institutions, shared standards could eventually make it easier to combine tools from multiple vendors. However, it also raises practical questions about security, oversight, and accountability when automated agents act across systems.",
+      "why_it_matters": "",
+      "relevance": 4
+    },
+    {
+      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "source_name": "TechCrunch — AI",
+      "published_iso": "2026-12-08T17:00:00+00:00",
+      "summary": "TechCrunch reports that Google's new Nano Banana 3 image model brings more professional editing capabilities, including support for layers and \"non-destructive\" editing. The company says the model is better than earlier versions at telling objects apart, can break a picture into separate layers, and can handle a series of edits over many steps without degrading the image. Layers and non-destructive editing are familiar concepts from professional design software, allowing changes to be made and reversed without permanently altering the original. By bringing these features into an AI tool, Google is making advanced editing more approachable for non-experts. This complements the custom-style features announced alongside the model and reflects growing competition in AI image tools. For workplaces, it points to increasingly capable editing options that staff can use with little technical training.",
+      "why_it_matters": "",
+      "relevance": 4
+    }
+  ],
+  "adaptive_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "warning",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "● DRAFT — for Policy & Strategy review",
+            "weight": "Bolder",
+            "wrap": true,
+            "color": "Warning"
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Tuesday, 8 December 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "This edition covers a notable call for stronger AI oversight from a major technology leader, alongside practical developments in how AI tools are built, connected, and used day to day. We also look at new image-editing capabilities that are becoming accessible to non-specialists. Together these stories highlight both the governance questions and the fast-moving workplace tools that shape our mandate.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it](https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Microsoft President Brad Smith told an audience in Washington, DC, that \"humanity has lost control, collectively, over the AI we have created,\" and urged lawmakers to act quickly. Speaking as the balance of power in the US Congress shifts, he framed the issue as one requiring new legislation rather than voluntary measures alone. Smith noted that IT teams across sectors — including universities, utilities, and others — are already grappling with the pace and spread of AI systems. The remarks are notable because they come from a senior figure at one of the world's largest AI companies, rather than an outside critic. For public-sector institutions, the comments underline a growing international debate about how governments should regulate AI. They also signal that even industry leaders see a need for clearer rules and public oversight.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 08 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI published a customer story describing how Perplexity, an AI-powered search company, uses OpenAI's tools to build and operate its service. According to the account, Perplexity's users rely on advanced OpenAI models to complete complex research and information tasks, while its own engineers use OpenAI's coding tools, Codex and Daybreak, to develop and secure their software. The story is essentially a business case study showing how one company layers different AI products to run its operations. It illustrates a broader trend of organisations combining AI models for both customer-facing features and internal engineering work. For non-technical readers, the main takeaway is that AI is increasingly used not just by end-users but also behind the scenes to build and safeguard software. Such examples help explain how AI tools are being woven into everyday business processes.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 08 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. Google’s Nano Banana 3 AI image generator can match your custom style](https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Google announced Nano Banana 3, a new AI image-generation model, together with an updated image experience in its Gemini app. A key addition is the ability to create a \"custom style\" that can be applied consistently across images, along with simple editing tweaks that previously required more advanced tools like Photoshop or Canva. The goal is to make design-style edits accessible to people without specialist software or training. This matters because it lowers the barrier for staff in communications, education, and other roles to produce polished visuals quickly. It also reflects a wider push by major technology companies to put creative tools directly into everyday apps. As these features spread, organisations may need to consider guidance on appropriate and responsible use of AI-generated imagery.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 08 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. Nvidia, Microsoft, and OpenAI team up to connect AI agents](https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI, Nvidia, Microsoft, and Notion announced backing for a new initiative to help AI \"agents\" — software that can carry out tasks on a user's behalf — work together across different platforms. The companies committed to adopting \"Interoperable Context\" standards that would let agents share skills, plugins, and instructions with one another. The aim is to avoid a fragmented landscape where tools from different providers cannot communicate, much like agreeing on common standards for email or web pages. This is notable because cooperation among major competitors signals that connected, task-performing AI is expected to become a significant part of how software works. For institutions, shared standards could eventually make it easier to combine tools from multiple vendors. However, it also raises practical questions about security, oversight, and accountability when automated agents act across systems.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 07 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. Google’s Nano Banana 3 adds layers to take on pro image editing](https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch reports that Google's new Nano Banana 3 image model brings more professional editing capabilities, including support for layers and \"non-destructive\" editing. The company says the model is better than earlier versions at telling objects apart, can break a picture into separate layers, and can handle a series of edits over many steps without degrading the image. Layers and non-destructive editing are familiar concepts from professional design software, allowing changes to be made and reversed without permanently altering the original. By bringing these features into an AI tool, Google is making advanced editing more approachable for non-experts. This complements the custom-style features announced alongside the model and reflects growing competition in AI image tools. For workplaces, it points to increasingly capable editing options that staff can use with little technical training.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 08 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "plain_text": "*** DRAFT — for Policy & Strategy review ***\n\nAI Pulse — Weekly AI News Digest\nTuesday, 8 December 2026\n============================================================\nThis edition covers a notable call for stronger AI oversight from a major technology leader, alongside practical developments in how AI tools are built, connected, and used day to day. We also look at new image-editing capabilities that are becoming accessible to non-specialists. Together these stories highlight both the governance questions and the fast-moving workplace tools that shape our mandate.\n\n1. Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it\n   https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety\n   Microsoft President Brad Smith told an audience in Washington, DC, that \"humanity has lost control, collectively, over the AI we have created,\" and urged lawmakers to act quickly. Speaking as the balance of power in the US Congress shifts, he framed the issue as one requiring new legislation rather than voluntary measures alone. Smith noted that IT teams across sectors — including universities, utilities, and others — are already grappling with the pace and spread of AI systems. The remarks are notable because they come from a senior figure at one of the world's largest AI companies, rather than an outside critic. For public-sector institutions, the comments underline a growing international debate about how governments should regulate AI. They also signal that even industry leaders see a need for clearer rules and public oversight.\n   (The Verge — AI · 08 Dec 2026)\n\n2. Perplexity builds and secures AI search with Codex and Daybreak\n   https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex\n   OpenAI published a customer story describing how Perplexity, an AI-powered search company, uses OpenAI's tools to build and operate its service. According to the account, Perplexity's users rely on advanced OpenAI models to complete complex research and information tasks, while its own engineers use OpenAI's coding tools, Codex and Daybreak, to develop and secure their software. The story is essentially a business case study showing how one company layers different AI products to run its operations. It illustrates a broader trend of organisations combining AI models for both customer-facing features and internal engineering work. For non-technical readers, the main takeaway is that AI is increasingly used not just by end-users but also behind the scenes to build and safeguard software. Such examples help explain how AI tools are being woven into everyday business processes.\n   (OpenAI · 08 Dec 2026)\n\n3. Google’s Nano Banana 3 AI image generator can match your custom style\n   https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator\n   Google announced Nano Banana 3, a new AI image-generation model, together with an updated image experience in its Gemini app. A key addition is the ability to create a \"custom style\" that can be applied consistently across images, along with simple editing tweaks that previously required more advanced tools like Photoshop or Canva. The goal is to make design-style edits accessible to people without specialist software or training. This matters because it lowers the barrier for staff in communications, education, and other roles to produce polished visuals quickly. It also reflects a wider push by major technology companies to put creative tools directly into everyday apps. As these features spread, organisations may need to consider guidance on appropriate and responsible use of AI-generated imagery.\n   (The Verge — AI · 08 Dec 2026)\n\n4. Nvidia, Microsoft, and OpenAI team up to connect AI agents\n   https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect\n   OpenAI, Nvidia, Microsoft, and Notion announced backing for a new initiative to help AI \"agents\" — software that can carry out tasks on a user's behalf — work together across different platforms. The companies committed to adopting \"Interoperable Context\" standards that would let agents share skills, plugins, and instructions with one another. The aim is to avoid a fragmented landscape where tools from different providers cannot communicate, much like agreeing on common standards for email or web pages. This is notable because cooperation among major competitors signals that connected, task-performing AI is expected to become a significant part of how software works. For institutions, shared standards could eventually make it easier to combine tools from multiple vendors. However, it also raises practical questions about security, oversight, and accountability when automated agents act across systems.\n   (The Verge — AI · 07 Dec 2026)\n\n5. Google’s Nano Banana 3 adds layers to take on pro image editing\n   https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/\n   TechCrunch reports that Google's new Nano Banana 3 image model brings more professional editing capabilities, including support for layers and \"non-destructive\" editing. The company says the model is better than earlier versions at telling objects apart, can break a picture into separate layers, and can handle a series of edits over many steps without degrading the image. Layers and non-destructive editing are familiar concepts from professional design software, allowing changes to be made and reversed without permanently altering the original. By bringing these features into an AI tool, Google is making advanced editing more approachable for non-experts. This complements the custom-style features announced alongside the model and reflects growing competition in AI image tools. For workplaces, it points to increasingly capable editing options that staff can use with little technical training.\n   (TechCrunch — AI · 08 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy.",
+  "broadcast_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Tuesday, 8 December 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "This edition covers a notable call for stronger AI oversight from a major technology leader, alongside practical developments in how AI tools are built, connected, and used day to day. We also look at new image-editing capabilities that are becoming accessible to non-specialists. Together these stories highlight both the governance questions and the fast-moving workplace tools that shape our mandate.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it](https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Microsoft President Brad Smith told an audience in Washington, DC, that \"humanity has lost control, collectively, over the AI we have created,\" and urged lawmakers to act quickly. Speaking as the balance of power in the US Congress shifts, he framed the issue as one requiring new legislation rather than voluntary measures alone. Smith noted that IT teams across sectors — including universities, utilities, and others — are already grappling with the pace and spread of AI systems. The remarks are notable because they come from a senior figure at one of the world's largest AI companies, rather than an outside critic. For public-sector institutions, the comments underline a growing international debate about how governments should regulate AI. They also signal that even industry leaders see a need for clearer rules and public oversight.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 08 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI published a customer story describing how Perplexity, an AI-powered search company, uses OpenAI's tools to build and operate its service. According to the account, Perplexity's users rely on advanced OpenAI models to complete complex research and information tasks, while its own engineers use OpenAI's coding tools, Codex and Daybreak, to develop and secure their software. The story is essentially a business case study showing how one company layers different AI products to run its operations. It illustrates a broader trend of organisations combining AI models for both customer-facing features and internal engineering work. For non-technical readers, the main takeaway is that AI is increasingly used not just by end-users but also behind the scenes to build and safeguard software. Such examples help explain how AI tools are being woven into everyday business processes.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 08 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. Google’s Nano Banana 3 AI image generator can match your custom style](https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Google announced Nano Banana 3, a new AI image-generation model, together with an updated image experience in its Gemini app. A key addition is the ability to create a \"custom style\" that can be applied consistently across images, along with simple editing tweaks that previously required more advanced tools like Photoshop or Canva. The goal is to make design-style edits accessible to people without specialist software or training. This matters because it lowers the barrier for staff in communications, education, and other roles to produce polished visuals quickly. It also reflects a wider push by major technology companies to put creative tools directly into everyday apps. As these features spread, organisations may need to consider guidance on appropriate and responsible use of AI-generated imagery.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 08 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. Nvidia, Microsoft, and OpenAI team up to connect AI agents](https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI, Nvidia, Microsoft, and Notion announced backing for a new initiative to help AI \"agents\" — software that can carry out tasks on a user's behalf — work together across different platforms. The companies committed to adopting \"Interoperable Context\" standards that would let agents share skills, plugins, and instructions with one another. The aim is to avoid a fragmented landscape where tools from different providers cannot communicate, much like agreeing on common standards for email or web pages. This is notable because cooperation among major competitors signals that connected, task-performing AI is expected to become a significant part of how software works. For institutions, shared standards could eventually make it easier to combine tools from multiple vendors. However, it also raises practical questions about security, oversight, and accountability when automated agents act across systems.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 07 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. Google’s Nano Banana 3 adds layers to take on pro image editing](https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch reports that Google's new Nano Banana 3 image model brings more professional editing capabilities, including support for layers and \"non-destructive\" editing. The company says the model is better than earlier versions at telling objects apart, can break a picture into separate layers, and can handle a series of edits over many steps without degrading the image. Layers and non-destructive editing are familiar concepts from professional design software, allowing changes to be made and reversed without permanently altering the original. By bringing these features into an AI tool, Google is making advanced editing more approachable for non-experts. This complements the custom-style features announced alongside the model and reflects growing competition in AI image tools. For workplaces, it points to increasingly capable editing options that staff can use with little technical training.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 08 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "broadcast_text": "AI Pulse — Weekly AI News Digest\nTuesday, 8 December 2026\n============================================================\nThis edition covers a notable call for stronger AI oversight from a major technology leader, alongside practical developments in how AI tools are built, connected, and used day to day. We also look at new image-editing capabilities that are becoming accessible to non-specialists. Together these stories highlight both the governance questions and the fast-moving workplace tools that shape our mandate.\n\n1. Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it\n   https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety\n   Microsoft President Brad Smith told an audience in Washington, DC, that \"humanity has lost control, collectively, over the AI we have created,\" and urged lawmakers to act quickly. Speaking as the balance of power in the US Congress shifts, he framed the issue as one requiring new legislation rather than voluntary measures alone. Smith noted that IT teams across sectors — including universities, utilities, and others — are already grappling with the pace and spread of AI systems. The remarks are notable because they come from a senior figure at one of the world's largest AI companies, rather than an outside critic. For public-sector institutions, the comments underline a growing international debate about how governments should regulate AI. They also signal that even industry leaders see a need for clearer rules and public oversight.\n   (The Verge — AI · 08 Dec 2026)\n\n2. Perplexity builds and secures AI search with Codex and Daybreak\n   https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex\n   OpenAI published a customer story describing how Perplexity, an AI-powered search company, uses OpenAI's tools to build and operate its service. According to the account, Perplexity's users rely on advanced OpenAI models to complete complex research and information tasks, while its own engineers use OpenAI's coding tools, Codex and Daybreak, to develop and secure their software. The story is essentially a business case study showing how one company layers different AI products to run its operations. It illustrates a broader trend of organisations combining AI models for both customer-facing features and internal engineering work. For non-technical readers, the main takeaway is that AI is increasingly used not just by end-users but also behind the scenes to build and safeguard software. Such examples help explain how AI tools are being woven into everyday business processes.\n   (OpenAI · 08 Dec 2026)\n\n3. Google’s Nano Banana 3 AI image generator can match your custom style\n   https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator\n   Google announced Nano Banana 3, a new AI image-generation model, together with an updated image experience in its Gemini app. A key addition is the ability to create a \"custom style\" that can be applied consistently across images, along with simple editing tweaks that previously required more advanced tools like Photoshop or Canva. The goal is to make design-style edits accessible to people without specialist software or training. This matters because it lowers the barrier for staff in communications, education, and other roles to produce polished visuals quickly. It also reflects a wider push by major technology companies to put creative tools directly into everyday apps. As these features spread, organisations may need to consider guidance on appropriate and responsible use of AI-generated imagery.\n   (The Verge — AI · 08 Dec 2026)\n\n4. Nvidia, Microsoft, and OpenAI team up to connect AI agents\n   https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect\n   OpenAI, Nvidia, Microsoft, and Notion announced backing for a new initiative to help AI \"agents\" — software that can carry out tasks on a user's behalf — work together across different platforms. The companies committed to adopting \"Interoperable Context\" standards that would let agents share skills, plugins, and instructions with one another. The aim is to avoid a fragmented landscape where tools from different providers cannot communicate, much like agreeing on common standards for email or web pages. This is notable because cooperation among major competitors signals that connected, task-performing AI is expected to become a significant part of how software works. For institutions, shared standards could eventually make it easier to combine tools from multiple vendors. However, it also raises practical questions about security, oversight, and accountability when automated agents act across systems.\n   (The Verge — AI · 07 Dec 2026)\n\n5. Google’s Nano Banana 3 adds layers to take on pro image editing\n   https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/\n   TechCrunch reports that Google's new Nano Banana 3 image model brings more professional editing capabilities, including support for layers and \"non-destructive\" editing. The company says the model is better than earlier versions at telling objects apart, can break a picture into separate layers, and can handle a series of edits over many steps without degrading the image. Layers and non-destructive editing are familiar concepts from professional design software, allowing changes to be made and reversed without permanently altering the original. By bringing these features into an AI tool, Google is making advanced editing more approachable for non-experts. This complements the custom-style features announced alongside the model and reflects growing competition in AI image tools. For workplaces, it points to increasingly capable editing options that staff can use with little technical training.\n   (TechCrunch — AI · 08 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy."
+}
