@@ -1,0 +1,478 @@
+{
+  "id": "2026-12-11",
+  "generated_at_iso": "2026-12-10T22:57:41.046794+00:00",
+  "date_range_label": "11 December 2026",
+  "subtitle": "Friday, 11 December 2026",
+  "editor_note": "Welcome to this edition, which turns the spotlight on the practical responsibilities that come with AI's rapid growth. From new safety measures in everyday chatbots and fresh data on AI's environmental footprint, to emerging rules in Europe and growing political debate over the infrastructure that powers these systems, these stories highlight how governments, companies and individuals are grappling with AI's real-world impact. We hope they help you consider both the opportunities and the duties of care that shape responsible AI adoption.",
+  "items": [
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source_name": "OpenAI",
+      "published_iso": "2026-12-09T18:00:00+00:00",
+      "summary": "OpenAI, the maker of ChatGPT, has partnered with AI company Moonshot to add new safeguards aimed at preventing violence-related harm during conversations with its chatbot. The new measures include in-chat warnings that appear when a conversation raises concerns, as well as temporary pauses on accounts in more serious cases. The goal is to intervene earlier, before a situation escalates, rather than relying only on after-the-fact reporting. This reflects a broader industry trend of building protective features directly into AI tools as they become more widely used by the public. For institutions considering AI in education or public services, it is a reminder that responsible deployment includes designing clear safety guardrails from the outset.",
+      "why_it_matters": "",
+      "relevance": 5
+    },
+    {
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source_name": "OpenAI",
+      "published_iso": "2026-12-09T09:00:00+00:00",
+      "summary": "OpenAI has published new research estimating how much energy, water and carbon emissions are involved in answering a single query to its ChatGPT and Codex tools. The findings aim to give a clearer, more transparent picture of AI's environmental cost, which has often been discussed without reliable figures. The company also explained its methodology and acknowledged the limits of its estimates, noting that real figures can vary by location and system. This matters because the energy and water demands of AI are becoming an important factor in planning data centres and national infrastructure, especially in water-scarce regions. For the UAE and wider Gulf, understanding these resource implications is relevant to balancing AI ambitions with sustainability goals.",
+      "why_it_matters": "",
+      "relevance": 5
+    },
+    {
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "source_name": "Hugging Face Blog",
+      "published_iso": "2026-12-10T00:00:00+00:00",
+      "summary": "Hugging Face, a widely used platform for sharing AI models and tools, has introduced a system for open, standardized reporting to support the European Union's AI Office in evaluating harmful manipulation by AI. The EU AI Office is the body responsible for overseeing the implementation of the EU's new AI Act, and 'harmful manipulation' refers to AI systems that could deceive or unduly influence people. The new reporting approach aims to make evaluations consistent and transparent, so that different AI systems can be assessed against common standards. This is part of a broader move toward clearer rules and accountability for AI across Europe. For public-sector bodies, it offers a useful example of how governments are building practical frameworks to test whether AI systems meet safety and ethics expectations.",
+      "why_it_matters": "",
+      "relevance": 5
+    },
+    {
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "source_name": "TechCrunch — AI",
+      "published_iso": "2026-12-10T21:14:59+00:00",
+      "summary": "A Google engineer, Jeff Klinger, has publicly resigned after 14 years at the company, citing concerns over what he described as a 'reckless pace of AI development' and the firm's shift away from its earlier commitments not to build AI weapons. His departure drew attention because it highlights internal tensions at major technology companies over how quickly and how responsibly AI is being advanced. Public resignations of this kind are relatively rare and signal that some employees feel ethical commitments are being set aside in favour of competition. The story reflects an ongoing debate about the balance between speed, commercial pressure and safety in AI development. For organisations adopting AI, it underscores the importance of clear principles and governance around how the technology is used.",
+      "why_it_matters": "",
+      "relevance": 5
+    },
+    {
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "source_name": "TechCrunch — AI",
+      "published_iso": "2026-12-09T20:53:13+00:00",
+      "summary": "US Senator Josh Hawley has introduced a bill proposing a moratorium, or temporary halt, on new data centre construction — notably the first such measure from a Republican lawmaker. Data centres are the large facilities that house the computing power behind AI and other digital services, and they consume significant amounts of energy, water and land. The move follows signs that data centres have become unpopular with many voters, particularly over local concerns about resource use and community impact. This growing political pushback could shape where and how AI infrastructure is built in the future. For policymakers everywhere, it illustrates that the expansion of AI is increasingly tied to public concerns about environmental and local costs, not just technological progress.",
+      "why_it_matters": "",
+      "relevance": 5
+    }
+  ],
+  "adaptive_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "warning",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "● DRAFT — for Policy & Strategy review",
+            "weight": "Bolder",
+            "wrap": true,
+            "color": "Warning"
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Friday, 11 December 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "Welcome to this edition, which turns the spotlight on the practical responsibilities that come with AI's rapid growth. From new safety measures in everyday chatbots and fresh data on AI's environmental footprint, to emerging rules in Europe and growing political debate over the infrastructure that powers these systems, these stories highlight how governments, companies and individuals are grappling with AI's real-world impact. We hope they help you consider both the opportunities and the duties of care that shape responsible AI adoption.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI, the maker of ChatGPT, has partnered with AI company Moonshot to add new safeguards aimed at preventing violence-related harm during conversations with its chatbot. The new measures include in-chat warnings that appear when a conversation raises concerns, as well as temporary pauses on accounts in more serious cases. The goal is to intervene earlier, before a situation escalates, rather than relying only on after-the-fact reporting. This reflects a broader industry trend of building protective features directly into AI tools as they become more widely used by the public. For institutions considering AI in education or public services, it is a reminder that responsible deployment includes designing clear safety guardrails from the outset.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 09 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI has published new research estimating how much energy, water and carbon emissions are involved in answering a single query to its ChatGPT and Codex tools. The findings aim to give a clearer, more transparent picture of AI's environmental cost, which has often been discussed without reliable figures. The company also explained its methodology and acknowledged the limits of its estimates, noting that real figures can vary by location and system. This matters because the energy and water demands of AI are becoming an important factor in planning data centres and national infrastructure, especially in water-scarce regions. For the UAE and wider Gulf, understanding these resource implications is relevant to balancing AI ambitions with sustainability goals.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 09 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](https://huggingface.co/blog/evaleval-eu-ai-office)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Hugging Face, a widely used platform for sharing AI models and tools, has introduced a system for open, standardized reporting to support the European Union's AI Office in evaluating harmful manipulation by AI. The EU AI Office is the body responsible for overseeing the implementation of the EU's new AI Act, and 'harmful manipulation' refers to AI systems that could deceive or unduly influence people. The new reporting approach aims to make evaluations consistent and transparent, so that different AI systems can be assessed against common standards. This is part of a broader move toward clearer rules and accountability for AI across Europe. For public-sector bodies, it offers a useful example of how governments are building practical frameworks to test whether AI systems meet safety and ethics expectations.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "Hugging Face Blog · 10 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. Google engineer resigns over ‘reckless pace of AI development’](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "A Google engineer, Jeff Klinger, has publicly resigned after 14 years at the company, citing concerns over what he described as a 'reckless pace of AI development' and the firm's shift away from its earlier commitments not to build AI weapons. His departure drew attention because it highlights internal tensions at major technology companies over how quickly and how responsibly AI is being advanced. Public resignations of this kind are relatively rare and signal that some employees feel ethical commitments are being set aside in favour of competition. The story reflects an ongoing debate about the balance between speed, commercial pressure and safety in AI development. For organisations adopting AI, it underscores the importance of clear principles and governance around how the technology is used.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 11 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. Senator Hawley introduces a data center moratorium bill, the first from a Republican](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "US Senator Josh Hawley has introduced a bill proposing a moratorium, or temporary halt, on new data centre construction — notably the first such measure from a Republican lawmaker. Data centres are the large facilities that house the computing power behind AI and other digital services, and they consume significant amounts of energy, water and land. The move follows signs that data centres have become unpopular with many voters, particularly over local concerns about resource use and community impact. This growing political pushback could shape where and how AI infrastructure is built in the future. For policymakers everywhere, it illustrates that the expansion of AI is increasingly tied to public concerns about environmental and local costs, not just technological progress.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 10 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "plain_text": "*** DRAFT — for Policy & Strategy review ***\n\nAI Pulse — Weekly AI News Digest\nFriday, 11 December 2026\n============================================================\nWelcome to this edition, which turns the spotlight on the practical responsibilities that come with AI's rapid growth. From new safety measures in everyday chatbots and fresh data on AI's environmental footprint, to emerging rules in Europe and growing political debate over the infrastructure that powers these systems, these stories highlight how governments, companies and individuals are grappling with AI's real-world impact. We hope they help you consider both the opportunities and the duties of care that shape responsible AI adoption.\n\n1. OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm\n   https://openai.com/index/violence-interventions-in-chatgpt\n   OpenAI, the maker of ChatGPT, has partnered with AI company Moonshot to add new safeguards aimed at preventing violence-related harm during conversations with its chatbot. The new measures include in-chat warnings that appear when a conversation raises concerns, as well as temporary pauses on accounts in more serious cases. The goal is to intervene earlier, before a situation escalates, rather than relying only on after-the-fact reporting. This reflects a broader industry trend of building protective features directly into AI tools as they become more widely used by the public. For institutions considering AI in education or public services, it is a reminder that responsible deployment includes designing clear safety guardrails from the outset.\n   (OpenAI · 09 Dec 2026)\n\n2. How much water and electricity does AI use?\n   https://openai.com/index/how-much-water-and-electricity-does-ai-use\n   OpenAI has published new research estimating how much energy, water and carbon emissions are involved in answering a single query to its ChatGPT and Codex tools. The findings aim to give a clearer, more transparent picture of AI's environmental cost, which has often been discussed without reliable figures. The company also explained its methodology and acknowledged the limits of its estimates, noting that real figures can vary by location and system. This matters because the energy and water demands of AI are becoming an important factor in planning data centres and national infrastructure, especially in water-scarce regions. For the UAE and wider Gulf, understanding these resource implications is relevant to balancing AI ambitions with sustainability goals.\n   (OpenAI · 09 Dec 2026)\n\n3. Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations\n   https://huggingface.co/blog/evaleval-eu-ai-office\n   Hugging Face, a widely used platform for sharing AI models and tools, has introduced a system for open, standardized reporting to support the European Union's AI Office in evaluating harmful manipulation by AI. The EU AI Office is the body responsible for overseeing the implementation of the EU's new AI Act, and 'harmful manipulation' refers to AI systems that could deceive or unduly influence people. The new reporting approach aims to make evaluations consistent and transparent, so that different AI systems can be assessed against common standards. This is part of a broader move toward clearer rules and accountability for AI across Europe. For public-sector bodies, it offers a useful example of how governments are building practical frameworks to test whether AI systems meet safety and ethics expectations.\n   (Hugging Face Blog · 10 Dec 2026)\n\n4. Google engineer resigns over ‘reckless pace of AI development’\n   https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/\n   A Google engineer, Jeff Klinger, has publicly resigned after 14 years at the company, citing concerns over what he described as a 'reckless pace of AI development' and the firm's shift away from its earlier commitments not to build AI weapons. His departure drew attention because it highlights internal tensions at major technology companies over how quickly and how responsibly AI is being advanced. Public resignations of this kind are relatively rare and signal that some employees feel ethical commitments are being set aside in favour of competition. The story reflects an ongoing debate about the balance between speed, commercial pressure and safety in AI development. For organisations adopting AI, it underscores the importance of clear principles and governance around how the technology is used.\n   (TechCrunch — AI · 11 Dec 2026)\n\n5. Senator Hawley introduces a data center moratorium bill, the first from a Republican\n   https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/\n   US Senator Josh Hawley has introduced a bill proposing a moratorium, or temporary halt, on new data centre construction — notably the first such measure from a Republican lawmaker. Data centres are the large facilities that house the computing power behind AI and other digital services, and they consume significant amounts of energy, water and land. The move follows signs that data centres have become unpopular with many voters, particularly over local concerns about resource use and community impact. This growing political pushback could shape where and how AI infrastructure is built in the future. For policymakers everywhere, it illustrates that the expansion of AI is increasingly tied to public concerns about environmental and local costs, not just technological progress.\n   (TechCrunch — AI · 10 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy.",
+  "broadcast_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Friday, 11 December 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "Welcome to this edition, which turns the spotlight on the practical responsibilities that come with AI's rapid growth. From new safety measures in everyday chatbots and fresh data on AI's environmental footprint, to emerging rules in Europe and growing political debate over the infrastructure that powers these systems, these stories highlight how governments, companies and individuals are grappling with AI's real-world impact. We hope they help you consider both the opportunities and the duties of care that shape responsible AI adoption.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI, the maker of ChatGPT, has partnered with AI company Moonshot to add new safeguards aimed at preventing violence-related harm during conversations with its chatbot. The new measures include in-chat warnings that appear when a conversation raises concerns, as well as temporary pauses on accounts in more serious cases. The goal is to intervene earlier, before a situation escalates, rather than relying only on after-the-fact reporting. This reflects a broader industry trend of building protective features directly into AI tools as they become more widely used by the public. For institutions considering AI in education or public services, it is a reminder that responsible deployment includes designing clear safety guardrails from the outset.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 09 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI has published new research estimating how much energy, water and carbon emissions are involved in answering a single query to its ChatGPT and Codex tools. The findings aim to give a clearer, more transparent picture of AI's environmental cost, which has often been discussed without reliable figures. The company also explained its methodology and acknowledged the limits of its estimates, noting that real figures can vary by location and system. This matters because the energy and water demands of AI are becoming an important factor in planning data centres and national infrastructure, especially in water-scarce regions. For the UAE and wider Gulf, understanding these resource implications is relevant to balancing AI ambitions with sustainability goals.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 09 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](https://huggingface.co/blog/evaleval-eu-ai-office)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Hugging Face, a widely used platform for sharing AI models and tools, has introduced a system for open, standardized reporting to support the European Union's AI Office in evaluating harmful manipulation by AI. The EU AI Office is the body responsible for overseeing the implementation of the EU's new AI Act, and 'harmful manipulation' refers to AI systems that could deceive or unduly influence people. The new reporting approach aims to make evaluations consistent and transparent, so that different AI systems can be assessed against common standards. This is part of a broader move toward clearer rules and accountability for AI across Europe. For public-sector bodies, it offers a useful example of how governments are building practical frameworks to test whether AI systems meet safety and ethics expectations.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "Hugging Face Blog · 10 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. Google engineer resigns over ‘reckless pace of AI development’](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "A Google engineer, Jeff Klinger, has publicly resigned after 14 years at the company, citing concerns over what he described as a 'reckless pace of AI development' and the firm's shift away from its earlier commitments not to build AI weapons. His departure drew attention because it highlights internal tensions at major technology companies over how quickly and how responsibly AI is being advanced. Public resignations of this kind are relatively rare and signal that some employees feel ethical commitments are being set aside in favour of competition. The story reflects an ongoing debate about the balance between speed, commercial pressure and safety in AI development. For organisations adopting AI, it underscores the importance of clear principles and governance around how the technology is used.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 11 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. Senator Hawley introduces a data center moratorium bill, the first from a Republican](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "US Senator Josh Hawley has introduced a bill proposing a moratorium, or temporary halt, on new data centre construction — notably the first such measure from a Republican lawmaker. Data centres are the large facilities that house the computing power behind AI and other digital services, and they consume significant amounts of energy, water and land. The move follows signs that data centres have become unpopular with many voters, particularly over local concerns about resource use and community impact. This growing political pushback could shape where and how AI infrastructure is built in the future. For policymakers everywhere, it illustrates that the expansion of AI is increasingly tied to public concerns about environmental and local costs, not just technological progress.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 10 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "broadcast_text": "AI Pulse — Weekly AI News Digest\nFriday, 11 December 2026\n============================================================\nWelcome to this edition, which turns the spotlight on the practical responsibilities that come with AI's rapid growth. From new safety measures in everyday chatbots and fresh data on AI's environmental footprint, to emerging rules in Europe and growing political debate over the infrastructure that powers these systems, these stories highlight how governments, companies and individuals are grappling with AI's real-world impact. We hope they help you consider both the opportunities and the duties of care that shape responsible AI adoption.\n\n1. OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm\n   https://openai.com/index/violence-interventions-in-chatgpt\n   OpenAI, the maker of ChatGPT, has partnered with AI company Moonshot to add new safeguards aimed at preventing violence-related harm during conversations with its chatbot. The new measures include in-chat warnings that appear when a conversation raises concerns, as well as temporary pauses on accounts in more serious cases. The goal is to intervene earlier, before a situation escalates, rather than relying only on after-the-fact reporting. This reflects a broader industry trend of building protective features directly into AI tools as they become more widely used by the public. For institutions considering AI in education or public services, it is a reminder that responsible deployment includes designing clear safety guardrails from the outset.\n   (OpenAI · 09 Dec 2026)\n\n2. How much water and electricity does AI use?\n   https://openai.com/index/how-much-water-and-electricity-does-ai-use\n   OpenAI has published new research estimating how much energy, water and carbon emissions are involved in answering a single query to its ChatGPT and Codex tools. The findings aim to give a clearer, more transparent picture of AI's environmental cost, which has often been discussed without reliable figures. The company also explained its methodology and acknowledged the limits of its estimates, noting that real figures can vary by location and system. This matters because the energy and water demands of AI are becoming an important factor in planning data centres and national infrastructure, especially in water-scarce regions. For the UAE and wider Gulf, understanding these resource implications is relevant to balancing AI ambitions with sustainability goals.\n   (OpenAI · 09 Dec 2026)\n\n3. Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations\n   https://huggingface.co/blog/evaleval-eu-ai-office\n   Hugging Face, a widely used platform for sharing AI models and tools, has introduced a system for open, standardized reporting to support the European Union's AI Office in evaluating harmful manipulation by AI. The EU AI Office is the body responsible for overseeing the implementation of the EU's new AI Act, and 'harmful manipulation' refers to AI systems that could deceive or unduly influence people. The new reporting approach aims to make evaluations consistent and transparent, so that different AI systems can be assessed against common standards. This is part of a broader move toward clearer rules and accountability for AI across Europe. For public-sector bodies, it offers a useful example of how governments are building practical frameworks to test whether AI systems meet safety and ethics expectations.\n   (Hugging Face Blog · 10 Dec 2026)\n\n4. Google engineer resigns over ‘reckless pace of AI development’\n   https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/\n   A Google engineer, Jeff Klinger, has publicly resigned after 14 years at the company, citing concerns over what he described as a 'reckless pace of AI development' and the firm's shift away from its earlier commitments not to build AI weapons. His departure drew attention because it highlights internal tensions at major technology companies over how quickly and how responsibly AI is being advanced. Public resignations of this kind are relatively rare and signal that some employees feel ethical commitments are being set aside in favour of competition. The story reflects an ongoing debate about the balance between speed, commercial pressure and safety in AI development. For organisations adopting AI, it underscores the importance of clear principles and governance around how the technology is used.\n   (TechCrunch — AI · 11 Dec 2026)\n\n5. Senator Hawley introduces a data center moratorium bill, the first from a Republican\n   https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/\n   US Senator Josh Hawley has introduced a bill proposing a moratorium, or temporary halt, on new data centre construction — notably the first such measure from a Republican lawmaker. Data centres are the large facilities that house the computing power behind AI and other digital services, and they consume significant amounts of energy, water and land. The move follows signs that data centres have become unpopular with many voters, particularly over local concerns about resource use and community impact. This growing political pushback could shape where and how AI infrastructure is built in the future. For policymakers everywhere, it illustrates that the expansion of AI is increasingly tied to public concerns about environmental and local costs, not just technological progress.\n   (TechCrunch — AI · 10 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy."
+}
