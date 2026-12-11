@@ -1,0 +1,478 @@
+{
+  "id": "2026-12-12",
+  "generated_at_iso": "2026-12-11T23:40:19.693634+00:00",
+  "date_range_label": "12 December 2026",
+  "subtitle": "Saturday, 12 December 2026",
+  "editor_note": "This edition looks at a major new AI model release alongside the policy debates shaping how these tools are governed and who gets to build them. We also highlight practical guidance on using AI responsibly, keeping both the opportunities and the safeguards in view. Our aim, as always, is to help you understand what these developments may mean for education, the workforce, and public service.",
+  "items": [
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source_name": "OpenAI",
+      "published_iso": "2026-12-11T19:00:00+00:00",
+      "summary": "OpenAI has announced GPT-6.3 Astra, which it describes as its most capable flagship model to date, designed for demanding and complex tasks. The company is positioning the model as a tool for professional and advanced work rather than only casual use. As with previous releases, it is expected to be made available through OpenAI's products and services over time. For organisations like Tamkeen, new flagship models matter because they often become the foundation for tools used in training, research, and administration. Understanding what each new model can and cannot do helps staff make informed decisions about where these tools fit into their work. It is worth noting that vendor announcements describe capabilities in the company's own terms, so independent testing over time offers a fuller picture.",
+      "why_it_matters": "",
+      "relevance": 8
+    },
+    {
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "source_name": "The Verge — AI",
+      "published_iso": "2026-12-11T19:00:00+00:00",
+      "summary": "According to The Verge, GPT-6.3 Astra can now process video and audio directly, rather than first converting them into still images and text transcripts as earlier systems did. This means the model can take in motion and sound as they naturally occur, which the company says makes its understanding more accurate and efficient. In practical terms, this could improve tasks such as analysing recorded lessons, understanding spoken instructions, or reviewing video content. For education and workforce development, tools that handle audio and video more naturally may open new possibilities for accessible and interactive learning. As with any new capability, the real-world reliability of these features will become clearer as people begin using them widely.",
+      "why_it_matters": "",
+      "relevance": 6
+    },
+    {
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "source_name": "The Verge — AI",
+      "published_iso": "2026-12-11T13:00:00+00:00",
+      "summary": "US Senator Elizabeth Warren, set to chair the Senate Banking Committee, has signalled plans to push for stronger accountability in the AI industry. In a public speech, she argued that companies and their executives should not be able to avoid civil or criminal responsibility for harms caused by their AI systems, raising the possibility of serious legal consequences. This reflects a broader trend of governments considering how to hold AI developers accountable rather than leaving oversight entirely to the companies themselves. For public-sector staff, it is a reminder that the rules governing AI are still being written and vary significantly between countries. How accountability is defined could shape which AI tools and providers are considered trustworthy for official use.",
+      "why_it_matters": "",
+      "relevance": 6
+    },
+    {
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "source_name": "OpenAI",
+      "published_iso": "2026-12-10T14:00:00+00:00",
+      "summary": "To mark Human Rights Day, OpenAI published guidance aimed at human rights defenders who use AI in their work. The resources focus on practical safety measures, including how to secure an account, manage personal data, and report concerns about misuse. The initiative acknowledges that AI tools can carry risks for people working in sensitive or high-pressure environments. For a public institution, this is a useful example of how responsible AI use includes protecting privacy and security, not just the technology's capabilities. The same principles — careful data handling and clear reporting channels — are relevant for any organisation introducing AI into its everyday operations.",
+      "why_it_matters": "",
+      "relevance": 5
+    },
+    {
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "source_name": "TechCrunch — AI",
+      "published_iso": "2026-12-11T16:05:06+00:00",
+      "summary": "TechCrunch reports that US officials are considering a form of 'soft nationalization' of advanced AI, bringing leading research closer to government oversight and control. A practical obstacle is that many top AI researchers would need security clearances, and factors such as foreign citizenship, past drug use, or unconventional lifestyles could complicate that process. This highlights a tension between attracting the best global talent and meeting strict government vetting requirements. The story is notable because it shows how national security concerns are increasingly shaping AI policy in major economies. For regions investing in AI talent, including the Gulf, it underlines how questions of workforce, nationality, and governance are becoming closely linked.",
+      "why_it_matters": "",
+      "relevance": 5
+    }
+  ],
+  "adaptive_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "warning",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "● DRAFT — for Policy & Strategy review",
+            "weight": "Bolder",
+            "wrap": true,
+            "color": "Warning"
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Saturday, 12 December 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "This edition looks at a major new AI model release alongside the policy debates shaping how these tools are governed and who gets to build them. We also highlight practical guidance on using AI responsibly, keeping both the opportunities and the safeguards in view. Our aim, as always, is to help you understand what these developments may mean for education, the workforce, and public service.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI has announced GPT-6.3 Astra, which it describes as its most capable flagship model to date, designed for demanding and complex tasks. The company is positioning the model as a tool for professional and advanced work rather than only casual use. As with previous releases, it is expected to be made available through OpenAI's products and services over time. For organisations like Tamkeen, new flagship models matter because they often become the foundation for tools used in training, research, and administration. Understanding what each new model can and cannot do helps staff make informed decisions about where these tools fit into their work. It is worth noting that vendor announcements describe capabilities in the company's own terms, so independent testing over time offers a fuller picture.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 11 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. OpenAI says GPT-6.3 Astra now natively understands video and audio](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "According to The Verge, GPT-6.3 Astra can now process video and audio directly, rather than first converting them into still images and text transcripts as earlier systems did. This means the model can take in motion and sound as they naturally occur, which the company says makes its understanding more accurate and efficient. In practical terms, this could improve tasks such as analysing recorded lessons, understanding spoken instructions, or reviewing video content. For education and workforce development, tools that handle audio and video more naturally may open new possibilities for accessible and interactive learning. As with any new capability, the real-world reliability of these features will become clearer as people begin using them widely.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 11 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. Elizabeth Warren is sharpening her knives for the AI industry](https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "US Senator Elizabeth Warren, set to chair the Senate Banking Committee, has signalled plans to push for stronger accountability in the AI industry. In a public speech, she argued that companies and their executives should not be able to avoid civil or criminal responsibility for harms caused by their AI systems, raising the possibility of serious legal consequences. This reflects a broader trend of governments considering how to hold AI developers accountable rather than leaving oversight entirely to the companies themselves. For public-sector staff, it is a reminder that the rules governing AI are still being written and vary significantly between countries. How accountability is defined could shape which AI tools and providers are considered trustworthy for official use.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 11 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. Honoring human rights defenders](https://openai.com/index/honoring-human-rights-defenders)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "To mark Human Rights Day, OpenAI published guidance aimed at human rights defenders who use AI in their work. The resources focus on practical safety measures, including how to secure an account, manage personal data, and report concerns about misuse. The initiative acknowledges that AI tools can carry risks for people working in sensitive or high-pressure environments. For a public institution, this is a useful example of how responsible AI use includes protecting privacy and security, not just the technology's capabilities. The same principles — careful data handling and clear reporting channels — are relevant for any organisation introducing AI into its everyday operations.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 10 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. Sex, drugs, and security clearances: The trouble with nationalizing AI](https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch reports that US officials are considering a form of 'soft nationalization' of advanced AI, bringing leading research closer to government oversight and control. A practical obstacle is that many top AI researchers would need security clearances, and factors such as foreign citizenship, past drug use, or unconventional lifestyles could complicate that process. This highlights a tension between attracting the best global talent and meeting strict government vetting requirements. The story is notable because it shows how national security concerns are increasingly shaping AI policy in major economies. For regions investing in AI talent, including the Gulf, it underlines how questions of workforce, nationality, and governance are becoming closely linked.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 11 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "plain_text": "*** DRAFT — for Policy & Strategy review ***\n\nAI Pulse — Weekly AI News Digest\nSaturday, 12 December 2026\n============================================================\nThis edition looks at a major new AI model release alongside the policy debates shaping how these tools are governed and who gets to build them. We also highlight practical guidance on using AI responsibly, keeping both the opportunities and the safeguards in view. Our aim, as always, is to help you understand what these developments may mean for education, the workforce, and public service.\n\n1. Introducing GPT‑6.3 Astra\n   https://openai.com/index/introducing-gpt-6-3-astra\n   OpenAI has announced GPT-6.3 Astra, which it describes as its most capable flagship model to date, designed for demanding and complex tasks. The company is positioning the model as a tool for professional and advanced work rather than only casual use. As with previous releases, it is expected to be made available through OpenAI's products and services over time. For organisations like Tamkeen, new flagship models matter because they often become the foundation for tools used in training, research, and administration. Understanding what each new model can and cannot do helps staff make informed decisions about where these tools fit into their work. It is worth noting that vendor announcements describe capabilities in the company's own terms, so independent testing over time offers a fuller picture.\n   (OpenAI · 11 Dec 2026)\n\n2. OpenAI says GPT-6.3 Astra now natively understands video and audio\n   https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra\n   According to The Verge, GPT-6.3 Astra can now process video and audio directly, rather than first converting them into still images and text transcripts as earlier systems did. This means the model can take in motion and sound as they naturally occur, which the company says makes its understanding more accurate and efficient. In practical terms, this could improve tasks such as analysing recorded lessons, understanding spoken instructions, or reviewing video content. For education and workforce development, tools that handle audio and video more naturally may open new possibilities for accessible and interactive learning. As with any new capability, the real-world reliability of these features will become clearer as people begin using them widely.\n   (The Verge — AI · 11 Dec 2026)\n\n3. Elizabeth Warren is sharpening her knives for the AI industry\n   https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang\n   US Senator Elizabeth Warren, set to chair the Senate Banking Committee, has signalled plans to push for stronger accountability in the AI industry. In a public speech, she argued that companies and their executives should not be able to avoid civil or criminal responsibility for harms caused by their AI systems, raising the possibility of serious legal consequences. This reflects a broader trend of governments considering how to hold AI developers accountable rather than leaving oversight entirely to the companies themselves. For public-sector staff, it is a reminder that the rules governing AI are still being written and vary significantly between countries. How accountability is defined could shape which AI tools and providers are considered trustworthy for official use.\n   (The Verge — AI · 11 Dec 2026)\n\n4. Honoring human rights defenders\n   https://openai.com/index/honoring-human-rights-defenders\n   To mark Human Rights Day, OpenAI published guidance aimed at human rights defenders who use AI in their work. The resources focus on practical safety measures, including how to secure an account, manage personal data, and report concerns about misuse. The initiative acknowledges that AI tools can carry risks for people working in sensitive or high-pressure environments. For a public institution, this is a useful example of how responsible AI use includes protecting privacy and security, not just the technology's capabilities. The same principles — careful data handling and clear reporting channels — are relevant for any organisation introducing AI into its everyday operations.\n   (OpenAI · 10 Dec 2026)\n\n5. Sex, drugs, and security clearances: The trouble with nationalizing AI\n   https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/\n   TechCrunch reports that US officials are considering a form of 'soft nationalization' of advanced AI, bringing leading research closer to government oversight and control. A practical obstacle is that many top AI researchers would need security clearances, and factors such as foreign citizenship, past drug use, or unconventional lifestyles could complicate that process. This highlights a tension between attracting the best global talent and meeting strict government vetting requirements. The story is notable because it shows how national security concerns are increasingly shaping AI policy in major economies. For regions investing in AI talent, including the Gulf, it underlines how questions of workforce, nationality, and governance are becoming closely linked.\n   (TechCrunch — AI · 11 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy.",
+  "broadcast_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Saturday, 12 December 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "This edition looks at a major new AI model release alongside the policy debates shaping how these tools are governed and who gets to build them. We also highlight practical guidance on using AI responsibly, keeping both the opportunities and the safeguards in view. Our aim, as always, is to help you understand what these developments may mean for education, the workforce, and public service.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI has announced GPT-6.3 Astra, which it describes as its most capable flagship model to date, designed for demanding and complex tasks. The company is positioning the model as a tool for professional and advanced work rather than only casual use. As with previous releases, it is expected to be made available through OpenAI's products and services over time. For organisations like Tamkeen, new flagship models matter because they often become the foundation for tools used in training, research, and administration. Understanding what each new model can and cannot do helps staff make informed decisions about where these tools fit into their work. It is worth noting that vendor announcements describe capabilities in the company's own terms, so independent testing over time offers a fuller picture.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 11 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. OpenAI says GPT-6.3 Astra now natively understands video and audio](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "According to The Verge, GPT-6.3 Astra can now process video and audio directly, rather than first converting them into still images and text transcripts as earlier systems did. This means the model can take in motion and sound as they naturally occur, which the company says makes its understanding more accurate and efficient. In practical terms, this could improve tasks such as analysing recorded lessons, understanding spoken instructions, or reviewing video content. For education and workforce development, tools that handle audio and video more naturally may open new possibilities for accessible and interactive learning. As with any new capability, the real-world reliability of these features will become clearer as people begin using them widely.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 11 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. Elizabeth Warren is sharpening her knives for the AI industry](https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "US Senator Elizabeth Warren, set to chair the Senate Banking Committee, has signalled plans to push for stronger accountability in the AI industry. In a public speech, she argued that companies and their executives should not be able to avoid civil or criminal responsibility for harms caused by their AI systems, raising the possibility of serious legal consequences. This reflects a broader trend of governments considering how to hold AI developers accountable rather than leaving oversight entirely to the companies themselves. For public-sector staff, it is a reminder that the rules governing AI are still being written and vary significantly between countries. How accountability is defined could shape which AI tools and providers are considered trustworthy for official use.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 11 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. Honoring human rights defenders](https://openai.com/index/honoring-human-rights-defenders)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "To mark Human Rights Day, OpenAI published guidance aimed at human rights defenders who use AI in their work. The resources focus on practical safety measures, including how to secure an account, manage personal data, and report concerns about misuse. The initiative acknowledges that AI tools can carry risks for people working in sensitive or high-pressure environments. For a public institution, this is a useful example of how responsible AI use includes protecting privacy and security, not just the technology's capabilities. The same principles — careful data handling and clear reporting channels — are relevant for any organisation introducing AI into its everyday operations.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 10 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. Sex, drugs, and security clearances: The trouble with nationalizing AI](https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch reports that US officials are considering a form of 'soft nationalization' of advanced AI, bringing leading research closer to government oversight and control. A practical obstacle is that many top AI researchers would need security clearances, and factors such as foreign citizenship, past drug use, or unconventional lifestyles could complicate that process. This highlights a tension between attracting the best global talent and meeting strict government vetting requirements. The story is notable because it shows how national security concerns are increasingly shaping AI policy in major economies. For regions investing in AI talent, including the Gulf, it underlines how questions of workforce, nationality, and governance are becoming closely linked.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 11 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "broadcast_text": "AI Pulse — Weekly AI News Digest\nSaturday, 12 December 2026\n============================================================\nThis edition looks at a major new AI model release alongside the policy debates shaping how these tools are governed and who gets to build them. We also highlight practical guidance on using AI responsibly, keeping both the opportunities and the safeguards in view. Our aim, as always, is to help you understand what these developments may mean for education, the workforce, and public service.\n\n1. Introducing GPT‑6.3 Astra\n   https://openai.com/index/introducing-gpt-6-3-astra\n   OpenAI has announced GPT-6.3 Astra, which it describes as its most capable flagship model to date, designed for demanding and complex tasks. The company is positioning the model as a tool for professional and advanced work rather than only casual use. As with previous releases, it is expected to be made available through OpenAI's products and services over time. For organisations like Tamkeen, new flagship models matter because they often become the foundation for tools used in training, research, and administration. Understanding what each new model can and cannot do helps staff make informed decisions about where these tools fit into their work. It is worth noting that vendor announcements describe capabilities in the company's own terms, so independent testing over time offers a fuller picture.\n   (OpenAI · 11 Dec 2026)\n\n2. OpenAI says GPT-6.3 Astra now natively understands video and audio\n   https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra\n   According to The Verge, GPT-6.3 Astra can now process video and audio directly, rather than first converting them into still images and text transcripts as earlier systems did. This means the model can take in motion and sound as they naturally occur, which the company says makes its understanding more accurate and efficient. In practical terms, this could improve tasks such as analysing recorded lessons, understanding spoken instructions, or reviewing video content. For education and workforce development, tools that handle audio and video more naturally may open new possibilities for accessible and interactive learning. As with any new capability, the real-world reliability of these features will become clearer as people begin using them widely.\n   (The Verge — AI · 11 Dec 2026)\n\n3. Elizabeth Warren is sharpening her knives for the AI industry\n   https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang\n   US Senator Elizabeth Warren, set to chair the Senate Banking Committee, has signalled plans to push for stronger accountability in the AI industry. In a public speech, she argued that companies and their executives should not be able to avoid civil or criminal responsibility for harms caused by their AI systems, raising the possibility of serious legal consequences. This reflects a broader trend of governments considering how to hold AI developers accountable rather than leaving oversight entirely to the companies themselves. For public-sector staff, it is a reminder that the rules governing AI are still being written and vary significantly between countries. How accountability is defined could shape which AI tools and providers are considered trustworthy for official use.\n   (The Verge — AI · 11 Dec 2026)\n\n4. Honoring human rights defenders\n   https://openai.com/index/honoring-human-rights-defenders\n   To mark Human Rights Day, OpenAI published guidance aimed at human rights defenders who use AI in their work. The resources focus on practical safety measures, including how to secure an account, manage personal data, and report concerns about misuse. The initiative acknowledges that AI tools can carry risks for people working in sensitive or high-pressure environments. For a public institution, this is a useful example of how responsible AI use includes protecting privacy and security, not just the technology's capabilities. The same principles — careful data handling and clear reporting channels — are relevant for any organisation introducing AI into its everyday operations.\n   (OpenAI · 10 Dec 2026)\n\n5. Sex, drugs, and security clearances: The trouble with nationalizing AI\n   https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/\n   TechCrunch reports that US officials are considering a form of 'soft nationalization' of advanced AI, bringing leading research closer to government oversight and control. A practical obstacle is that many top AI researchers would need security clearances, and factors such as foreign citizenship, past drug use, or unconventional lifestyles could complicate that process. This highlights a tension between attracting the best global talent and meeting strict government vetting requirements. The story is notable because it shows how national security concerns are increasingly shaping AI policy in major economies. For regions investing in AI talent, including the Gulf, it underlines how questions of workforce, nationality, and governance are becoming closely linked.\n   (TechCrunch — AI · 11 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy."
+}
