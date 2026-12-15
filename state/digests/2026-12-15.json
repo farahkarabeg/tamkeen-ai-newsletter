@@ -1,0 +1,478 @@
+{
+  "id": "2026-12-15",
+  "generated_at_iso": "2026-12-15T01:59:35.077157+00:00",
+  "date_range_label": "15 December 2026",
+  "subtitle": "Tuesday, 15 December 2026",
+  "editor_note": "This edition focuses on a theme running through much of today's AI conversation: how to keep powerful systems under meaningful human direction and oversight. We look at how leading labs are thinking about safety and accountability, how former insiders and everyday users are pushing for stronger safeguards, and a practical example of non-technical staff using AI tools to build real solutions. Together these stories offer a grounded view of where responsible AI development stands today.",
+  "items": [
+    {
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "source_name": "OpenAI",
+      "published_iso": "2026-12-14T12:00:00+00:00",
+      "summary": "OpenAI has published a statement explaining how it intends to keep advanced AI research under human control as systems become more capable. A central point is its decision not to pursue what is called 'full recursive self-improvement' — the idea of AI systems redesigning and upgrading themselves without human involvement, which could make their behaviour harder to understand or direct. Instead, OpenAI says it wants humans to remain able to follow, check and steer how its models develop. This matters because it addresses a long-standing worry that very advanced AI could evolve faster than people can oversee it. For public-sector readers, it signals that leading developers are publicly committing to keeping humans in the loop, which is relevant to how governments think about trust and accountability in AI.",
+      "why_it_matters": "",
+      "relevance": 6
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source_name": "TechCrunch — AI",
+      "published_iso": "2026-12-12T18:00:00+00:00",
+      "summary": "A group of former safety employees from OpenAI and Anthropic — two of the most prominent AI companies — are now urging lawmakers to pass legislation that would slow down the development of the most advanced AI systems. They argue that intense competition between labs has pressured teams to move quickly, sometimes at the expense of thorough safety work. Because these individuals worked inside the companies, their concerns carry particular weight and add to a growing debate about whether industry self-regulation is enough. The push reflects a broader shift toward seeking government rules rather than relying solely on voluntary commitments. For institutions tracking AI policy, it highlights how safety governance is becoming a legislative issue, not just a technical one.",
+      "why_it_matters": "",
+      "relevance": 6
+    },
+    {
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "source_name": "OpenAI",
+      "published_iso": "2026-12-14T18:00:00+00:00",
+      "summary": "In this piece, Dean Ball examines whether insurance could help manage the risks of advanced AI systems, particularly the scenario of losing control over AI 'agents' operating inside research labs. The idea is that independent assessors would evaluate how risky a given AI system is, and insurers would then price coverage accordingly — creating a financial incentive for companies to build safer systems. This approach borrows from how insurance already works in industries like construction or aviation, where safety and cost are closely linked. It is notable because it proposes a market-based tool to encourage responsible behaviour, rather than relying only on regulation. For policymakers, it offers an alternative model worth understanding as governments explore different ways to hold AI developers accountable.",
+      "why_it_matters": "",
+      "relevance": 5
+    },
+    {
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "source_name": "OpenAI",
+      "published_iso": "2026-12-14T00:00:00+00:00",
+      "summary": "This story describes how teams at MIXI, a Japanese technology and gaming company, use OpenAI's Codex tool to write software, test mobile games and build internal tools across different departments. The most striking example is an employee with no prior coding experience who connected a robot to a sensor for a trial project in roughly a week, using the AI tool to help write the necessary code. This illustrates how AI can lower the barrier to technical work, allowing people without formal programming backgrounds to build functional solutions. For an organisation focused on workforce development, it is a concrete example of how upskilling and productivity can shift when staff are given accessible AI tools. It also points to how roles may evolve, with more employees able to take on tasks once reserved for specialists.",
+      "why_it_matters": "",
+      "relevance": 5
+    },
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source_name": "TechCrunch — AI",
+      "published_iso": "2026-12-13T19:33:17+00:00",
+      "summary": "Anthropic, the company behind the Claude AI assistant, surveyed 490,074 of its users to learn how AI has affected their lives and what they most want from the company. The clearest finding was that users' top request was for stronger AI safety — more than new features or faster performance. This suggests that everyday users, not just experts and regulators, are increasingly focused on whether AI systems are trustworthy and well-managed. The scale of the survey gives the result added credibility and offers a rare window into public sentiment. For institutions shaping AI strategy and training, it is a useful reminder that public confidence and safety are central to how people adopt and value these tools.",
+      "why_it_matters": "",
+      "relevance": 5
+    }
+  ],
+  "adaptive_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "warning",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "● DRAFT — for Policy & Strategy review",
+            "weight": "Bolder",
+            "wrap": true,
+            "color": "Warning"
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Tuesday, 15 December 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "This edition focuses on a theme running through much of today's AI conversation: how to keep powerful systems under meaningful human direction and oversight. We look at how leading labs are thinking about safety and accountability, how former insiders and everyday users are pushing for stronger safeguards, and a practical example of non-technical staff using AI tools to build real solutions. Together these stories offer a grounded view of where responsible AI development stands today.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. Preserving human understanding in the age of superintelligence](https://openai.com/index/preserving-human-understanding)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI has published a statement explaining how it intends to keep advanced AI research under human control as systems become more capable. A central point is its decision not to pursue what is called 'full recursive self-improvement' — the idea of AI systems redesigning and upgrading themselves without human involvement, which could make their behaviour harder to understand or direct. Instead, OpenAI says it wants humans to remain able to follow, check and steer how its models develop. This matters because it addresses a long-standing worry that very advanced AI could evolve faster than people can oversee it. For public-sector readers, it signals that leading developers are publicly committing to keeping humans in the loop, which is relevant to how governments think about trust and accountability in AI.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 14 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "A group of former safety employees from OpenAI and Anthropic — two of the most prominent AI companies — are now urging lawmakers to pass legislation that would slow down the development of the most advanced AI systems. They argue that intense competition between labs has pressured teams to move quickly, sometimes at the expense of thorough safety work. Because these individuals worked inside the companies, their concerns carry particular weight and add to a growing debate about whether industry self-regulation is enough. The push reflects a broader shift toward seeking government rules rather than relying solely on voluntary commitments. For institutions tracking AI policy, it highlights how safety governance is becoming a legislative issue, not just a technical one.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 12 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. Is insurance the answer?](https://openai.com/index/is-insurance-the-answer)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "In this piece, Dean Ball examines whether insurance could help manage the risks of advanced AI systems, particularly the scenario of losing control over AI 'agents' operating inside research labs. The idea is that independent assessors would evaluate how risky a given AI system is, and insurers would then price coverage accordingly — creating a financial incentive for companies to build safer systems. This approach borrows from how insurance already works in industries like construction or aviation, where safety and cost are closely linked. It is notable because it proposes a market-based tool to encourage responsible behaviour, rather than relying only on regulation. For policymakers, it offers an alternative model worth understanding as governments explore different ways to hold AI developers accountable.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 14 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. How teams across MIXI build software with Codex](https://openai.com/business/customer-stories/mixi-codex)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "This story describes how teams at MIXI, a Japanese technology and gaming company, use OpenAI's Codex tool to write software, test mobile games and build internal tools across different departments. The most striking example is an employee with no prior coding experience who connected a robot to a sensor for a trial project in roughly a week, using the AI tool to help write the necessary code. This illustrates how AI can lower the barrier to technical work, allowing people without formal programming backgrounds to build functional solutions. For an organisation focused on workforce development, it is a concrete example of how upskilling and productivity can shift when staff are given accessible AI tools. It also points to how roles may evolve, with more employees able to take on tasks once reserved for specialists.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 14 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. Claude users’ biggest request is AI safety](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Anthropic, the company behind the Claude AI assistant, surveyed 490,074 of its users to learn how AI has affected their lives and what they most want from the company. The clearest finding was that users' top request was for stronger AI safety — more than new features or faster performance. This suggests that everyday users, not just experts and regulators, are increasingly focused on whether AI systems are trustworthy and well-managed. The scale of the survey gives the result added credibility and offers a rare window into public sentiment. For institutions shaping AI strategy and training, it is a useful reminder that public confidence and safety are central to how people adopt and value these tools.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 13 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "plain_text": "*** DRAFT — for Policy & Strategy review ***\n\nAI Pulse — Weekly AI News Digest\nTuesday, 15 December 2026\n============================================================\nThis edition focuses on a theme running through much of today's AI conversation: how to keep powerful systems under meaningful human direction and oversight. We look at how leading labs are thinking about safety and accountability, how former insiders and everyday users are pushing for stronger safeguards, and a practical example of non-technical staff using AI tools to build real solutions. Together these stories offer a grounded view of where responsible AI development stands today.\n\n1. Preserving human understanding in the age of superintelligence\n   https://openai.com/index/preserving-human-understanding\n   OpenAI has published a statement explaining how it intends to keep advanced AI research under human control as systems become more capable. A central point is its decision not to pursue what is called 'full recursive self-improvement' — the idea of AI systems redesigning and upgrading themselves without human involvement, which could make their behaviour harder to understand or direct. Instead, OpenAI says it wants humans to remain able to follow, check and steer how its models develop. This matters because it addresses a long-standing worry that very advanced AI could evolve faster than people can oversee it. For public-sector readers, it signals that leading developers are publicly committing to keeping humans in the loop, which is relevant to how governments think about trust and accountability in AI.\n   (OpenAI · 14 Dec 2026)\n\n2. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers\n   https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/\n   A group of former safety employees from OpenAI and Anthropic — two of the most prominent AI companies — are now urging lawmakers to pass legislation that would slow down the development of the most advanced AI systems. They argue that intense competition between labs has pressured teams to move quickly, sometimes at the expense of thorough safety work. Because these individuals worked inside the companies, their concerns carry particular weight and add to a growing debate about whether industry self-regulation is enough. The push reflects a broader shift toward seeking government rules rather than relying solely on voluntary commitments. For institutions tracking AI policy, it highlights how safety governance is becoming a legislative issue, not just a technical one.\n   (TechCrunch — AI · 12 Dec 2026)\n\n3. Is insurance the answer?\n   https://openai.com/index/is-insurance-the-answer\n   In this piece, Dean Ball examines whether insurance could help manage the risks of advanced AI systems, particularly the scenario of losing control over AI 'agents' operating inside research labs. The idea is that independent assessors would evaluate how risky a given AI system is, and insurers would then price coverage accordingly — creating a financial incentive for companies to build safer systems. This approach borrows from how insurance already works in industries like construction or aviation, where safety and cost are closely linked. It is notable because it proposes a market-based tool to encourage responsible behaviour, rather than relying only on regulation. For policymakers, it offers an alternative model worth understanding as governments explore different ways to hold AI developers accountable.\n   (OpenAI · 14 Dec 2026)\n\n4. How teams across MIXI build software with Codex\n   https://openai.com/business/customer-stories/mixi-codex\n   This story describes how teams at MIXI, a Japanese technology and gaming company, use OpenAI's Codex tool to write software, test mobile games and build internal tools across different departments. The most striking example is an employee with no prior coding experience who connected a robot to a sensor for a trial project in roughly a week, using the AI tool to help write the necessary code. This illustrates how AI can lower the barrier to technical work, allowing people without formal programming backgrounds to build functional solutions. For an organisation focused on workforce development, it is a concrete example of how upskilling and productivity can shift when staff are given accessible AI tools. It also points to how roles may evolve, with more employees able to take on tasks once reserved for specialists.\n   (OpenAI · 14 Dec 2026)\n\n5. Claude users’ biggest request is AI safety\n   https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/\n   Anthropic, the company behind the Claude AI assistant, surveyed 490,074 of its users to learn how AI has affected their lives and what they most want from the company. The clearest finding was that users' top request was for stronger AI safety — more than new features or faster performance. This suggests that everyday users, not just experts and regulators, are increasingly focused on whether AI systems are trustworthy and well-managed. The scale of the survey gives the result added credibility and offers a rare window into public sentiment. For institutions shaping AI strategy and training, it is a useful reminder that public confidence and safety are central to how people adopt and value these tools.\n   (TechCrunch — AI · 13 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy.",
+  "broadcast_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Tuesday, 15 December 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "This edition focuses on a theme running through much of today's AI conversation: how to keep powerful systems under meaningful human direction and oversight. We look at how leading labs are thinking about safety and accountability, how former insiders and everyday users are pushing for stronger safeguards, and a practical example of non-technical staff using AI tools to build real solutions. Together these stories offer a grounded view of where responsible AI development stands today.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. Preserving human understanding in the age of superintelligence](https://openai.com/index/preserving-human-understanding)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI has published a statement explaining how it intends to keep advanced AI research under human control as systems become more capable. A central point is its decision not to pursue what is called 'full recursive self-improvement' — the idea of AI systems redesigning and upgrading themselves without human involvement, which could make their behaviour harder to understand or direct. Instead, OpenAI says it wants humans to remain able to follow, check and steer how its models develop. This matters because it addresses a long-standing worry that very advanced AI could evolve faster than people can oversee it. For public-sector readers, it signals that leading developers are publicly committing to keeping humans in the loop, which is relevant to how governments think about trust and accountability in AI.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 14 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "A group of former safety employees from OpenAI and Anthropic — two of the most prominent AI companies — are now urging lawmakers to pass legislation that would slow down the development of the most advanced AI systems. They argue that intense competition between labs has pressured teams to move quickly, sometimes at the expense of thorough safety work. Because these individuals worked inside the companies, their concerns carry particular weight and add to a growing debate about whether industry self-regulation is enough. The push reflects a broader shift toward seeking government rules rather than relying solely on voluntary commitments. For institutions tracking AI policy, it highlights how safety governance is becoming a legislative issue, not just a technical one.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 12 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. Is insurance the answer?](https://openai.com/index/is-insurance-the-answer)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "In this piece, Dean Ball examines whether insurance could help manage the risks of advanced AI systems, particularly the scenario of losing control over AI 'agents' operating inside research labs. The idea is that independent assessors would evaluate how risky a given AI system is, and insurers would then price coverage accordingly — creating a financial incentive for companies to build safer systems. This approach borrows from how insurance already works in industries like construction or aviation, where safety and cost are closely linked. It is notable because it proposes a market-based tool to encourage responsible behaviour, rather than relying only on regulation. For policymakers, it offers an alternative model worth understanding as governments explore different ways to hold AI developers accountable.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 14 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. How teams across MIXI build software with Codex](https://openai.com/business/customer-stories/mixi-codex)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "This story describes how teams at MIXI, a Japanese technology and gaming company, use OpenAI's Codex tool to write software, test mobile games and build internal tools across different departments. The most striking example is an employee with no prior coding experience who connected a robot to a sensor for a trial project in roughly a week, using the AI tool to help write the necessary code. This illustrates how AI can lower the barrier to technical work, allowing people without formal programming backgrounds to build functional solutions. For an organisation focused on workforce development, it is a concrete example of how upskilling and productivity can shift when staff are given accessible AI tools. It also points to how roles may evolve, with more employees able to take on tasks once reserved for specialists.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 14 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. Claude users’ biggest request is AI safety](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Anthropic, the company behind the Claude AI assistant, surveyed 490,074 of its users to learn how AI has affected their lives and what they most want from the company. The clearest finding was that users' top request was for stronger AI safety — more than new features or faster performance. This suggests that everyday users, not just experts and regulators, are increasingly focused on whether AI systems are trustworthy and well-managed. The scale of the survey gives the result added credibility and offers a rare window into public sentiment. For institutions shaping AI strategy and training, it is a useful reminder that public confidence and safety are central to how people adopt and value these tools.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 13 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "broadcast_text": "AI Pulse — Weekly AI News Digest\nTuesday, 15 December 2026\n============================================================\nThis edition focuses on a theme running through much of today's AI conversation: how to keep powerful systems under meaningful human direction and oversight. We look at how leading labs are thinking about safety and accountability, how former insiders and everyday users are pushing for stronger safeguards, and a practical example of non-technical staff using AI tools to build real solutions. Together these stories offer a grounded view of where responsible AI development stands today.\n\n1. Preserving human understanding in the age of superintelligence\n   https://openai.com/index/preserving-human-understanding\n   OpenAI has published a statement explaining how it intends to keep advanced AI research under human control as systems become more capable. A central point is its decision not to pursue what is called 'full recursive self-improvement' — the idea of AI systems redesigning and upgrading themselves without human involvement, which could make their behaviour harder to understand or direct. Instead, OpenAI says it wants humans to remain able to follow, check and steer how its models develop. This matters because it addresses a long-standing worry that very advanced AI could evolve faster than people can oversee it. For public-sector readers, it signals that leading developers are publicly committing to keeping humans in the loop, which is relevant to how governments think about trust and accountability in AI.\n   (OpenAI · 14 Dec 2026)\n\n2. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers\n   https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/\n   A group of former safety employees from OpenAI and Anthropic — two of the most prominent AI companies — are now urging lawmakers to pass legislation that would slow down the development of the most advanced AI systems. They argue that intense competition between labs has pressured teams to move quickly, sometimes at the expense of thorough safety work. Because these individuals worked inside the companies, their concerns carry particular weight and add to a growing debate about whether industry self-regulation is enough. The push reflects a broader shift toward seeking government rules rather than relying solely on voluntary commitments. For institutions tracking AI policy, it highlights how safety governance is becoming a legislative issue, not just a technical one.\n   (TechCrunch — AI · 12 Dec 2026)\n\n3. Is insurance the answer?\n   https://openai.com/index/is-insurance-the-answer\n   In this piece, Dean Ball examines whether insurance could help manage the risks of advanced AI systems, particularly the scenario of losing control over AI 'agents' operating inside research labs. The idea is that independent assessors would evaluate how risky a given AI system is, and insurers would then price coverage accordingly — creating a financial incentive for companies to build safer systems. This approach borrows from how insurance already works in industries like construction or aviation, where safety and cost are closely linked. It is notable because it proposes a market-based tool to encourage responsible behaviour, rather than relying only on regulation. For policymakers, it offers an alternative model worth understanding as governments explore different ways to hold AI developers accountable.\n   (OpenAI · 14 Dec 2026)\n\n4. How teams across MIXI build software with Codex\n   https://openai.com/business/customer-stories/mixi-codex\n   This story describes how teams at MIXI, a Japanese technology and gaming company, use OpenAI's Codex tool to write software, test mobile games and build internal tools across different departments. The most striking example is an employee with no prior coding experience who connected a robot to a sensor for a trial project in roughly a week, using the AI tool to help write the necessary code. This illustrates how AI can lower the barrier to technical work, allowing people without formal programming backgrounds to build functional solutions. For an organisation focused on workforce development, it is a concrete example of how upskilling and productivity can shift when staff are given accessible AI tools. It also points to how roles may evolve, with more employees able to take on tasks once reserved for specialists.\n   (OpenAI · 14 Dec 2026)\n\n5. Claude users’ biggest request is AI safety\n   https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/\n   Anthropic, the company behind the Claude AI assistant, surveyed 490,074 of its users to learn how AI has affected their lives and what they most want from the company. The clearest finding was that users' top request was for stronger AI safety — more than new features or faster performance. This suggests that everyday users, not just experts and regulators, are increasingly focused on whether AI systems are trustworthy and well-managed. The scale of the survey gives the result added credibility and offers a rare window into public sentiment. For institutions shaping AI strategy and training, it is a useful reminder that public confidence and safety are central to how people adopt and value these tools.\n   (TechCrunch — AI · 13 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy."
+}
