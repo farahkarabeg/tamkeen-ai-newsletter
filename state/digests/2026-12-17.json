@@ -1,0 +1,478 @@
+{
+  "id": "2026-12-17",
+  "generated_at_iso": "2026-12-17T13:19:18.408843+00:00",
+  "date_range_label": "17 December 2026",
+  "subtitle": "Thursday, 17 December 2026",
+  "editor_note": "Welcome to this edition, where we take stock of how artificial intelligence has evolved over the past year and examine the growing questions around how it is governed. Several of this issue's stories focus on education and on the safeguards — legal, regulatory, and voluntary — that shape how AI is built and used. Together they offer a grounded view of where the technology stands and why responsible oversight matters for institutions like ours.",
+  "items": [
+    {
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source_name": "MIT Technology Review — AI",
+      "published_iso": "2026-12-17T09:40:09+00:00",
+      "summary": "MIT Technology Review published a year-in-review feature using ten charts to illustrate the major shifts in AI during 2026. It highlights how the technology has been used both for beneficial purposes, such as solving difficult mathematical problems, and for harmful ones, including large-scale cyberattacks, while some systems have begun to improve themselves. A recurring theme is the concentration of AI capability among a small number of countries and companies, with China closing the gap on the United States. For an organisation focused on human-capital and national advancement, these trends underline how access to AI expertise and infrastructure is becoming a source of global influence. The piece is a useful, non-technical overview of where the field stands and the direction it is heading.",
+      "why_it_matters": "",
+      "relevance": 7
+    },
+    {
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "source_name": "The Verge — AI",
+      "published_iso": "2026-12-16T18:20:59+00:00",
+      "summary": "Google has reversed a policy that required its education products to include AI-generated summaries and related features, following a settlement with the US Federal Trade Commission. In a blog post, a Google education executive said school administrators would soon be able to choose a version of Search that does not include AI overviews. The company had previously argued that AI and Search were too tightly integrated to separate, so this reversal marks a notable shift. The change gives schools more control over whether students encounter AI-generated content during everyday searches. For education-focused institutions, it signals a growing expectation that AI in learning environments should be optional and subject to administrator oversight.",
+      "why_it_matters": "",
+      "relevance": 6
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source_name": "TechCrunch — AI",
+      "published_iso": "2026-12-17T00:21:58+00:00",
+      "summary": "Former researchers from OpenAI and Anthropic have submitted sworn statements alleging that commercial pressures led both companies to weaken their own AI safety standards in order to stay competitive. The statements suggest that intense competition, employee financial incentives, and the race to release products may have undermined the companies' ability to properly police their safety practices. This is significant because both firms have publicly positioned themselves as leaders in responsible AI development. The allegations raise broader questions about whether companies can reliably govern themselves when profit and competition are at stake. For public-sector bodies, it reinforces the case for independent oversight rather than relying solely on industry self-regulation.",
+      "why_it_matters": "",
+      "relevance": 6
+    },
+    {
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "source_name": "TechCrunch — AI",
+      "published_iso": "2026-12-16T20:48:54+00:00",
+      "summary": "Four US state attorneys general have argued that they do not need new legislation to address the risks of advanced, or 'frontier', AI systems. Instead, they intend to rely on long-established legal principles — such as negligence and public nuisance laws — to challenge AI development they consider potentially dangerous. This approach would allow them to act now rather than waiting for lawmakers to pass dedicated AI safety laws, which can take years. It reflects a growing view that existing legal tools can already hold AI developers accountable for harm. For policymakers watching how AI governance evolves, this illustrates one practical path for regulating the technology through existing frameworks.",
+      "why_it_matters": "",
+      "relevance": 6
+    },
+    {
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "source_name": "TechCrunch — AI",
+      "published_iso": "2026-12-16T17:39:53+00:00",
+      "summary": "In a related development, TechCrunch reported that Google will allow schools to switch off AI features in Search as part of a one-billion-dollar settlement with the Federal Trade Commission. The company had earlier maintained that AI and Search were too deeply connected to be separated without schools losing access to Search altogether. The size of the settlement and the policy change together signal meaningful regulatory pressure on how AI is deployed in educational settings. The outcome gives schools a clearer choice about the role AI plays in students' online research. For education institutions, it is a concrete example of regulators intervening to protect younger users and preserve institutional control over classroom tools.",
+      "why_it_matters": "",
+      "relevance": 6
+    }
+  ],
+  "adaptive_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "warning",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "● DRAFT — for Policy & Strategy review",
+            "weight": "Bolder",
+            "wrap": true,
+            "color": "Warning"
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Thursday, 17 December 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "Welcome to this edition, where we take stock of how artificial intelligence has evolved over the past year and examine the growing questions around how it is governed. Several of this issue's stories focus on education and on the safeguards — legal, regulatory, and voluntary — that shape how AI is built and used. Together they offer a grounded view of where the technology stands and why responsible oversight matters for institutions like ours.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. These 10 charts show what changed in AI in 2026](https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "MIT Technology Review published a year-in-review feature using ten charts to illustrate the major shifts in AI during 2026. It highlights how the technology has been used both for beneficial purposes, such as solving difficult mathematical problems, and for harmful ones, including large-scale cyberattacks, while some systems have begun to improve themselves. A recurring theme is the concentration of AI capability among a small number of countries and companies, with China closing the gap on the United States. For an organisation focused on human-capital and national advancement, these trends underline how access to AI expertise and infrastructure is becoming a source of global influence. The piece is a useful, non-technical overview of where the field stands and the direction it is heading.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "MIT Technology Review — AI · 17 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. Google scraps plan to force schools to allow AI summaries to use search](https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Google has reversed a policy that required its education products to include AI-generated summaries and related features, following a settlement with the US Federal Trade Commission. In a blog post, a Google education executive said school administrators would soon be able to choose a version of Search that does not include AI overviews. The company had previously argued that AI and Search were too tightly integrated to separate, so this reversal marks a notable shift. The change gives schools more control over whether students encounter AI-generated content during everyday searches. For education-focused institutions, it signals a growing expectation that AI in learning environments should be optional and subject to administrator oversight.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 16 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Former researchers from OpenAI and Anthropic have submitted sworn statements alleging that commercial pressures led both companies to weaken their own AI safety standards in order to stay competitive. The statements suggest that intense competition, employee financial incentives, and the race to release products may have undermined the companies' ability to properly police their safety practices. This is significant because both firms have publicly positioned themselves as leaders in responsible AI development. The allegations raise broader questions about whether companies can reliably govern themselves when profit and competition are at stake. For public-sector bodies, it reinforces the case for independent oversight rather than relying solely on industry self-regulation.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 17 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. State AGs say they don’t need new laws to rein in frontier AI](https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Four US state attorneys general have argued that they do not need new legislation to address the risks of advanced, or 'frontier', AI systems. Instead, they intend to rely on long-established legal principles — such as negligence and public nuisance laws — to challenge AI development they consider potentially dangerous. This approach would allow them to act now rather than waiting for lawmakers to pass dedicated AI safety laws, which can take years. It reflects a growing view that existing legal tools can already hold AI developers accountable for harm. For policymakers watching how AI governance evolves, this illustrates one practical path for regulating the technology through existing frameworks.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 17 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. Google will let schools switch off AI in Search after $1B FTC settlement](https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "In a related development, TechCrunch reported that Google will allow schools to switch off AI features in Search as part of a one-billion-dollar settlement with the Federal Trade Commission. The company had earlier maintained that AI and Search were too deeply connected to be separated without schools losing access to Search altogether. The size of the settlement and the policy change together signal meaningful regulatory pressure on how AI is deployed in educational settings. The outcome gives schools a clearer choice about the role AI plays in students' online research. For education institutions, it is a concrete example of regulators intervening to protect younger users and preserve institutional control over classroom tools.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 16 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "plain_text": "*** DRAFT — for Policy & Strategy review ***\n\nAI Pulse — Weekly AI News Digest\nThursday, 17 December 2026\n============================================================\nWelcome to this edition, where we take stock of how artificial intelligence has evolved over the past year and examine the growing questions around how it is governed. Several of this issue's stories focus on education and on the safeguards — legal, regulatory, and voluntary — that shape how AI is built and used. Together they offer a grounded view of where the technology stands and why responsible oversight matters for institutions like ours.\n\n1. These 10 charts show what changed in AI in 2026\n   https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/\n   MIT Technology Review published a year-in-review feature using ten charts to illustrate the major shifts in AI during 2026. It highlights how the technology has been used both for beneficial purposes, such as solving difficult mathematical problems, and for harmful ones, including large-scale cyberattacks, while some systems have begun to improve themselves. A recurring theme is the concentration of AI capability among a small number of countries and companies, with China closing the gap on the United States. For an organisation focused on human-capital and national advancement, these trends underline how access to AI expertise and infrastructure is becoming a source of global influence. The piece is a useful, non-technical overview of where the field stands and the direction it is heading.\n   (MIT Technology Review — AI · 17 Dec 2026)\n\n2. Google scraps plan to force schools to allow AI summaries to use search\n   https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc\n   Google has reversed a policy that required its education products to include AI-generated summaries and related features, following a settlement with the US Federal Trade Commission. In a blog post, a Google education executive said school administrators would soon be able to choose a version of Search that does not include AI overviews. The company had previously argued that AI and Search were too tightly integrated to separate, so this reversal marks a notable shift. The change gives schools more control over whether students encounter AI-generated content during everyday searches. For education-focused institutions, it signals a growing expectation that AI in learning environments should be optional and subject to administrator oversight.\n   (The Verge — AI · 16 Dec 2026)\n\n3. Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive\n   https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/\n   Former researchers from OpenAI and Anthropic have submitted sworn statements alleging that commercial pressures led both companies to weaken their own AI safety standards in order to stay competitive. The statements suggest that intense competition, employee financial incentives, and the race to release products may have undermined the companies' ability to properly police their safety practices. This is significant because both firms have publicly positioned themselves as leaders in responsible AI development. The allegations raise broader questions about whether companies can reliably govern themselves when profit and competition are at stake. For public-sector bodies, it reinforces the case for independent oversight rather than relying solely on industry self-regulation.\n   (TechCrunch — AI · 17 Dec 2026)\n\n4. State AGs say they don’t need new laws to rein in frontier AI\n   https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/\n   Four US state attorneys general have argued that they do not need new legislation to address the risks of advanced, or 'frontier', AI systems. Instead, they intend to rely on long-established legal principles — such as negligence and public nuisance laws — to challenge AI development they consider potentially dangerous. This approach would allow them to act now rather than waiting for lawmakers to pass dedicated AI safety laws, which can take years. It reflects a growing view that existing legal tools can already hold AI developers accountable for harm. For policymakers watching how AI governance evolves, this illustrates one practical path for regulating the technology through existing frameworks.\n   (TechCrunch — AI · 17 Dec 2026)\n\n5. Google will let schools switch off AI in Search after $1B FTC settlement\n   https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/\n   In a related development, TechCrunch reported that Google will allow schools to switch off AI features in Search as part of a one-billion-dollar settlement with the Federal Trade Commission. The company had earlier maintained that AI and Search were too deeply connected to be separated without schools losing access to Search altogether. The size of the settlement and the policy change together signal meaningful regulatory pressure on how AI is deployed in educational settings. The outcome gives schools a clearer choice about the role AI plays in students' online research. For education institutions, it is a concrete example of regulators intervening to protect younger users and preserve institutional control over classroom tools.\n   (TechCrunch — AI · 16 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy.",
+  "broadcast_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Thursday, 17 December 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "Welcome to this edition, where we take stock of how artificial intelligence has evolved over the past year and examine the growing questions around how it is governed. Several of this issue's stories focus on education and on the safeguards — legal, regulatory, and voluntary — that shape how AI is built and used. Together they offer a grounded view of where the technology stands and why responsible oversight matters for institutions like ours.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. These 10 charts show what changed in AI in 2026](https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "MIT Technology Review published a year-in-review feature using ten charts to illustrate the major shifts in AI during 2026. It highlights how the technology has been used both for beneficial purposes, such as solving difficult mathematical problems, and for harmful ones, including large-scale cyberattacks, while some systems have begun to improve themselves. A recurring theme is the concentration of AI capability among a small number of countries and companies, with China closing the gap on the United States. For an organisation focused on human-capital and national advancement, these trends underline how access to AI expertise and infrastructure is becoming a source of global influence. The piece is a useful, non-technical overview of where the field stands and the direction it is heading.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "MIT Technology Review — AI · 17 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. Google scraps plan to force schools to allow AI summaries to use search](https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Google has reversed a policy that required its education products to include AI-generated summaries and related features, following a settlement with the US Federal Trade Commission. In a blog post, a Google education executive said school administrators would soon be able to choose a version of Search that does not include AI overviews. The company had previously argued that AI and Search were too tightly integrated to separate, so this reversal marks a notable shift. The change gives schools more control over whether students encounter AI-generated content during everyday searches. For education-focused institutions, it signals a growing expectation that AI in learning environments should be optional and subject to administrator oversight.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 16 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Former researchers from OpenAI and Anthropic have submitted sworn statements alleging that commercial pressures led both companies to weaken their own AI safety standards in order to stay competitive. The statements suggest that intense competition, employee financial incentives, and the race to release products may have undermined the companies' ability to properly police their safety practices. This is significant because both firms have publicly positioned themselves as leaders in responsible AI development. The allegations raise broader questions about whether companies can reliably govern themselves when profit and competition are at stake. For public-sector bodies, it reinforces the case for independent oversight rather than relying solely on industry self-regulation.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 17 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. State AGs say they don’t need new laws to rein in frontier AI](https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Four US state attorneys general have argued that they do not need new legislation to address the risks of advanced, or 'frontier', AI systems. Instead, they intend to rely on long-established legal principles — such as negligence and public nuisance laws — to challenge AI development they consider potentially dangerous. This approach would allow them to act now rather than waiting for lawmakers to pass dedicated AI safety laws, which can take years. It reflects a growing view that existing legal tools can already hold AI developers accountable for harm. For policymakers watching how AI governance evolves, this illustrates one practical path for regulating the technology through existing frameworks.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 17 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. Google will let schools switch off AI in Search after $1B FTC settlement](https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "In a related development, TechCrunch reported that Google will allow schools to switch off AI features in Search as part of a one-billion-dollar settlement with the Federal Trade Commission. The company had earlier maintained that AI and Search were too deeply connected to be separated without schools losing access to Search altogether. The size of the settlement and the policy change together signal meaningful regulatory pressure on how AI is deployed in educational settings. The outcome gives schools a clearer choice about the role AI plays in students' online research. For education institutions, it is a concrete example of regulators intervening to protect younger users and preserve institutional control over classroom tools.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 16 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "broadcast_text": "AI Pulse — Weekly AI News Digest\nThursday, 17 December 2026\n============================================================\nWelcome to this edition, where we take stock of how artificial intelligence has evolved over the past year and examine the growing questions around how it is governed. Several of this issue's stories focus on education and on the safeguards — legal, regulatory, and voluntary — that shape how AI is built and used. Together they offer a grounded view of where the technology stands and why responsible oversight matters for institutions like ours.\n\n1. These 10 charts show what changed in AI in 2026\n   https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/\n   MIT Technology Review published a year-in-review feature using ten charts to illustrate the major shifts in AI during 2026. It highlights how the technology has been used both for beneficial purposes, such as solving difficult mathematical problems, and for harmful ones, including large-scale cyberattacks, while some systems have begun to improve themselves. A recurring theme is the concentration of AI capability among a small number of countries and companies, with China closing the gap on the United States. For an organisation focused on human-capital and national advancement, these trends underline how access to AI expertise and infrastructure is becoming a source of global influence. The piece is a useful, non-technical overview of where the field stands and the direction it is heading.\n   (MIT Technology Review — AI · 17 Dec 2026)\n\n2. Google scraps plan to force schools to allow AI summaries to use search\n   https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc\n   Google has reversed a policy that required its education products to include AI-generated summaries and related features, following a settlement with the US Federal Trade Commission. In a blog post, a Google education executive said school administrators would soon be able to choose a version of Search that does not include AI overviews. The company had previously argued that AI and Search were too tightly integrated to separate, so this reversal marks a notable shift. The change gives schools more control over whether students encounter AI-generated content during everyday searches. For education-focused institutions, it signals a growing expectation that AI in learning environments should be optional and subject to administrator oversight.\n   (The Verge — AI · 16 Dec 2026)\n\n3. Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive\n   https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/\n   Former researchers from OpenAI and Anthropic have submitted sworn statements alleging that commercial pressures led both companies to weaken their own AI safety standards in order to stay competitive. The statements suggest that intense competition, employee financial incentives, and the race to release products may have undermined the companies' ability to properly police their safety practices. This is significant because both firms have publicly positioned themselves as leaders in responsible AI development. The allegations raise broader questions about whether companies can reliably govern themselves when profit and competition are at stake. For public-sector bodies, it reinforces the case for independent oversight rather than relying solely on industry self-regulation.\n   (TechCrunch — AI · 17 Dec 2026)\n\n4. State AGs say they don’t need new laws to rein in frontier AI\n   https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/\n   Four US state attorneys general have argued that they do not need new legislation to address the risks of advanced, or 'frontier', AI systems. Instead, they intend to rely on long-established legal principles — such as negligence and public nuisance laws — to challenge AI development they consider potentially dangerous. This approach would allow them to act now rather than waiting for lawmakers to pass dedicated AI safety laws, which can take years. It reflects a growing view that existing legal tools can already hold AI developers accountable for harm. For policymakers watching how AI governance evolves, this illustrates one practical path for regulating the technology through existing frameworks.\n   (TechCrunch — AI · 17 Dec 2026)\n\n5. Google will let schools switch off AI in Search after $1B FTC settlement\n   https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/\n   In a related development, TechCrunch reported that Google will allow schools to switch off AI features in Search as part of a one-billion-dollar settlement with the Federal Trade Commission. The company had earlier maintained that AI and Search were too deeply connected to be separated without schools losing access to Search altogether. The size of the settlement and the policy change together signal meaningful regulatory pressure on how AI is deployed in educational settings. The outcome gives schools a clearer choice about the role AI plays in students' online research. For education institutions, it is a concrete example of regulators intervening to protect younger users and preserve institutional control over classroom tools.\n   (TechCrunch — AI · 16 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy."
+}
