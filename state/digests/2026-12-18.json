@@ -1,0 +1,478 @@
+{
+  "id": "2026-12-18",
+  "generated_at_iso": "2026-12-18T12:55:45.637047+00:00",
+  "date_range_label": "18 December 2026",
+  "subtitle": "Friday, 18 December 2026",
+  "editor_note": "This edition brings together developments that touch directly on our mandate: advances in Arabic-language AI, lessons from how AI shaped recent global elections, and the steady march of new, more capable models. We also look closely at a cautionary story about powerful new tools and privacy. Together these stories show both the opportunities and the responsibilities that come with rapid AI progress.",
+  "items": [
+    {
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source_name": "Hugging Face Blog",
+      "published_iso": "2026-12-18T05:00:13+00:00",
+      "summary": "NVIDIA has released a speech-to-text (transcription) system called Nemotron 3.5 Transcribe, and this technical article examines how well it handles Arabic. A key finding is that the language of the instructions given to the model — the 'prompt' — significantly affects the accuracy of Arabic transcription, meaning that how you ask the tool to work matters as much as the audio itself. Arabic remains a challenging language for AI because of its many dialects, script features, and the mixing of formal and spoken forms. For an institution focused on human capital in the Gulf, reliable Arabic transcription is valuable for education, training content, accessibility, and preserving spoken knowledge. The article is a reminder that good results with AI often depend on careful configuration, not just the underlying technology.",
+      "why_it_matters": "",
+      "relevance": 7
+    },
+    {
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source_name": "OpenAI",
+      "published_iso": "2026-12-17T17:00:00+00:00",
+      "summary": "OpenAI, the maker of ChatGPT, published a report reviewing how its tools were used during the 2026 election period around the world. The report describes efforts to help voters find accurate information, such as directing people to official and trustworthy sources when they asked about voting. It also outlines the company's work to prevent misuse, including blocking attempts to generate misleading content or interfere with election systems. This is notable because elections are a major test of whether AI companies can manage risks like misinformation at large scale. For public-sector readers, it offers a real-world example of how AI governance, safety safeguards, and public trust intersect during high-stakes national events.",
+      "why_it_matters": "",
+      "relevance": 6
+    },
+    {
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source_name": "TechCrunch — AI",
+      "published_iso": "2026-12-17T18:29:37+00:00",
+      "summary": "The French AI company Mistral has released two new 'open-weight' models, meaning the underlying model files are freely available for others to download, study, and build upon. The models are described as smaller and more efficient while still performing competitively, positioning Mistral against fast-rising Chinese open models that have come to dominate this space. Open-weight models are attractive to governments and organisations because they can be run on their own systems, offering more control over data and lower reliance on any single foreign provider. The announcement reflects growing international competition in AI, with Europe seeking to remain a serious player alongside the United States and China. For the region, a wider choice of capable open models supports greater flexibility and sovereignty in how AI is adopted.",
+      "why_it_matters": "",
+      "relevance": 6
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source_name": "Google DeepMind",
+      "published_iso": "2026-12-16T20:03:38+00:00",
+      "summary": "Google DeepMind introduced two new versions of its conversational AI, called Gemini Live 1 and Gemini Live Duplex 1, designed to make spoken conversations with AI feel more natural. The 'Duplex' version aims to handle the back-and-forth flow of real dialogue, such as responding smoothly and managing interruptions, rather than the stiff turn-taking of older voice assistants. This matters because natural voice interaction could make AI tools far easier to use for people who are not comfortable with typing or technical interfaces. Such capabilities have clear potential in education, customer service, and public services, where accessible, conversational support can reach a broader audience. As with all voice technologies, the value will depend on accuracy, language coverage, and responsible deployment.",
+      "why_it_matters": "",
+      "relevance": 5
+    },
+    {
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "source_name": "The Verge — AI",
+      "published_iso": "2026-12-17T18:53:08+00:00",
+      "summary": "A wave of viral videos online claims that OpenAI's newest flagship model, GPT-6.3 Astra, can uncover private information in unsettling ways — for example, guessing PIN codes, reading lips, reconstructing shredded documents, or inferring handwriting from how a pen moves. The Verge reports on this surge of clips while noting that such demonstrations can be exaggerated or cherry-picked, so the claims should be treated with caution. Even so, the episode highlights a genuine concern: as AI models become more capable at analysing images and patterns, they may reveal details people assumed were private. This raises important questions about privacy, consent, and how powerful tools should be safeguarded against misuse. For policymakers and public institutions, it underlines why responsible AI guidelines and clear limits on surveillance-style uses remain essential.",
+      "why_it_matters": "",
+      "relevance": 5
+    }
+  ],
+  "adaptive_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "warning",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "● DRAFT — for Policy & Strategy review",
+            "weight": "Bolder",
+            "wrap": true,
+            "color": "Warning"
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Friday, 18 December 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "This edition brings together developments that touch directly on our mandate: advances in Arabic-language AI, lessons from how AI shaped recent global elections, and the steady march of new, more capable models. We also look closely at a cautionary story about powerful new tools and privacy. Together these stories show both the opportunities and the responsibilities that come with rapid AI progress.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "NVIDIA has released a speech-to-text (transcription) system called Nemotron 3.5 Transcribe, and this technical article examines how well it handles Arabic. A key finding is that the language of the instructions given to the model — the 'prompt' — significantly affects the accuracy of Arabic transcription, meaning that how you ask the tool to work matters as much as the audio itself. Arabic remains a challenging language for AI because of its many dialects, script features, and the mixing of formal and spoken forms. For an institution focused on human capital in the Gulf, reliable Arabic transcription is valuable for education, training content, accessibility, and preserving spoken knowledge. The article is a reminder that good results with AI often depend on careful configuration, not just the underlying technology.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "Hugging Face Blog · 18 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. Global post-election report](https://openai.com/index/global-post-election-report)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI, the maker of ChatGPT, published a report reviewing how its tools were used during the 2026 election period around the world. The report describes efforts to help voters find accurate information, such as directing people to official and trustworthy sources when they asked about voting. It also outlines the company's work to prevent misuse, including blocking attempts to generate misleading content or interfere with election systems. This is notable because elections are a major test of whether AI companies can manage risks like misinformation at large scale. For public-sector readers, it offers a real-world example of how AI governance, safety safeguards, and public trust intersect during high-stakes national events.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 17 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. Mistral takes aim at China’s open AI dominance with two new models](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "The French AI company Mistral has released two new 'open-weight' models, meaning the underlying model files are freely available for others to download, study, and build upon. The models are described as smaller and more efficient while still performing competitively, positioning Mistral against fast-rising Chinese open models that have come to dominate this space. Open-weight models are attractive to governments and organisations because they can be run on their own systems, offering more control over data and lower reliance on any single foreign provider. The announcement reflects growing international competition in AI, with Europe seeking to remain a serious player alongside the United States and China. For the region, a wider choice of capable open models supports greater flexibility and sovereignty in how AI is adopted.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 17 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Google DeepMind introduced two new versions of its conversational AI, called Gemini Live 1 and Gemini Live Duplex 1, designed to make spoken conversations with AI feel more natural. The 'Duplex' version aims to handle the back-and-forth flow of real dialogue, such as responding smoothly and managing interruptions, rather than the stiff turn-taking of older voice assistants. This matters because natural voice interaction could make AI tools far easier to use for people who are not comfortable with typing or technical interfaces. Such capabilities have clear potential in education, customer service, and public services, where accessible, conversational support can reach a broader audience. As with all voice technologies, the value will depend on accuracy, language coverage, and responsible deployment.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "Google DeepMind · 17 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. People are going viral turning GPT-6.3 Astra into a surveillance machine](https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "A wave of viral videos online claims that OpenAI's newest flagship model, GPT-6.3 Astra, can uncover private information in unsettling ways — for example, guessing PIN codes, reading lips, reconstructing shredded documents, or inferring handwriting from how a pen moves. The Verge reports on this surge of clips while noting that such demonstrations can be exaggerated or cherry-picked, so the claims should be treated with caution. Even so, the episode highlights a genuine concern: as AI models become more capable at analysing images and patterns, they may reveal details people assumed were private. This raises important questions about privacy, consent, and how powerful tools should be safeguarded against misuse. For policymakers and public institutions, it underlines why responsible AI guidelines and clear limits on surveillance-style uses remain essential.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 17 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "plain_text": "*** DRAFT — for Policy & Strategy review ***\n\nAI Pulse — Weekly AI News Digest\nFriday, 18 December 2026\n============================================================\nThis edition brings together developments that touch directly on our mandate: advances in Arabic-language AI, lessons from how AI shaped recent global elections, and the steady march of new, more capable models. We also look closely at a cautionary story about powerful new tools and privacy. Together these stories show both the opportunities and the responsibilities that come with rapid AI progress.\n\n1. Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters\n   https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts\n   NVIDIA has released a speech-to-text (transcription) system called Nemotron 3.5 Transcribe, and this technical article examines how well it handles Arabic. A key finding is that the language of the instructions given to the model — the 'prompt' — significantly affects the accuracy of Arabic transcription, meaning that how you ask the tool to work matters as much as the audio itself. Arabic remains a challenging language for AI because of its many dialects, script features, and the mixing of formal and spoken forms. For an institution focused on human capital in the Gulf, reliable Arabic transcription is valuable for education, training content, accessibility, and preserving spoken knowledge. The article is a reminder that good results with AI often depend on careful configuration, not just the underlying technology.\n   (Hugging Face Blog · 18 Dec 2026)\n\n2. Global post-election report\n   https://openai.com/index/global-post-election-report\n   OpenAI, the maker of ChatGPT, published a report reviewing how its tools were used during the 2026 election period around the world. The report describes efforts to help voters find accurate information, such as directing people to official and trustworthy sources when they asked about voting. It also outlines the company's work to prevent misuse, including blocking attempts to generate misleading content or interfere with election systems. This is notable because elections are a major test of whether AI companies can manage risks like misinformation at large scale. For public-sector readers, it offers a real-world example of how AI governance, safety safeguards, and public trust intersect during high-stakes national events.\n   (OpenAI · 17 Dec 2026)\n\n3. Mistral takes aim at China’s open AI dominance with two new models\n   https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/\n   The French AI company Mistral has released two new 'open-weight' models, meaning the underlying model files are freely available for others to download, study, and build upon. The models are described as smaller and more efficient while still performing competitively, positioning Mistral against fast-rising Chinese open models that have come to dominate this space. Open-weight models are attractive to governments and organisations because they can be run on their own systems, offering more control over data and lower reliance on any single foreign provider. The announcement reflects growing international competition in AI, with Europe seeking to remain a serious player alongside the United States and China. For the region, a wider choice of capable open models supports greater flexibility and sovereignty in how AI is adopted.\n   (TechCrunch — AI · 17 Dec 2026)\n\n4. Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1\n   https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/\n   Google DeepMind introduced two new versions of its conversational AI, called Gemini Live 1 and Gemini Live Duplex 1, designed to make spoken conversations with AI feel more natural. The 'Duplex' version aims to handle the back-and-forth flow of real dialogue, such as responding smoothly and managing interruptions, rather than the stiff turn-taking of older voice assistants. This matters because natural voice interaction could make AI tools far easier to use for people who are not comfortable with typing or technical interfaces. Such capabilities have clear potential in education, customer service, and public services, where accessible, conversational support can reach a broader audience. As with all voice technologies, the value will depend on accuracy, language coverage, and responsible deployment.\n   (Google DeepMind · 17 Dec 2026)\n\n5. People are going viral turning GPT-6.3 Astra into a surveillance machine\n   https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine\n   A wave of viral videos online claims that OpenAI's newest flagship model, GPT-6.3 Astra, can uncover private information in unsettling ways — for example, guessing PIN codes, reading lips, reconstructing shredded documents, or inferring handwriting from how a pen moves. The Verge reports on this surge of clips while noting that such demonstrations can be exaggerated or cherry-picked, so the claims should be treated with caution. Even so, the episode highlights a genuine concern: as AI models become more capable at analysing images and patterns, they may reveal details people assumed were private. This raises important questions about privacy, consent, and how powerful tools should be safeguarded against misuse. For policymakers and public institutions, it underlines why responsible AI guidelines and clear limits on surveillance-style uses remain essential.\n   (The Verge — AI · 17 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy.",
+  "broadcast_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Friday, 18 December 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "This edition brings together developments that touch directly on our mandate: advances in Arabic-language AI, lessons from how AI shaped recent global elections, and the steady march of new, more capable models. We also look closely at a cautionary story about powerful new tools and privacy. Together these stories show both the opportunities and the responsibilities that come with rapid AI progress.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "NVIDIA has released a speech-to-text (transcription) system called Nemotron 3.5 Transcribe, and this technical article examines how well it handles Arabic. A key finding is that the language of the instructions given to the model — the 'prompt' — significantly affects the accuracy of Arabic transcription, meaning that how you ask the tool to work matters as much as the audio itself. Arabic remains a challenging language for AI because of its many dialects, script features, and the mixing of formal and spoken forms. For an institution focused on human capital in the Gulf, reliable Arabic transcription is valuable for education, training content, accessibility, and preserving spoken knowledge. The article is a reminder that good results with AI often depend on careful configuration, not just the underlying technology.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "Hugging Face Blog · 18 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. Global post-election report](https://openai.com/index/global-post-election-report)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI, the maker of ChatGPT, published a report reviewing how its tools were used during the 2026 election period around the world. The report describes efforts to help voters find accurate information, such as directing people to official and trustworthy sources when they asked about voting. It also outlines the company's work to prevent misuse, including blocking attempts to generate misleading content or interfere with election systems. This is notable because elections are a major test of whether AI companies can manage risks like misinformation at large scale. For public-sector readers, it offers a real-world example of how AI governance, safety safeguards, and public trust intersect during high-stakes national events.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 17 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. Mistral takes aim at China’s open AI dominance with two new models](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "The French AI company Mistral has released two new 'open-weight' models, meaning the underlying model files are freely available for others to download, study, and build upon. The models are described as smaller and more efficient while still performing competitively, positioning Mistral against fast-rising Chinese open models that have come to dominate this space. Open-weight models are attractive to governments and organisations because they can be run on their own systems, offering more control over data and lower reliance on any single foreign provider. The announcement reflects growing international competition in AI, with Europe seeking to remain a serious player alongside the United States and China. For the region, a wider choice of capable open models supports greater flexibility and sovereignty in how AI is adopted.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 17 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Google DeepMind introduced two new versions of its conversational AI, called Gemini Live 1 and Gemini Live Duplex 1, designed to make spoken conversations with AI feel more natural. The 'Duplex' version aims to handle the back-and-forth flow of real dialogue, such as responding smoothly and managing interruptions, rather than the stiff turn-taking of older voice assistants. This matters because natural voice interaction could make AI tools far easier to use for people who are not comfortable with typing or technical interfaces. Such capabilities have clear potential in education, customer service, and public services, where accessible, conversational support can reach a broader audience. As with all voice technologies, the value will depend on accuracy, language coverage, and responsible deployment.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "Google DeepMind · 17 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. People are going viral turning GPT-6.3 Astra into a surveillance machine](https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "A wave of viral videos online claims that OpenAI's newest flagship model, GPT-6.3 Astra, can uncover private information in unsettling ways — for example, guessing PIN codes, reading lips, reconstructing shredded documents, or inferring handwriting from how a pen moves. The Verge reports on this surge of clips while noting that such demonstrations can be exaggerated or cherry-picked, so the claims should be treated with caution. Even so, the episode highlights a genuine concern: as AI models become more capable at analysing images and patterns, they may reveal details people assumed were private. This raises important questions about privacy, consent, and how powerful tools should be safeguarded against misuse. For policymakers and public institutions, it underlines why responsible AI guidelines and clear limits on surveillance-style uses remain essential.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 17 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "broadcast_text": "AI Pulse — Weekly AI News Digest\nFriday, 18 December 2026\n============================================================\nThis edition brings together developments that touch directly on our mandate: advances in Arabic-language AI, lessons from how AI shaped recent global elections, and the steady march of new, more capable models. We also look closely at a cautionary story about powerful new tools and privacy. Together these stories show both the opportunities and the responsibilities that come with rapid AI progress.\n\n1. Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters\n   https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts\n   NVIDIA has released a speech-to-text (transcription) system called Nemotron 3.5 Transcribe, and this technical article examines how well it handles Arabic. A key finding is that the language of the instructions given to the model — the 'prompt' — significantly affects the accuracy of Arabic transcription, meaning that how you ask the tool to work matters as much as the audio itself. Arabic remains a challenging language for AI because of its many dialects, script features, and the mixing of formal and spoken forms. For an institution focused on human capital in the Gulf, reliable Arabic transcription is valuable for education, training content, accessibility, and preserving spoken knowledge. The article is a reminder that good results with AI often depend on careful configuration, not just the underlying technology.\n   (Hugging Face Blog · 18 Dec 2026)\n\n2. Global post-election report\n   https://openai.com/index/global-post-election-report\n   OpenAI, the maker of ChatGPT, published a report reviewing how its tools were used during the 2026 election period around the world. The report describes efforts to help voters find accurate information, such as directing people to official and trustworthy sources when they asked about voting. It also outlines the company's work to prevent misuse, including blocking attempts to generate misleading content or interfere with election systems. This is notable because elections are a major test of whether AI companies can manage risks like misinformation at large scale. For public-sector readers, it offers a real-world example of how AI governance, safety safeguards, and public trust intersect during high-stakes national events.\n   (OpenAI · 17 Dec 2026)\n\n3. Mistral takes aim at China’s open AI dominance with two new models\n   https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/\n   The French AI company Mistral has released two new 'open-weight' models, meaning the underlying model files are freely available for others to download, study, and build upon. The models are described as smaller and more efficient while still performing competitively, positioning Mistral against fast-rising Chinese open models that have come to dominate this space. Open-weight models are attractive to governments and organisations because they can be run on their own systems, offering more control over data and lower reliance on any single foreign provider. The announcement reflects growing international competition in AI, with Europe seeking to remain a serious player alongside the United States and China. For the region, a wider choice of capable open models supports greater flexibility and sovereignty in how AI is adopted.\n   (TechCrunch — AI · 17 Dec 2026)\n\n4. Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1\n   https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/\n   Google DeepMind introduced two new versions of its conversational AI, called Gemini Live 1 and Gemini Live Duplex 1, designed to make spoken conversations with AI feel more natural. The 'Duplex' version aims to handle the back-and-forth flow of real dialogue, such as responding smoothly and managing interruptions, rather than the stiff turn-taking of older voice assistants. This matters because natural voice interaction could make AI tools far easier to use for people who are not comfortable with typing or technical interfaces. Such capabilities have clear potential in education, customer service, and public services, where accessible, conversational support can reach a broader audience. As with all voice technologies, the value will depend on accuracy, language coverage, and responsible deployment.\n   (Google DeepMind · 17 Dec 2026)\n\n5. People are going viral turning GPT-6.3 Astra into a surveillance machine\n   https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine\n   A wave of viral videos online claims that OpenAI's newest flagship model, GPT-6.3 Astra, can uncover private information in unsettling ways — for example, guessing PIN codes, reading lips, reconstructing shredded documents, or inferring handwriting from how a pen moves. The Verge reports on this surge of clips while noting that such demonstrations can be exaggerated or cherry-picked, so the claims should be treated with caution. Even so, the episode highlights a genuine concern: as AI models become more capable at analysing images and patterns, they may reveal details people assumed were private. This raises important questions about privacy, consent, and how powerful tools should be safeguarded against misuse. For policymakers and public institutions, it underlines why responsible AI guidelines and clear limits on surveillance-style uses remain essential.\n   (The Verge — AI · 17 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy."
+}
