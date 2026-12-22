@@ -1,0 +1,478 @@
+{
+  "id": "2026-12-22",
+  "generated_at_iso": "2026-12-22T14:14:33.247289+00:00",
+  "date_range_label": "22 December 2026",
+  "subtitle": "Tuesday, 22 December 2026",
+  "editor_note": "Welcome to this edition of our AI digest, where we track developments shaping the future of work, learning, and public-sector innovation. This issue looks at new model releases and the debates around how fast AI should advance, alongside practical questions of security oversight and government policy on technology exports. We close with a notable milestone in AI's growing role in advanced mathematics.",
+  "items": [
+    {
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "source_name": "The Verge — AI",
+      "published_iso": "2026-12-21T19:00:00+00:00",
+      "summary": "Anthropic, the company behind the Claude family of AI assistants, released two updated models called Claude Opus 5.6 and Claude Sonnet 5.6, which it describes as better suited for everyday coding and professional tasks. However, the more significant news emerged in the days before the launch: the company announced it would restrict its models from helping with certain types of AI research. The idea is to limit how much its tools can be used to accelerate the development of other powerful AI systems, a precaution some see as responsible and others view as overly cautious or commercially motivated. The move is controversial because it raises questions about who decides what AI should and should not assist with. For organisations building AI skills and literacy, it highlights that leading developers are now actively setting boundaries on their own technology, not just expanding its capabilities.",
+      "why_it_matters": "",
+      "relevance": 6
+    },
+    {
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "source_name": "TechCrunch — AI",
+      "published_iso": "2026-12-21T18:13:37+00:00",
+      "summary": "Neel Nanda, a researcher at Google DeepMind who specialised in understanding how AI models work internally, has resigned over concerns about the speed of AI development. He argued that the technology is advancing so quickly that existing safety measures risk becoming outdated, and he called for government intervention to help slow the pace of frontier AI research. His departure is part of a broader pattern of experienced staff leaving major AI labs over similar worries. These resignations matter because they come from insiders with deep technical knowledge, lending weight to the debate about whether AI is progressing faster than society can safely manage. For public-sector readers, it underscores why governments are increasingly being asked to play a role in shaping how AI develops.",
+      "why_it_matters": "",
+      "relevance": 6
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source_name": "Google DeepMind",
+      "published_iso": "2026-12-22T14:02:46+00:00",
+      "summary": "Google DeepMind shared an early look at a new approach to keeping AI agents — software systems that can carry out tasks on their own — under closer watch. The company built a dedicated security oversight agent designed to monitor these systems in real time and flag or block actions that could pose risks. As AI tools move from simply answering questions to taking independent actions, the potential for errors or misuse grows, making oversight increasingly important. DeepMind's assessment is described as an early evaluation, meaning the technology is still being tested rather than fully proven. For institutions considering how to adopt AI safely, this reflects a wider shift toward building safety checks directly into AI systems rather than relying only on human supervision after the fact.",
+      "why_it_matters": "",
+      "relevance": 5
+    },
+    {
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "source_name": "The Verge — AI",
+      "published_iso": "2026-12-21T23:05:26+00:00",
+      "summary": "The United States Congress has passed three bills tightening controls on the export of advanced computer chips, sending them to the President to be signed into law. The legislation followed a major security scandal at Nvidia, the leading maker of AI chips, which brought lawmakers from across the political divide together — the House passed the package by a unanimous 331-0 vote. The bills include measures such as the AI OVERWATCH Act and the MATCH Act, aimed at strengthening oversight of where powerful chips end up. Advanced chips are the essential hardware that makes modern AI possible, so controlling their export has become a key part of national security and technology policy. For the Gulf region, which is investing heavily in AI infrastructure, such rules are significant because they can affect access to the hardware needed to build and run large AI systems.",
+      "why_it_matters": "",
+      "relevance": 5
+    },
+    {
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source_name": "The Verge — AI",
+      "published_iso": "2026-12-20T11:59:15+00:00",
+      "summary": "OpenAI, the company behind ChatGPT, says its AI has solved one of mathematics' long-standing and most difficult open problems, part of a famous set known as the Millennium Prize problems that have challenged leading mathematicians for decades. If independently verified, the achievement would add to a recent run of breakthroughs in which AI systems have begun tackling problems once thought to require uniquely human insight. The announcement, made casually, reflects how quickly AI is advancing in areas requiring complex reasoning, leaving some experts struggling to keep pace. It is worth noting that such claims require careful verification by the mathematics community before they are accepted as genuine. For those focused on education and skills, this is a reminder that AI is moving beyond routine tasks into advanced intellectual work, which may reshape how we think about training, research, and the future of expert professions.",
+      "why_it_matters": "",
+      "relevance": 5
+    }
+  ],
+  "adaptive_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "warning",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "● DRAFT — for Policy & Strategy review",
+            "weight": "Bolder",
+            "wrap": true,
+            "color": "Warning"
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Tuesday, 22 December 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "Welcome to this edition of our AI digest, where we track developments shaping the future of work, learning, and public-sector innovation. This issue looks at new model releases and the debates around how fast AI should advance, alongside practical questions of security oversight and government policy on technology exports. We close with a notable milestone in AI's growing role in advanced mathematics.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. Anthropic debuts new models with controversial restrictions on AI research](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Anthropic, the company behind the Claude family of AI assistants, released two updated models called Claude Opus 5.6 and Claude Sonnet 5.6, which it describes as better suited for everyday coding and professional tasks. However, the more significant news emerged in the days before the launch: the company announced it would restrict its models from helping with certain types of AI research. The idea is to limit how much its tools can be used to accelerate the development of other powerful AI systems, a precaution some see as responsible and others view as overly cautious or commercially motivated. The move is controversial because it raises questions about who decides what AI should and should not assist with. For organisations building AI skills and literacy, it highlights that leading developers are now actively setting boundaries on their own technology, not just expanding its capabilities.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 21 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. Another AI employee leaves Google over frontier pacing concerns](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Neel Nanda, a researcher at Google DeepMind who specialised in understanding how AI models work internally, has resigned over concerns about the speed of AI development. He argued that the technology is advancing so quickly that existing safety measures risk becoming outdated, and he called for government intervention to help slow the pace of frontier AI research. His departure is part of a broader pattern of experienced staff leaving major AI labs over similar worries. These resignations matter because they come from insiders with deep technical knowledge, lending weight to the debate about whether AI is progressing faster than society can safely manage. For public-sector readers, it underscores why governments are increasingly being asked to play a role in shaping how AI develops.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 21 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Google DeepMind shared an early look at a new approach to keeping AI agents — software systems that can carry out tasks on their own — under closer watch. The company built a dedicated security oversight agent designed to monitor these systems in real time and flag or block actions that could pose risks. As AI tools move from simply answering questions to taking independent actions, the potential for errors or misuse grows, making oversight increasingly important. DeepMind's assessment is described as an early evaluation, meaning the technology is still being tested rather than fully proven. For institutions considering how to adopt AI safely, this reflects a wider shift toward building safety checks directly into AI systems rather than relying only on human supervision after the fact.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "Google DeepMind · 22 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. Nvidia scandal propels Congress to crack down on chip exports](https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "The United States Congress has passed three bills tightening controls on the export of advanced computer chips, sending them to the President to be signed into law. The legislation followed a major security scandal at Nvidia, the leading maker of AI chips, which brought lawmakers from across the political divide together — the House passed the package by a unanimous 331-0 vote. The bills include measures such as the AI OVERWATCH Act and the MATCH Act, aimed at strengthening oversight of where powerful chips end up. Advanced chips are the essential hardware that makes modern AI possible, so controlling their export has become a key part of national security and technology policy. For the Gulf region, which is investing heavily in AI infrastructure, such rules are significant because they can affect access to the hardware needed to build and run large AI systems.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 22 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI, the company behind ChatGPT, says its AI has solved one of mathematics' long-standing and most difficult open problems, part of a famous set known as the Millennium Prize problems that have challenged leading mathematicians for decades. If independently verified, the achievement would add to a recent run of breakthroughs in which AI systems have begun tackling problems once thought to require uniquely human insight. The announcement, made casually, reflects how quickly AI is advancing in areas requiring complex reasoning, leaving some experts struggling to keep pace. It is worth noting that such claims require careful verification by the mathematics community before they are accepted as genuine. For those focused on education and skills, this is a reminder that AI is moving beyond routine tasks into advanced intellectual work, which may reshape how we think about training, research, and the future of expert professions.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 20 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "plain_text": "*** DRAFT — for Policy & Strategy review ***\n\nAI Pulse — Weekly AI News Digest\nTuesday, 22 December 2026\n============================================================\nWelcome to this edition of our AI digest, where we track developments shaping the future of work, learning, and public-sector innovation. This issue looks at new model releases and the debates around how fast AI should advance, alongside practical questions of security oversight and government policy on technology exports. We close with a notable milestone in AI's growing role in advanced mathematics.\n\n1. Anthropic debuts new models with controversial restrictions on AI research\n   https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions\n   Anthropic, the company behind the Claude family of AI assistants, released two updated models called Claude Opus 5.6 and Claude Sonnet 5.6, which it describes as better suited for everyday coding and professional tasks. However, the more significant news emerged in the days before the launch: the company announced it would restrict its models from helping with certain types of AI research. The idea is to limit how much its tools can be used to accelerate the development of other powerful AI systems, a precaution some see as responsible and others view as overly cautious or commercially motivated. The move is controversial because it raises questions about who decides what AI should and should not assist with. For organisations building AI skills and literacy, it highlights that leading developers are now actively setting boundaries on their own technology, not just expanding its capabilities.\n   (The Verge — AI · 21 Dec 2026)\n\n2. Another AI employee leaves Google over frontier pacing concerns\n   https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/\n   Neel Nanda, a researcher at Google DeepMind who specialised in understanding how AI models work internally, has resigned over concerns about the speed of AI development. He argued that the technology is advancing so quickly that existing safety measures risk becoming outdated, and he called for government intervention to help slow the pace of frontier AI research. His departure is part of a broader pattern of experienced staff leaving major AI labs over similar worries. These resignations matter because they come from insiders with deep technical knowledge, lending weight to the debate about whether AI is progressing faster than society can safely manage. For public-sector readers, it underscores why governments are increasingly being asked to play a role in shaping how AI develops.\n   (TechCrunch — AI · 21 Dec 2026)\n\n3. Bringing real-time security oversight to AI agents\n   https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/\n   Google DeepMind shared an early look at a new approach to keeping AI agents — software systems that can carry out tasks on their own — under closer watch. The company built a dedicated security oversight agent designed to monitor these systems in real time and flag or block actions that could pose risks. As AI tools move from simply answering questions to taking independent actions, the potential for errors or misuse grows, making oversight increasingly important. DeepMind's assessment is described as an early evaluation, meaning the technology is still being tested rather than fully proven. For institutions considering how to adopt AI safely, this reflects a wider shift toward building safety checks directly into AI systems rather than relying only on human supervision after the fact.\n   (Google DeepMind · 22 Dec 2026)\n\n4. Nvidia scandal propels Congress to crack down on chip exports\n   https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia\n   The United States Congress has passed three bills tightening controls on the export of advanced computer chips, sending them to the President to be signed into law. The legislation followed a major security scandal at Nvidia, the leading maker of AI chips, which brought lawmakers from across the political divide together — the House passed the package by a unanimous 331-0 vote. The bills include measures such as the AI OVERWATCH Act and the MATCH Act, aimed at strengthening oversight of where powerful chips end up. Advanced chips are the essential hardware that makes modern AI possible, so controlling their export has become a key part of national security and technology policy. For the Gulf region, which is investing heavily in AI infrastructure, such rules are significant because they can affect access to the hardware needed to build and run large AI systems.\n   (The Verge — AI · 22 Dec 2026)\n\n5. OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics\n   https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem\n   OpenAI, the company behind ChatGPT, says its AI has solved one of mathematics' long-standing and most difficult open problems, part of a famous set known as the Millennium Prize problems that have challenged leading mathematicians for decades. If independently verified, the achievement would add to a recent run of breakthroughs in which AI systems have begun tackling problems once thought to require uniquely human insight. The announcement, made casually, reflects how quickly AI is advancing in areas requiring complex reasoning, leaving some experts struggling to keep pace. It is worth noting that such claims require careful verification by the mathematics community before they are accepted as genuine. For those focused on education and skills, this is a reminder that AI is moving beyond routine tasks into advanced intellectual work, which may reshape how we think about training, research, and the future of expert professions.\n   (The Verge — AI · 20 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy.",
+  "broadcast_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Tuesday, 22 December 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "Welcome to this edition of our AI digest, where we track developments shaping the future of work, learning, and public-sector innovation. This issue looks at new model releases and the debates around how fast AI should advance, alongside practical questions of security oversight and government policy on technology exports. We close with a notable milestone in AI's growing role in advanced mathematics.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. Anthropic debuts new models with controversial restrictions on AI research](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Anthropic, the company behind the Claude family of AI assistants, released two updated models called Claude Opus 5.6 and Claude Sonnet 5.6, which it describes as better suited for everyday coding and professional tasks. However, the more significant news emerged in the days before the launch: the company announced it would restrict its models from helping with certain types of AI research. The idea is to limit how much its tools can be used to accelerate the development of other powerful AI systems, a precaution some see as responsible and others view as overly cautious or commercially motivated. The move is controversial because it raises questions about who decides what AI should and should not assist with. For organisations building AI skills and literacy, it highlights that leading developers are now actively setting boundaries on their own technology, not just expanding its capabilities.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 21 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. Another AI employee leaves Google over frontier pacing concerns](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Neel Nanda, a researcher at Google DeepMind who specialised in understanding how AI models work internally, has resigned over concerns about the speed of AI development. He argued that the technology is advancing so quickly that existing safety measures risk becoming outdated, and he called for government intervention to help slow the pace of frontier AI research. His departure is part of a broader pattern of experienced staff leaving major AI labs over similar worries. These resignations matter because they come from insiders with deep technical knowledge, lending weight to the debate about whether AI is progressing faster than society can safely manage. For public-sector readers, it underscores why governments are increasingly being asked to play a role in shaping how AI develops.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 21 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. Bringing real-time security oversight to AI agents](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Google DeepMind shared an early look at a new approach to keeping AI agents — software systems that can carry out tasks on their own — under closer watch. The company built a dedicated security oversight agent designed to monitor these systems in real time and flag or block actions that could pose risks. As AI tools move from simply answering questions to taking independent actions, the potential for errors or misuse grows, making oversight increasingly important. DeepMind's assessment is described as an early evaluation, meaning the technology is still being tested rather than fully proven. For institutions considering how to adopt AI safely, this reflects a wider shift toward building safety checks directly into AI systems rather than relying only on human supervision after the fact.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "Google DeepMind · 22 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. Nvidia scandal propels Congress to crack down on chip exports](https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "The United States Congress has passed three bills tightening controls on the export of advanced computer chips, sending them to the President to be signed into law. The legislation followed a major security scandal at Nvidia, the leading maker of AI chips, which brought lawmakers from across the political divide together — the House passed the package by a unanimous 331-0 vote. The bills include measures such as the AI OVERWATCH Act and the MATCH Act, aimed at strengthening oversight of where powerful chips end up. Advanced chips are the essential hardware that makes modern AI possible, so controlling their export has become a key part of national security and technology policy. For the Gulf region, which is investing heavily in AI infrastructure, such rules are significant because they can affect access to the hardware needed to build and run large AI systems.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 22 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics](https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI, the company behind ChatGPT, says its AI has solved one of mathematics' long-standing and most difficult open problems, part of a famous set known as the Millennium Prize problems that have challenged leading mathematicians for decades. If independently verified, the achievement would add to a recent run of breakthroughs in which AI systems have begun tackling problems once thought to require uniquely human insight. The announcement, made casually, reflects how quickly AI is advancing in areas requiring complex reasoning, leaving some experts struggling to keep pace. It is worth noting that such claims require careful verification by the mathematics community before they are accepted as genuine. For those focused on education and skills, this is a reminder that AI is moving beyond routine tasks into advanced intellectual work, which may reshape how we think about training, research, and the future of expert professions.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 20 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "broadcast_text": "AI Pulse — Weekly AI News Digest\nTuesday, 22 December 2026\n============================================================\nWelcome to this edition of our AI digest, where we track developments shaping the future of work, learning, and public-sector innovation. This issue looks at new model releases and the debates around how fast AI should advance, alongside practical questions of security oversight and government policy on technology exports. We close with a notable milestone in AI's growing role in advanced mathematics.\n\n1. Anthropic debuts new models with controversial restrictions on AI research\n   https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions\n   Anthropic, the company behind the Claude family of AI assistants, released two updated models called Claude Opus 5.6 and Claude Sonnet 5.6, which it describes as better suited for everyday coding and professional tasks. However, the more significant news emerged in the days before the launch: the company announced it would restrict its models from helping with certain types of AI research. The idea is to limit how much its tools can be used to accelerate the development of other powerful AI systems, a precaution some see as responsible and others view as overly cautious or commercially motivated. The move is controversial because it raises questions about who decides what AI should and should not assist with. For organisations building AI skills and literacy, it highlights that leading developers are now actively setting boundaries on their own technology, not just expanding its capabilities.\n   (The Verge — AI · 21 Dec 2026)\n\n2. Another AI employee leaves Google over frontier pacing concerns\n   https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/\n   Neel Nanda, a researcher at Google DeepMind who specialised in understanding how AI models work internally, has resigned over concerns about the speed of AI development. He argued that the technology is advancing so quickly that existing safety measures risk becoming outdated, and he called for government intervention to help slow the pace of frontier AI research. His departure is part of a broader pattern of experienced staff leaving major AI labs over similar worries. These resignations matter because they come from insiders with deep technical knowledge, lending weight to the debate about whether AI is progressing faster than society can safely manage. For public-sector readers, it underscores why governments are increasingly being asked to play a role in shaping how AI develops.\n   (TechCrunch — AI · 21 Dec 2026)\n\n3. Bringing real-time security oversight to AI agents\n   https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/\n   Google DeepMind shared an early look at a new approach to keeping AI agents — software systems that can carry out tasks on their own — under closer watch. The company built a dedicated security oversight agent designed to monitor these systems in real time and flag or block actions that could pose risks. As AI tools move from simply answering questions to taking independent actions, the potential for errors or misuse grows, making oversight increasingly important. DeepMind's assessment is described as an early evaluation, meaning the technology is still being tested rather than fully proven. For institutions considering how to adopt AI safely, this reflects a wider shift toward building safety checks directly into AI systems rather than relying only on human supervision after the fact.\n   (Google DeepMind · 22 Dec 2026)\n\n4. Nvidia scandal propels Congress to crack down on chip exports\n   https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia\n   The United States Congress has passed three bills tightening controls on the export of advanced computer chips, sending them to the President to be signed into law. The legislation followed a major security scandal at Nvidia, the leading maker of AI chips, which brought lawmakers from across the political divide together — the House passed the package by a unanimous 331-0 vote. The bills include measures such as the AI OVERWATCH Act and the MATCH Act, aimed at strengthening oversight of where powerful chips end up. Advanced chips are the essential hardware that makes modern AI possible, so controlling their export has become a key part of national security and technology policy. For the Gulf region, which is investing heavily in AI infrastructure, such rules are significant because they can affect access to the hardware needed to build and run large AI systems.\n   (The Verge — AI · 22 Dec 2026)\n\n5. OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics\n   https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem\n   OpenAI, the company behind ChatGPT, says its AI has solved one of mathematics' long-standing and most difficult open problems, part of a famous set known as the Millennium Prize problems that have challenged leading mathematicians for decades. If independently verified, the achievement would add to a recent run of breakthroughs in which AI systems have begun tackling problems once thought to require uniquely human insight. The announcement, made casually, reflects how quickly AI is advancing in areas requiring complex reasoning, leaving some experts struggling to keep pace. It is worth noting that such claims require careful verification by the mathematics community before they are accepted as genuine. For those focused on education and skills, this is a reminder that AI is moving beyond routine tasks into advanced intellectual work, which may reshape how we think about training, research, and the future of expert professions.\n   (The Verge — AI · 20 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy."
+}
