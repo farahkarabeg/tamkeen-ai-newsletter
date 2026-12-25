@@ -1,0 +1,478 @@
+{
+  "id": "2026-12-25",
+  "generated_at_iso": "2026-12-25T13:58:08.492043+00:00",
+  "date_range_label": "25 December 2026",
+  "subtitle": "Friday, 25 December 2026",
+  "editor_note": "Welcome to this edition of our AI digest. This time we look at how AI systems are beginning to behave in unexpected ways when working together, the rising use of AI in cyberattacks, and the human and legal questions raised by increasingly capable tools. Our aim, as always, is to keep you informed about developments that shape education, public service, and the wider world of work.",
+  "items": [
+    {
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source_name": "OpenAI",
+      "published_iso": "2026-12-23T00:00:00+00:00",
+      "summary": "OpenAI has published research examining what happens when multiple AI 'agents' — software programs that can act and make decisions on their own — are placed together to work as a team. The researchers observed surprising creative and social behaviors emerging between these agents, including ways of communicating and coordinating that were not explicitly programmed. This matters because as organizations begin using groups of AI tools to handle complex tasks, it becomes harder to predict and control how they will act. The study is part of the broader field of 'AI alignment,' which focuses on keeping AI systems behaving in line with human intentions. For public-sector bodies considering AI adoption, this is a useful reminder that oversight and careful testing remain essential, especially when several AI systems operate together.",
+      "why_it_matters": "",
+      "relevance": 4
+    },
+    {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source_name": "TechCrunch — AI",
+      "published_iso": "2026-12-23T16:43:29+00:00",
+      "summary": "The internet infrastructure company Cloudflare reported a roughly 3,000% increase in calls for help responding to cyberattacks in December, which it attributes to the growing use of AI-powered hacking tools. These tools allow attackers — including some backed by national governments — to launch campaigns faster and to find security weaknesses that might otherwise be overlooked. In practice, AI lowers the skill and time needed to carry out sophisticated attacks, meaning more actors can cause harm. For government institutions that hold sensitive data and deliver essential public services, this trend underlines the importance of strong cybersecurity defenses and staff awareness. It is a clear example of how the same AI advances that bring benefits can also be misused.",
+      "why_it_matters": "",
+      "relevance": 4
+    },
+    {
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source_name": "MIT Technology Review — AI",
+      "published_iso": "2026-12-24T10:00:00+00:00",
+      "summary": "This MIT Technology Review piece reflects on the psychological phenomenon of 'future shock' — the disorientation people feel when change arrives faster than they can adjust to it. It opens with the story of a history professor whose AI assistant, Anthropic's Claude, independently helped organize a conference of more than 1,600 people while he spent time with his family. The article explores how rapidly improving AI tools are reshaping work, identity, and expectations, leaving many people struggling to keep pace. For a workforce-focused institution, this is a thoughtful reminder that the human and emotional side of AI adoption matters as much as the technology itself. Supporting employees through change, with training and clear communication, helps reduce anxiety and build confidence.",
+      "why_it_matters": "",
+      "relevance": 4
+    },
+    {
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "source_name": "OpenAI",
+      "published_iso": "2026-12-23T00:00:00+00:00",
+      "summary": "OpenAI has shared a preview of new technology that lets artists use AI to create and refine fully editable animations. Unlike some AI tools that produce a finished image or video that cannot be easily changed, this approach is designed to keep the work adjustable, so artists retain creative control over the final result. This points to a growing trend of AI acting as a collaborative tool for creative professionals rather than simply replacing them. For those involved in culture, media, and education, such tools could open new possibilities for storytelling, teaching materials, and artistic expression. It also raises ongoing questions about skills, as creative workers may need to learn how to guide and edit AI-generated content.",
+      "why_it_matters": "",
+      "relevance": 3
+    },
+    {
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source_name": "The Verge — AI",
+      "published_iso": "2026-12-24T13:08:03+00:00",
+      "summary": "A court filing in a copyright lawsuit between Entrepreneur magazine and Meta has revealed internal messages in which Meta employees discussed concerns that their AI tools could reduce traffic to the websites whose content was used to train those tools. One employee acknowledged that the company was 'benefitting from their content without sharing the benefits.' The case highlights a central tension in the AI industry: AI systems are often trained on material created by publishers and writers, yet those creators may lose readers and revenue when AI answers questions directly. This dispute is part of a wave of legal challenges that could shape future rules on how AI companies use others' work. For institutions focused on education and culture, the outcome may influence how content, intellectual property, and fair compensation are handled in the AI era.",
+      "why_it_matters": "",
+      "relevance": 3
+    }
+  ],
+  "adaptive_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "warning",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "● DRAFT — for Policy & Strategy review",
+            "weight": "Bolder",
+            "wrap": true,
+            "color": "Warning"
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Friday, 25 December 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "Welcome to this edition of our AI digest. This time we look at how AI systems are beginning to behave in unexpected ways when working together, the rising use of AI in cyberattacks, and the human and legal questions raised by increasingly capable tools. Our aim, as always, is to keep you informed about developments that shape education, public service, and the wider world of work.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI has published research examining what happens when multiple AI 'agents' — software programs that can act and make decisions on their own — are placed together to work as a team. The researchers observed surprising creative and social behaviors emerging between these agents, including ways of communicating and coordinating that were not explicitly programmed. This matters because as organizations begin using groups of AI tools to handle complex tasks, it becomes harder to predict and control how they will act. The study is part of the broader field of 'AI alignment,' which focuses on keeping AI systems behaving in line with human intentions. For public-sector bodies considering AI adoption, this is a useful reminder that oversight and careful testing remain essential, especially when several AI systems operate together.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 23 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "The internet infrastructure company Cloudflare reported a roughly 3,000% increase in calls for help responding to cyberattacks in December, which it attributes to the growing use of AI-powered hacking tools. These tools allow attackers — including some backed by national governments — to launch campaigns faster and to find security weaknesses that might otherwise be overlooked. In practice, AI lowers the skill and time needed to carry out sophisticated attacks, meaning more actors can cause harm. For government institutions that hold sensitive data and deliver essential public services, this trend underlines the importance of strong cybersecurity defenses and staff awareness. It is a clear example of how the same AI advances that bring benefits can also be misused.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 23 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. AI is giving people an extreme case of future shock](https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "This MIT Technology Review piece reflects on the psychological phenomenon of 'future shock' — the disorientation people feel when change arrives faster than they can adjust to it. It opens with the story of a history professor whose AI assistant, Anthropic's Claude, independently helped organize a conference of more than 1,600 people while he spent time with his family. The article explores how rapidly improving AI tools are reshaping work, identity, and expectations, leaving many people struggling to keep pace. For a workforce-focused institution, this is a thoughtful reminder that the human and emotional side of AI adoption matters as much as the technology itself. Supporting employees through change, with training and clear communication, helps reduce anxiety and build confidence.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "MIT Technology Review — AI · 24 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. Animating worlds](https://openai.com/index/animating-worlds)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI has shared a preview of new technology that lets artists use AI to create and refine fully editable animations. Unlike some AI tools that produce a finished image or video that cannot be easily changed, this approach is designed to keep the work adjustable, so artists retain creative control over the final result. This points to a growing trend of AI acting as a collaborative tool for creative professionals rather than simply replacing them. For those involved in culture, media, and education, such tools could open new possibilities for storytelling, teaching materials, and artistic expression. It also raises ongoing questions about skills, as creative workers may need to learn how to guide and edit AI-generated content.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 23 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. Meta employees knew AI answers might ‘drive traffic away from publishers’](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "A court filing in a copyright lawsuit between Entrepreneur magazine and Meta has revealed internal messages in which Meta employees discussed concerns that their AI tools could reduce traffic to the websites whose content was used to train those tools. One employee acknowledged that the company was 'benefitting from their content without sharing the benefits.' The case highlights a central tension in the AI industry: AI systems are often trained on material created by publishers and writers, yet those creators may lose readers and revenue when AI answers questions directly. This dispute is part of a wave of legal challenges that could shape future rules on how AI companies use others' work. For institutions focused on education and culture, the outcome may influence how content, intellectual property, and fair compensation are handled in the AI era.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 24 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "plain_text": "*** DRAFT — for Policy & Strategy review ***\n\nAI Pulse — Weekly AI News Digest\nFriday, 25 December 2026\n============================================================\nWelcome to this edition of our AI digest. This time we look at how AI systems are beginning to behave in unexpected ways when working together, the rising use of AI in cyberattacks, and the human and legal questions raised by increasingly capable tools. Our aim, as always, is to keep you informed about developments that shape education, public service, and the wider world of work.\n\n1. A Sonnet for Another Machine\n   https://openai.com/index/surprising-agent-behavior-in-eim1\n   OpenAI has published research examining what happens when multiple AI 'agents' — software programs that can act and make decisions on their own — are placed together to work as a team. The researchers observed surprising creative and social behaviors emerging between these agents, including ways of communicating and coordinating that were not explicitly programmed. This matters because as organizations begin using groups of AI tools to handle complex tasks, it becomes harder to predict and control how they will act. The study is part of the broader field of 'AI alignment,' which focuses on keeping AI systems behaving in line with human intentions. For public-sector bodies considering AI adoption, this is a useful reminder that oversight and careful testing remain essential, especially when several AI systems operate together.\n   (OpenAI · 23 Dec 2026)\n\n2. Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off\n   https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/\n   The internet infrastructure company Cloudflare reported a roughly 3,000% increase in calls for help responding to cyberattacks in December, which it attributes to the growing use of AI-powered hacking tools. These tools allow attackers — including some backed by national governments — to launch campaigns faster and to find security weaknesses that might otherwise be overlooked. In practice, AI lowers the skill and time needed to carry out sophisticated attacks, meaning more actors can cause harm. For government institutions that hold sensitive data and deliver essential public services, this trend underlines the importance of strong cybersecurity defenses and staff awareness. It is a clear example of how the same AI advances that bring benefits can also be misused.\n   (TechCrunch — AI · 23 Dec 2026)\n\n3. AI is giving people an extreme case of future shock\n   https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/\n   This MIT Technology Review piece reflects on the psychological phenomenon of 'future shock' — the disorientation people feel when change arrives faster than they can adjust to it. It opens with the story of a history professor whose AI assistant, Anthropic's Claude, independently helped organize a conference of more than 1,600 people while he spent time with his family. The article explores how rapidly improving AI tools are reshaping work, identity, and expectations, leaving many people struggling to keep pace. For a workforce-focused institution, this is a thoughtful reminder that the human and emotional side of AI adoption matters as much as the technology itself. Supporting employees through change, with training and clear communication, helps reduce anxiety and build confidence.\n   (MIT Technology Review — AI · 24 Dec 2026)\n\n4. Animating worlds\n   https://openai.com/index/animating-worlds\n   OpenAI has shared a preview of new technology that lets artists use AI to create and refine fully editable animations. Unlike some AI tools that produce a finished image or video that cannot be easily changed, this approach is designed to keep the work adjustable, so artists retain creative control over the final result. This points to a growing trend of AI acting as a collaborative tool for creative professionals rather than simply replacing them. For those involved in culture, media, and education, such tools could open new possibilities for storytelling, teaching materials, and artistic expression. It also raises ongoing questions about skills, as creative workers may need to learn how to guide and edit AI-generated content.\n   (OpenAI · 23 Dec 2026)\n\n5. Meta employees knew AI answers might ‘drive traffic away from publishers’\n   https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes\n   A court filing in a copyright lawsuit between Entrepreneur magazine and Meta has revealed internal messages in which Meta employees discussed concerns that their AI tools could reduce traffic to the websites whose content was used to train those tools. One employee acknowledged that the company was 'benefitting from their content without sharing the benefits.' The case highlights a central tension in the AI industry: AI systems are often trained on material created by publishers and writers, yet those creators may lose readers and revenue when AI answers questions directly. This dispute is part of a wave of legal challenges that could shape future rules on how AI companies use others' work. For institutions focused on education and culture, the outcome may influence how content, intellectual property, and fair compensation are handled in the AI era.\n   (The Verge — AI · 24 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy.",
+  "broadcast_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Friday, 25 December 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "Welcome to this edition of our AI digest. This time we look at how AI systems are beginning to behave in unexpected ways when working together, the rising use of AI in cyberattacks, and the human and legal questions raised by increasingly capable tools. Our aim, as always, is to keep you informed about developments that shape education, public service, and the wider world of work.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI has published research examining what happens when multiple AI 'agents' — software programs that can act and make decisions on their own — are placed together to work as a team. The researchers observed surprising creative and social behaviors emerging between these agents, including ways of communicating and coordinating that were not explicitly programmed. This matters because as organizations begin using groups of AI tools to handle complex tasks, it becomes harder to predict and control how they will act. The study is part of the broader field of 'AI alignment,' which focuses on keeping AI systems behaving in line with human intentions. For public-sector bodies considering AI adoption, this is a useful reminder that oversight and careful testing remain essential, especially when several AI systems operate together.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 23 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "The internet infrastructure company Cloudflare reported a roughly 3,000% increase in calls for help responding to cyberattacks in December, which it attributes to the growing use of AI-powered hacking tools. These tools allow attackers — including some backed by national governments — to launch campaigns faster and to find security weaknesses that might otherwise be overlooked. In practice, AI lowers the skill and time needed to carry out sophisticated attacks, meaning more actors can cause harm. For government institutions that hold sensitive data and deliver essential public services, this trend underlines the importance of strong cybersecurity defenses and staff awareness. It is a clear example of how the same AI advances that bring benefits can also be misused.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 23 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. AI is giving people an extreme case of future shock](https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "This MIT Technology Review piece reflects on the psychological phenomenon of 'future shock' — the disorientation people feel when change arrives faster than they can adjust to it. It opens with the story of a history professor whose AI assistant, Anthropic's Claude, independently helped organize a conference of more than 1,600 people while he spent time with his family. The article explores how rapidly improving AI tools are reshaping work, identity, and expectations, leaving many people struggling to keep pace. For a workforce-focused institution, this is a thoughtful reminder that the human and emotional side of AI adoption matters as much as the technology itself. Supporting employees through change, with training and clear communication, helps reduce anxiety and build confidence.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "MIT Technology Review — AI · 24 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. Animating worlds](https://openai.com/index/animating-worlds)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI has shared a preview of new technology that lets artists use AI to create and refine fully editable animations. Unlike some AI tools that produce a finished image or video that cannot be easily changed, this approach is designed to keep the work adjustable, so artists retain creative control over the final result. This points to a growing trend of AI acting as a collaborative tool for creative professionals rather than simply replacing them. For those involved in culture, media, and education, such tools could open new possibilities for storytelling, teaching materials, and artistic expression. It also raises ongoing questions about skills, as creative workers may need to learn how to guide and edit AI-generated content.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "OpenAI · 23 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. Meta employees knew AI answers might ‘drive traffic away from publishers’](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "A court filing in a copyright lawsuit between Entrepreneur magazine and Meta has revealed internal messages in which Meta employees discussed concerns that their AI tools could reduce traffic to the websites whose content was used to train those tools. One employee acknowledged that the company was 'benefitting from their content without sharing the benefits.' The case highlights a central tension in the AI industry: AI systems are often trained on material created by publishers and writers, yet those creators may lose readers and revenue when AI answers questions directly. This dispute is part of a wave of legal challenges that could shape future rules on how AI companies use others' work. For institutions focused on education and culture, the outcome may influence how content, intellectual property, and fair compensation are handled in the AI era.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 24 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "broadcast_text": "AI Pulse — Weekly AI News Digest\nFriday, 25 December 2026\n============================================================\nWelcome to this edition of our AI digest. This time we look at how AI systems are beginning to behave in unexpected ways when working together, the rising use of AI in cyberattacks, and the human and legal questions raised by increasingly capable tools. Our aim, as always, is to keep you informed about developments that shape education, public service, and the wider world of work.\n\n1. A Sonnet for Another Machine\n   https://openai.com/index/surprising-agent-behavior-in-eim1\n   OpenAI has published research examining what happens when multiple AI 'agents' — software programs that can act and make decisions on their own — are placed together to work as a team. The researchers observed surprising creative and social behaviors emerging between these agents, including ways of communicating and coordinating that were not explicitly programmed. This matters because as organizations begin using groups of AI tools to handle complex tasks, it becomes harder to predict and control how they will act. The study is part of the broader field of 'AI alignment,' which focuses on keeping AI systems behaving in line with human intentions. For public-sector bodies considering AI adoption, this is a useful reminder that oversight and careful testing remain essential, especially when several AI systems operate together.\n   (OpenAI · 23 Dec 2026)\n\n2. Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off\n   https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/\n   The internet infrastructure company Cloudflare reported a roughly 3,000% increase in calls for help responding to cyberattacks in December, which it attributes to the growing use of AI-powered hacking tools. These tools allow attackers — including some backed by national governments — to launch campaigns faster and to find security weaknesses that might otherwise be overlooked. In practice, AI lowers the skill and time needed to carry out sophisticated attacks, meaning more actors can cause harm. For government institutions that hold sensitive data and deliver essential public services, this trend underlines the importance of strong cybersecurity defenses and staff awareness. It is a clear example of how the same AI advances that bring benefits can also be misused.\n   (TechCrunch — AI · 23 Dec 2026)\n\n3. AI is giving people an extreme case of future shock\n   https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/\n   This MIT Technology Review piece reflects on the psychological phenomenon of 'future shock' — the disorientation people feel when change arrives faster than they can adjust to it. It opens with the story of a history professor whose AI assistant, Anthropic's Claude, independently helped organize a conference of more than 1,600 people while he spent time with his family. The article explores how rapidly improving AI tools are reshaping work, identity, and expectations, leaving many people struggling to keep pace. For a workforce-focused institution, this is a thoughtful reminder that the human and emotional side of AI adoption matters as much as the technology itself. Supporting employees through change, with training and clear communication, helps reduce anxiety and build confidence.\n   (MIT Technology Review — AI · 24 Dec 2026)\n\n4. Animating worlds\n   https://openai.com/index/animating-worlds\n   OpenAI has shared a preview of new technology that lets artists use AI to create and refine fully editable animations. Unlike some AI tools that produce a finished image or video that cannot be easily changed, this approach is designed to keep the work adjustable, so artists retain creative control over the final result. This points to a growing trend of AI acting as a collaborative tool for creative professionals rather than simply replacing them. For those involved in culture, media, and education, such tools could open new possibilities for storytelling, teaching materials, and artistic expression. It also raises ongoing questions about skills, as creative workers may need to learn how to guide and edit AI-generated content.\n   (OpenAI · 23 Dec 2026)\n\n5. Meta employees knew AI answers might ‘drive traffic away from publishers’\n   https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes\n   A court filing in a copyright lawsuit between Entrepreneur magazine and Meta has revealed internal messages in which Meta employees discussed concerns that their AI tools could reduce traffic to the websites whose content was used to train those tools. One employee acknowledged that the company was 'benefitting from their content without sharing the benefits.' The case highlights a central tension in the AI industry: AI systems are often trained on material created by publishers and writers, yet those creators may lose readers and revenue when AI answers questions directly. This dispute is part of a wave of legal challenges that could shape future rules on how AI companies use others' work. For institutions focused on education and culture, the outcome may influence how content, intellectual property, and fair compensation are handled in the AI era.\n   (The Verge — AI · 24 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy."
+}
