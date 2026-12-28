@@ -1,0 +1,478 @@
+{
+  "id": "2026-12-28",
+  "generated_at_iso": "2026-12-28T16:52:10.003321+00:00",
+  "date_range_label": "28 December 2026",
+  "subtitle": "Monday, 28 December 2026",
+  "editor_note": "Welcome to this edition of our AI digest. This issue looks at how governments are wrestling with the politics of advanced computer-chip exports, growing debates among AI researchers about moving too fast, and fresh reminders that AI is reshaping both security protections and cyber threats. These themes matter for how nations build talent, set policy, and protect critical systems.",
+  "items": [
+    {
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source_name": "The Verge — AI",
+      "published_iso": "2026-12-28T15:13:10+00:00",
+      "summary": "US President Donald Trump announced that he will not personally sign a new law tightening restrictions on the export of advanced AI computer chips to China, but will allow it to take effect without his signature. In a social media post, he called the legislation 'misguided' and warned that it could cause 'serious damage' to the US relationship with China. Advanced chips are the essential hardware used to train and run powerful AI systems, so controlling who can buy them has become a central tool in competition between major powers. This story is notable because it shows how deeply AI has entered national economic and foreign policy, where even close allies and lawmakers disagree on the right balance. For institutions focused on workforce and technology development, it is a reminder that access to the hardware behind AI is now a strategic resource, not just a technical detail.",
+      "why_it_matters": "",
+      "relevance": 5
+    },
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source_name": "TechCrunch — AI",
+      "published_iso": "2026-12-25T23:25:29+00:00",
+      "summary": "This article describes a trend it calls 'AI pace-quitting,' where some AI researchers are resigning not out of frustration with their jobs, but out of concern that the technology is advancing faster than safety measures can keep up. These departures are reportedly adding momentum to calls for stronger government regulation of advanced AI. The piece frames this against longer-term worries about increasingly capable systems and the competitive 'race' to build them. While the tone is speculative and looks ahead to the coming years, the underlying concern — that development speed may outpace safeguards — is a genuine debate within the field. For public-sector readers, it highlights why many governments are now considering rules, standards, and ethics frameworks to guide responsible AI development.",
+      "why_it_matters": "",
+      "relevance": 5
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source_name": "Google DeepMind",
+      "published_iso": "2026-12-27T14:50:31+00:00",
+      "summary": "Google DeepMind published details of new security safeguards built into its Gemini AI models, specifically focused on cryptanalysis — the practice of analysing and potentially breaking codes and encryption that protect digital information. The company explained that it has added dedicated protections to reduce the risk that its powerful models could be misused to weaken the security systems that safeguard data and communications. This reflects a broader shift among leading AI developers toward building safety measures directly into their products rather than addressing risks only after release. Encryption underpins everything from online banking to government services, so protecting it is a matter of public interest. For organisations that rely on secure digital systems, it is a useful example of how responsible AI design is becoming part of mainstream product development.",
+      "why_it_matters": "",
+      "relevance": 4
+    },
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source_name": "TechCrunch — AI",
+      "published_iso": "2026-12-27T22:15:00+00:00",
+      "summary": "In a related development to the chip export debate, a message sent on behalf of President Trump reportedly warned congressional Republicans in stark terms that new restrictions on chip exports to China could raise the risk of conflict, even referencing the possibility of war over Taiwan. Taiwan is central to this issue because it produces the majority of the world's most advanced computer chips, making it a critical point in global technology supply chains. The strong language underscores how high the political stakes have become around AI hardware and international trade. While such warnings may be rhetorical, they show how closely questions of AI, manufacturing, and geopolitics are now intertwined. For readers, it illustrates that the global supply of AI technology is tied to sensitive and sometimes volatile international relationships.",
+      "why_it_matters": "",
+      "relevance": 4
+    },
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source_name": "TechCrunch — AI",
+      "published_iso": "2026-12-27T17:00:00+00:00",
+      "summary": "The Asia-Pacific region closed 2026 on heightened cybersecurity alert following a suspected AI-assisted attack on China's payment sector and a series of data breaches affecting millions of people across the region. The report points to growing concern that AI tools can be used to make cyberattacks faster, more sophisticated, and harder to detect. This highlights the dual nature of AI: the same capabilities that improve services and defences can also be exploited by malicious actors. Data breaches that expose personal information carry real consequences for individuals and the institutions responsible for protecting them. For any organisation handling sensitive data, including government bodies, this is a timely reminder of the importance of strong cybersecurity practices and ongoing staff awareness.",
+      "why_it_matters": "",
+      "relevance": 4
+    }
+  ],
+  "adaptive_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "warning",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "● DRAFT — for Policy & Strategy review",
+            "weight": "Bolder",
+            "wrap": true,
+            "color": "Warning"
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Monday, 28 December 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "Welcome to this edition of our AI digest. This issue looks at how governments are wrestling with the politics of advanced computer-chip exports, growing debates among AI researchers about moving too fast, and fresh reminders that AI is reshaping both security protections and cyber threats. These themes matter for how nations build talent, set policy, and protect critical systems.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. Trump refuses to sign tougher AI export control bill — but will let it become law](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "US President Donald Trump announced that he will not personally sign a new law tightening restrictions on the export of advanced AI computer chips to China, but will allow it to take effect without his signature. In a social media post, he called the legislation 'misguided' and warned that it could cause 'serious damage' to the US relationship with China. Advanced chips are the essential hardware used to train and run powerful AI systems, so controlling who can buy them has become a central tool in competition between major powers. This story is notable because it shows how deeply AI has entered national economic and foreign policy, where even close allies and lawmakers disagree on the right balance. For institutions focused on workforce and technology development, it is a reminder that access to the hardware behind AI is now a strategic resource, not just a technical detail.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 28 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. 2026 was the year AI pace-quitting became a thing](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "This article describes a trend it calls 'AI pace-quitting,' where some AI researchers are resigning not out of frustration with their jobs, but out of concern that the technology is advancing faster than safety measures can keep up. These departures are reportedly adding momentum to calls for stronger government regulation of advanced AI. The piece frames this against longer-term worries about increasingly capable systems and the competitive 'race' to build them. While the tone is speculative and looks ahead to the coming years, the underlying concern — that development speed may outpace safeguards — is a genuine debate within the field. For public-sector readers, it highlights why many governments are now considering rules, standards, and ethics frameworks to guide responsible AI development.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 26 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Google DeepMind published details of new security safeguards built into its Gemini AI models, specifically focused on cryptanalysis — the practice of analysing and potentially breaking codes and encryption that protect digital information. The company explained that it has added dedicated protections to reduce the risk that its powerful models could be misused to weaken the security systems that safeguard data and communications. This reflects a broader shift among leading AI developers toward building safety measures directly into their products rather than addressing risks only after release. Encryption underpins everything from online banking to government services, so protecting it is a matter of public interest. For organisations that rely on secure digital systems, it is a useful example of how responsible AI design is becoming part of mainstream product development.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "Google DeepMind · 27 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "In a related development to the chip export debate, a message sent on behalf of President Trump reportedly warned congressional Republicans in stark terms that new restrictions on chip exports to China could raise the risk of conflict, even referencing the possibility of war over Taiwan. Taiwan is central to this issue because it produces the majority of the world's most advanced computer chips, making it a critical point in global technology supply chains. The strong language underscores how high the political stakes have become around AI hardware and international trade. While such warnings may be rhetorical, they show how closely questions of AI, manufacturing, and geopolitics are now intertwined. For readers, it illustrates that the global supply of AI technology is tied to sensitive and sometimes volatile international relationships.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 28 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. Asia-Pacific ends 2026 on high cyber alert](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Asia-Pacific region closed 2026 on heightened cybersecurity alert following a suspected AI-assisted attack on China's payment sector and a series of data breaches affecting millions of people across the region. The report points to growing concern that AI tools can be used to make cyberattacks faster, more sophisticated, and harder to detect. This highlights the dual nature of AI: the same capabilities that improve services and defences can also be exploited by malicious actors. Data breaches that expose personal information carry real consequences for individuals and the institutions responsible for protecting them. For any organisation handling sensitive data, including government bodies, this is a timely reminder of the importance of strong cybersecurity practices and ongoing staff awareness.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 27 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "plain_text": "*** DRAFT — for Policy & Strategy review ***\n\nAI Pulse — Weekly AI News Digest\nMonday, 28 December 2026\n============================================================\nWelcome to this edition of our AI digest. This issue looks at how governments are wrestling with the politics of advanced computer-chip exports, growing debates among AI researchers about moving too fast, and fresh reminders that AI is reshaping both security protections and cyber threats. These themes matter for how nations build talent, set policy, and protect critical systems.\n\n1. Trump refuses to sign tougher AI export control bill — but will let it become law\n   https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act\n   US President Donald Trump announced that he will not personally sign a new law tightening restrictions on the export of advanced AI computer chips to China, but will allow it to take effect without his signature. In a social media post, he called the legislation 'misguided' and warned that it could cause 'serious damage' to the US relationship with China. Advanced chips are the essential hardware used to train and run powerful AI systems, so controlling who can buy them has become a central tool in competition between major powers. This story is notable because it shows how deeply AI has entered national economic and foreign policy, where even close allies and lawmakers disagree on the right balance. For institutions focused on workforce and technology development, it is a reminder that access to the hardware behind AI is now a strategic resource, not just a technical detail.\n   (The Verge — AI · 28 Dec 2026)\n\n2. 2026 was the year AI pace-quitting became a thing\n   https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/\n   This article describes a trend it calls 'AI pace-quitting,' where some AI researchers are resigning not out of frustration with their jobs, but out of concern that the technology is advancing faster than safety measures can keep up. These departures are reportedly adding momentum to calls for stronger government regulation of advanced AI. The piece frames this against longer-term worries about increasingly capable systems and the competitive 'race' to build them. While the tone is speculative and looks ahead to the coming years, the underlying concern — that development speed may outpace safeguards — is a genuine debate within the field. For public-sector readers, it highlights why many governments are now considering rules, standards, and ethics frameworks to guide responsible AI development.\n   (TechCrunch — AI · 26 Dec 2026)\n\n3. Dedicated cryptanalysis safeguards for Gemini\n   https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/\n   Google DeepMind published details of new security safeguards built into its Gemini AI models, specifically focused on cryptanalysis — the practice of analysing and potentially breaking codes and encryption that protect digital information. The company explained that it has added dedicated protections to reduce the risk that its powerful models could be misused to weaken the security systems that safeguard data and communications. This reflects a broader shift among leading AI developers toward building safety measures directly into their products rather than addressing risks only after release. Encryption underpins everything from online banking to government services, so protecting it is a matter of public interest. For organisations that rely on secure digital systems, it is a useful example of how responsible AI design is becoming part of mainstream product development.\n   (Google DeepMind · 27 Dec 2026)\n\n4. Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’\n   https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/\n   In a related development to the chip export debate, a message sent on behalf of President Trump reportedly warned congressional Republicans in stark terms that new restrictions on chip exports to China could raise the risk of conflict, even referencing the possibility of war over Taiwan. Taiwan is central to this issue because it produces the majority of the world's most advanced computer chips, making it a critical point in global technology supply chains. The strong language underscores how high the political stakes have become around AI hardware and international trade. While such warnings may be rhetorical, they show how closely questions of AI, manufacturing, and geopolitics are now intertwined. For readers, it illustrates that the global supply of AI technology is tied to sensitive and sometimes volatile international relationships.\n   (TechCrunch — AI · 28 Dec 2026)\n\n5. Asia-Pacific ends 2026 on high cyber alert\n   https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/\n   The Asia-Pacific region closed 2026 on heightened cybersecurity alert following a suspected AI-assisted attack on China's payment sector and a series of data breaches affecting millions of people across the region. The report points to growing concern that AI tools can be used to make cyberattacks faster, more sophisticated, and harder to detect. This highlights the dual nature of AI: the same capabilities that improve services and defences can also be exploited by malicious actors. Data breaches that expose personal information carry real consequences for individuals and the institutions responsible for protecting them. For any organisation handling sensitive data, including government bodies, this is a timely reminder of the importance of strong cybersecurity practices and ongoing staff awareness.\n   (TechCrunch — AI · 27 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy.",
+  "broadcast_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Monday, 28 December 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "Welcome to this edition of our AI digest. This issue looks at how governments are wrestling with the politics of advanced computer-chip exports, growing debates among AI researchers about moving too fast, and fresh reminders that AI is reshaping both security protections and cyber threats. These themes matter for how nations build talent, set policy, and protect critical systems.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. Trump refuses to sign tougher AI export control bill — but will let it become law](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "US President Donald Trump announced that he will not personally sign a new law tightening restrictions on the export of advanced AI computer chips to China, but will allow it to take effect without his signature. In a social media post, he called the legislation 'misguided' and warned that it could cause 'serious damage' to the US relationship with China. Advanced chips are the essential hardware used to train and run powerful AI systems, so controlling who can buy them has become a central tool in competition between major powers. This story is notable because it shows how deeply AI has entered national economic and foreign policy, where even close allies and lawmakers disagree on the right balance. For institutions focused on workforce and technology development, it is a reminder that access to the hardware behind AI is now a strategic resource, not just a technical detail.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 28 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. 2026 was the year AI pace-quitting became a thing](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "This article describes a trend it calls 'AI pace-quitting,' where some AI researchers are resigning not out of frustration with their jobs, but out of concern that the technology is advancing faster than safety measures can keep up. These departures are reportedly adding momentum to calls for stronger government regulation of advanced AI. The piece frames this against longer-term worries about increasingly capable systems and the competitive 'race' to build them. While the tone is speculative and looks ahead to the coming years, the underlying concern — that development speed may outpace safeguards — is a genuine debate within the field. For public-sector readers, it highlights why many governments are now considering rules, standards, and ethics frameworks to guide responsible AI development.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 26 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Google DeepMind published details of new security safeguards built into its Gemini AI models, specifically focused on cryptanalysis — the practice of analysing and potentially breaking codes and encryption that protect digital information. The company explained that it has added dedicated protections to reduce the risk that its powerful models could be misused to weaken the security systems that safeguard data and communications. This reflects a broader shift among leading AI developers toward building safety measures directly into their products rather than addressing risks only after release. Encryption underpins everything from online banking to government services, so protecting it is a matter of public interest. For organisations that rely on secure digital systems, it is a useful example of how responsible AI design is becoming part of mainstream product development.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "Google DeepMind · 27 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "In a related development to the chip export debate, a message sent on behalf of President Trump reportedly warned congressional Republicans in stark terms that new restrictions on chip exports to China could raise the risk of conflict, even referencing the possibility of war over Taiwan. Taiwan is central to this issue because it produces the majority of the world's most advanced computer chips, making it a critical point in global technology supply chains. The strong language underscores how high the political stakes have become around AI hardware and international trade. While such warnings may be rhetorical, they show how closely questions of AI, manufacturing, and geopolitics are now intertwined. For readers, it illustrates that the global supply of AI technology is tied to sensitive and sometimes volatile international relationships.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 28 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. Asia-Pacific ends 2026 on high cyber alert](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Asia-Pacific region closed 2026 on heightened cybersecurity alert following a suspected AI-assisted attack on China's payment sector and a series of data breaches affecting millions of people across the region. The report points to growing concern that AI tools can be used to make cyberattacks faster, more sophisticated, and harder to detect. This highlights the dual nature of AI: the same capabilities that improve services and defences can also be exploited by malicious actors. Data breaches that expose personal information carry real consequences for individuals and the institutions responsible for protecting them. For any organisation handling sensitive data, including government bodies, this is a timely reminder of the importance of strong cybersecurity practices and ongoing staff awareness.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 27 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "broadcast_text": "AI Pulse — Weekly AI News Digest\nMonday, 28 December 2026\n============================================================\nWelcome to this edition of our AI digest. This issue looks at how governments are wrestling with the politics of advanced computer-chip exports, growing debates among AI researchers about moving too fast, and fresh reminders that AI is reshaping both security protections and cyber threats. These themes matter for how nations build talent, set policy, and protect critical systems.\n\n1. Trump refuses to sign tougher AI export control bill — but will let it become law\n   https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act\n   US President Donald Trump announced that he will not personally sign a new law tightening restrictions on the export of advanced AI computer chips to China, but will allow it to take effect without his signature. In a social media post, he called the legislation 'misguided' and warned that it could cause 'serious damage' to the US relationship with China. Advanced chips are the essential hardware used to train and run powerful AI systems, so controlling who can buy them has become a central tool in competition between major powers. This story is notable because it shows how deeply AI has entered national economic and foreign policy, where even close allies and lawmakers disagree on the right balance. For institutions focused on workforce and technology development, it is a reminder that access to the hardware behind AI is now a strategic resource, not just a technical detail.\n   (The Verge — AI · 28 Dec 2026)\n\n2. 2026 was the year AI pace-quitting became a thing\n   https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/\n   This article describes a trend it calls 'AI pace-quitting,' where some AI researchers are resigning not out of frustration with their jobs, but out of concern that the technology is advancing faster than safety measures can keep up. These departures are reportedly adding momentum to calls for stronger government regulation of advanced AI. The piece frames this against longer-term worries about increasingly capable systems and the competitive 'race' to build them. While the tone is speculative and looks ahead to the coming years, the underlying concern — that development speed may outpace safeguards — is a genuine debate within the field. For public-sector readers, it highlights why many governments are now considering rules, standards, and ethics frameworks to guide responsible AI development.\n   (TechCrunch — AI · 26 Dec 2026)\n\n3. Dedicated cryptanalysis safeguards for Gemini\n   https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/\n   Google DeepMind published details of new security safeguards built into its Gemini AI models, specifically focused on cryptanalysis — the practice of analysing and potentially breaking codes and encryption that protect digital information. The company explained that it has added dedicated protections to reduce the risk that its powerful models could be misused to weaken the security systems that safeguard data and communications. This reflects a broader shift among leading AI developers toward building safety measures directly into their products rather than addressing risks only after release. Encryption underpins everything from online banking to government services, so protecting it is a matter of public interest. For organisations that rely on secure digital systems, it is a useful example of how responsible AI design is becoming part of mainstream product development.\n   (Google DeepMind · 27 Dec 2026)\n\n4. Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’\n   https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/\n   In a related development to the chip export debate, a message sent on behalf of President Trump reportedly warned congressional Republicans in stark terms that new restrictions on chip exports to China could raise the risk of conflict, even referencing the possibility of war over Taiwan. Taiwan is central to this issue because it produces the majority of the world's most advanced computer chips, making it a critical point in global technology supply chains. The strong language underscores how high the political stakes have become around AI hardware and international trade. While such warnings may be rhetorical, they show how closely questions of AI, manufacturing, and geopolitics are now intertwined. For readers, it illustrates that the global supply of AI technology is tied to sensitive and sometimes volatile international relationships.\n   (TechCrunch — AI · 28 Dec 2026)\n\n5. Asia-Pacific ends 2026 on high cyber alert\n   https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/\n   The Asia-Pacific region closed 2026 on heightened cybersecurity alert following a suspected AI-assisted attack on China's payment sector and a series of data breaches affecting millions of people across the region. The report points to growing concern that AI tools can be used to make cyberattacks faster, more sophisticated, and harder to detect. This highlights the dual nature of AI: the same capabilities that improve services and defences can also be exploited by malicious actors. Data breaches that expose personal information carry real consequences for individuals and the institutions responsible for protecting them. For any organisation handling sensitive data, including government bodies, this is a timely reminder of the importance of strong cybersecurity practices and ongoing staff awareness.\n   (TechCrunch — AI · 27 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy."
+}
