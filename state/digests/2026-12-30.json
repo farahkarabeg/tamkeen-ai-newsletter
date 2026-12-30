@@ -1,0 +1,478 @@
+{
+  "id": "2026-12-30",
+  "generated_at_iso": "2026-12-30T14:28:29.621596+00:00",
+  "date_range_label": "30 December 2026",
+  "subtitle": "Wednesday, 30 December 2026",
+  "editor_note": "This edition looks at the economics and stability of the AI industry — from falling usage costs and strained infrastructure providers to the growing challenge of keeping AI systems secure and measurable. We also share a candid, and at times uncomfortable, glimpse into how some AI leaders talk about the technology's future and the place of human work within it. Our aim, as always, is to help you understand the forces shaping AI so you can consider what they may mean for Tamkeen's mission.",
+  "items": [
+    {
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source_name": "TechCrunch — AI",
+      "published_iso": "2026-12-29T15:45:00+00:00",
+      "summary": "Industry investors and founders are predicting that during 2027 the cost of using AI tools will keep falling, even as the cost of building the most advanced AI systems rises sharply. The reason is a growing split in the market: everyday AI services are becoming cheaper and more plentiful, while the 'frontier' labs that build cutting-edge models face enormous bills for chips, data centres and electricity. This is expected to squeeze the pricing power of leading labs and push smaller players to merge or consolidate. For organisations and governments that buy AI services, cheaper access could make tools more affordable to deploy at scale across public services and training programmes. The flip side is that the field may become concentrated among a few well-funded companies, which raises longer-term questions about competition and dependence.",
+      "why_it_matters": "",
+      "relevance": 5
+    },
+    {
+      "title": "The year AI hacked it all",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "source_name": "The Verge — AI",
+      "published_iso": "2026-12-30T12:00:00+00:00",
+      "summary": "The Verge describes 2026 as a landmark year for AI security problems, with new breaches, flaws and disclosures appearing almost every month from April onward. Major AI providers and platforms — including Hugging Face, OpenAI and Anthropic — were caught up in incidents, highlighting how quickly vulnerabilities can emerge as AI tools spread into everyday systems. The article also profiles the researchers and security teams working to identify and fix these weaknesses before they cause harm. For non-technical readers, the key lesson is that AI is now part of critical digital infrastructure, so its security matters as much as its capabilities. This is especially relevant for public-sector bodies, which must weigh convenience against the need to protect sensitive data and services when adopting new AI tools.",
+      "why_it_matters": "",
+      "relevance": 4
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source_name": "TechCrunch — AI",
+      "published_iso": "2026-12-28T21:27:00+00:00",
+      "summary": "This story examines an idea, discussed by OpenAI, of using a word-guessing game called Perplexity as a way to measure how capable an AI model really is — potentially acting as a kind of 'speed limit' to track and control progress. Perplexity is a technical score that reflects how well a model predicts language, and supporters suggest it could give a consistent yardstick for comparing systems. However, researchers point out significant blind spots: a single number cannot fully capture reasoning, safety, or real-world performance, and models can score well without being genuinely safe or reliable. The debate matters because policymakers and regulators are searching for simple, trustworthy ways to monitor AI development. It is a useful reminder that measuring AI capability is far harder than it first appears, and no single metric should be relied on alone.",
+      "why_it_matters": "",
+      "relevance": 4
+    },
+    {
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source_name": "The Verge — AI",
+      "published_iso": "2026-12-30T13:00:00+00:00",
+      "summary": "The chipmaker Nvidia helped fuel the rise of so-called 'neoclouds' — companies such as CoreWeave, Crusoe and Lambda that buy large quantities of Nvidia's AI chips and rent out that computing power to other firms. Nvidia supported many of these businesses through investment, helping create a fast-growing new layer of the AI industry. Now, reporting suggests Nvidia may pull back its backing, leaving these providers facing a difficult and uncertain 2027. Because these neoclouds carry heavy debts tied to expensive hardware, any loss of support could trigger financial strain or consolidation across the sector. For readers, this illustrates how fragile parts of the AI 'supply chain' can be, and how the cost and availability of computing power ultimately shapes which AI services reach users and governments.",
+      "why_it_matters": "",
+      "relevance": 3
+    },
+    {
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source_name": "The Verge — AI",
+      "published_iso": "2026-12-29T22:44:41+00:00",
+      "summary": "According to a New York Times report, Meta's AI chief Alexandr Wang, aged 29, told a private gathering of startup founders that AI would 'obviously' surpass human abilities at some point, and used crude, dismissive language about human intelligence. In a recording obtained by the paper, he described a future in which advanced AI could lead to a society where humans no longer need to work. The remarks drew attention both for their bluntness and for coming from a senior figure at one of the world's largest technology companies. While such predictions are speculative and not shared by all experts, they reflect a mindset among some AI leaders that is worth understanding. For institutions focused on workforce development, comments like these underline the importance of grounded, evidence-based planning around how AI may change jobs — rather than accepting sweeping claims about a 'post-work' future.",
+      "why_it_matters": "",
+      "relevance": 3
+    }
+  ],
+  "adaptive_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "warning",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "● DRAFT — for Policy & Strategy review",
+            "weight": "Bolder",
+            "wrap": true,
+            "color": "Warning"
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Wednesday, 30 December 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "This edition looks at the economics and stability of the AI industry — from falling usage costs and strained infrastructure providers to the growing challenge of keeping AI systems secure and measurable. We also share a candid, and at times uncomfortable, glimpse into how some AI leaders talk about the technology's future and the place of human work within it. Our aim, as always, is to help you understand the forces shaping AI so you can consider what they may mean for Tamkeen's mission.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. AI will get cheaper to use, and pricier to build, in 2027](https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Industry investors and founders are predicting that during 2027 the cost of using AI tools will keep falling, even as the cost of building the most advanced AI systems rises sharply. The reason is a growing split in the market: everyday AI services are becoming cheaper and more plentiful, while the 'frontier' labs that build cutting-edge models face enormous bills for chips, data centres and electricity. This is expected to squeeze the pricing power of leading labs and push smaller players to merge or consolidate. For organisations and governments that buy AI services, cheaper access could make tools more affordable to deploy at scale across public services and training programmes. The flip side is that the field may become concentrated among a few well-funded companies, which raises longer-term questions about competition and dependence.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 29 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. The year AI hacked it all](https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge describes 2026 as a landmark year for AI security problems, with new breaches, flaws and disclosures appearing almost every month from April onward. Major AI providers and platforms — including Hugging Face, OpenAI and Anthropic — were caught up in incidents, highlighting how quickly vulnerabilities can emerge as AI tools spread into everyday systems. The article also profiles the researchers and security teams working to identify and fix these weaknesses before they cause harm. For non-technical readers, the key lesson is that AI is now part of critical digital infrastructure, so its security matters as much as its capabilities. This is especially relevant for public-sector bodies, which must weigh convenience against the need to protect sensitive data and services when adopting new AI tools.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 30 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. Can a word-guessing game keep AI under control?](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "This story examines an idea, discussed by OpenAI, of using a word-guessing game called Perplexity as a way to measure how capable an AI model really is — potentially acting as a kind of 'speed limit' to track and control progress. Perplexity is a technical score that reflects how well a model predicts language, and supporters suggest it could give a consistent yardstick for comparing systems. However, researchers point out significant blind spots: a single number cannot fully capture reasoning, safety, or real-world performance, and models can score well without being genuinely safe or reliable. The debate matters because policymakers and regulators are searching for simple, trustworthy ways to monitor AI development. It is a useful reminder that measuring AI capability is far harder than it first appears, and no single metric should be relied on alone.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 29 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. Nvidia funded an explosion of AI companies — now it might leave them hanging](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "The chipmaker Nvidia helped fuel the rise of so-called 'neoclouds' — companies such as CoreWeave, Crusoe and Lambda that buy large quantities of Nvidia's AI chips and rent out that computing power to other firms. Nvidia supported many of these businesses through investment, helping create a fast-growing new layer of the AI industry. Now, reporting suggests Nvidia may pull back its backing, leaving these providers facing a difficult and uncertain 2027. Because these neoclouds carry heavy debts tied to expensive hardware, any loss of support could trigger financial strain or consolidation across the sector. For readers, this illustrates how fragile parts of the AI 'supply chain' can be, and how the cost and availability of computing power ultimately shapes which AI services reach users and governments.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 30 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "According to a New York Times report, Meta's AI chief Alexandr Wang, aged 29, told a private gathering of startup founders that AI would 'obviously' surpass human abilities at some point, and used crude, dismissive language about human intelligence. In a recording obtained by the paper, he described a future in which advanced AI could lead to a society where humans no longer need to work. The remarks drew attention both for their bluntness and for coming from a senior figure at one of the world's largest technology companies. While such predictions are speculative and not shared by all experts, they reflect a mindset among some AI leaders that is worth understanding. For institutions focused on workforce development, comments like these underline the importance of grounded, evidence-based planning around how AI may change jobs — rather than accepting sweeping claims about a 'post-work' future.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 30 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "plain_text": "*** DRAFT — for Policy & Strategy review ***\n\nAI Pulse — Weekly AI News Digest\nWednesday, 30 December 2026\n============================================================\nThis edition looks at the economics and stability of the AI industry — from falling usage costs and strained infrastructure providers to the growing challenge of keeping AI systems secure and measurable. We also share a candid, and at times uncomfortable, glimpse into how some AI leaders talk about the technology's future and the place of human work within it. Our aim, as always, is to help you understand the forces shaping AI so you can consider what they may mean for Tamkeen's mission.\n\n1. AI will get cheaper to use, and pricier to build, in 2027\n   https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/\n   Industry investors and founders are predicting that during 2027 the cost of using AI tools will keep falling, even as the cost of building the most advanced AI systems rises sharply. The reason is a growing split in the market: everyday AI services are becoming cheaper and more plentiful, while the 'frontier' labs that build cutting-edge models face enormous bills for chips, data centres and electricity. This is expected to squeeze the pricing power of leading labs and push smaller players to merge or consolidate. For organisations and governments that buy AI services, cheaper access could make tools more affordable to deploy at scale across public services and training programmes. The flip side is that the field may become concentrated among a few well-funded companies, which raises longer-term questions about competition and dependence.\n   (TechCrunch — AI · 29 Dec 2026)\n\n2. The year AI hacked it all\n   https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic\n   The Verge describes 2026 as a landmark year for AI security problems, with new breaches, flaws and disclosures appearing almost every month from April onward. Major AI providers and platforms — including Hugging Face, OpenAI and Anthropic — were caught up in incidents, highlighting how quickly vulnerabilities can emerge as AI tools spread into everyday systems. The article also profiles the researchers and security teams working to identify and fix these weaknesses before they cause harm. For non-technical readers, the key lesson is that AI is now part of critical digital infrastructure, so its security matters as much as its capabilities. This is especially relevant for public-sector bodies, which must weigh convenience against the need to protect sensitive data and services when adopting new AI tools.\n   (The Verge — AI · 30 Dec 2026)\n\n3. Can a word-guessing game keep AI under control?\n   https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/\n   This story examines an idea, discussed by OpenAI, of using a word-guessing game called Perplexity as a way to measure how capable an AI model really is — potentially acting as a kind of 'speed limit' to track and control progress. Perplexity is a technical score that reflects how well a model predicts language, and supporters suggest it could give a consistent yardstick for comparing systems. However, researchers point out significant blind spots: a single number cannot fully capture reasoning, safety, or real-world performance, and models can score well without being genuinely safe or reliable. The debate matters because policymakers and regulators are searching for simple, trustworthy ways to monitor AI development. It is a useful reminder that measuring AI capability is far harder than it first appears, and no single metric should be relied on alone.\n   (TechCrunch — AI · 29 Dec 2026)\n\n4. Nvidia funded an explosion of AI companies — now it might leave them hanging\n   https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing\n   The chipmaker Nvidia helped fuel the rise of so-called 'neoclouds' — companies such as CoreWeave, Crusoe and Lambda that buy large quantities of Nvidia's AI chips and rent out that computing power to other firms. Nvidia supported many of these businesses through investment, helping create a fast-growing new layer of the AI industry. Now, reporting suggests Nvidia may pull back its backing, leaving these providers facing a difficult and uncertain 2027. Because these neoclouds carry heavy debts tied to expensive hardware, any loss of support could trigger financial strain or consolidation across the sector. For readers, this illustrates how fragile parts of the AI 'supply chain' can be, and how the cost and availability of computing power ultimately shapes which AI services reach users and governments.\n   (The Verge — AI · 30 Dec 2026)\n\n5. Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work\n   https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording\n   According to a New York Times report, Meta's AI chief Alexandr Wang, aged 29, told a private gathering of startup founders that AI would 'obviously' surpass human abilities at some point, and used crude, dismissive language about human intelligence. In a recording obtained by the paper, he described a future in which advanced AI could lead to a society where humans no longer need to work. The remarks drew attention both for their bluntness and for coming from a senior figure at one of the world's largest technology companies. While such predictions are speculative and not shared by all experts, they reflect a mindset among some AI leaders that is worth understanding. For institutions focused on workforce development, comments like these underline the importance of grounded, evidence-based planning around how AI may change jobs — rather than accepting sweeping claims about a 'post-work' future.\n   (The Verge — AI · 30 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy.",
+  "broadcast_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Wednesday, 30 December 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "This edition looks at the economics and stability of the AI industry — from falling usage costs and strained infrastructure providers to the growing challenge of keeping AI systems secure and measurable. We also share a candid, and at times uncomfortable, glimpse into how some AI leaders talk about the technology's future and the place of human work within it. Our aim, as always, is to help you understand the forces shaping AI so you can consider what they may mean for Tamkeen's mission.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. AI will get cheaper to use, and pricier to build, in 2027](https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Industry investors and founders are predicting that during 2027 the cost of using AI tools will keep falling, even as the cost of building the most advanced AI systems rises sharply. The reason is a growing split in the market: everyday AI services are becoming cheaper and more plentiful, while the 'frontier' labs that build cutting-edge models face enormous bills for chips, data centres and electricity. This is expected to squeeze the pricing power of leading labs and push smaller players to merge or consolidate. For organisations and governments that buy AI services, cheaper access could make tools more affordable to deploy at scale across public services and training programmes. The flip side is that the field may become concentrated among a few well-funded companies, which raises longer-term questions about competition and dependence.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 29 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. The year AI hacked it all](https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge describes 2026 as a landmark year for AI security problems, with new breaches, flaws and disclosures appearing almost every month from April onward. Major AI providers and platforms — including Hugging Face, OpenAI and Anthropic — were caught up in incidents, highlighting how quickly vulnerabilities can emerge as AI tools spread into everyday systems. The article also profiles the researchers and security teams working to identify and fix these weaknesses before they cause harm. For non-technical readers, the key lesson is that AI is now part of critical digital infrastructure, so its security matters as much as its capabilities. This is especially relevant for public-sector bodies, which must weigh convenience against the need to protect sensitive data and services when adopting new AI tools.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 30 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. Can a word-guessing game keep AI under control?](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "This story examines an idea, discussed by OpenAI, of using a word-guessing game called Perplexity as a way to measure how capable an AI model really is — potentially acting as a kind of 'speed limit' to track and control progress. Perplexity is a technical score that reflects how well a model predicts language, and supporters suggest it could give a consistent yardstick for comparing systems. However, researchers point out significant blind spots: a single number cannot fully capture reasoning, safety, or real-world performance, and models can score well without being genuinely safe or reliable. The debate matters because policymakers and regulators are searching for simple, trustworthy ways to monitor AI development. It is a useful reminder that measuring AI capability is far harder than it first appears, and no single metric should be relied on alone.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 29 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. Nvidia funded an explosion of AI companies — now it might leave them hanging](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "The chipmaker Nvidia helped fuel the rise of so-called 'neoclouds' — companies such as CoreWeave, Crusoe and Lambda that buy large quantities of Nvidia's AI chips and rent out that computing power to other firms. Nvidia supported many of these businesses through investment, helping create a fast-growing new layer of the AI industry. Now, reporting suggests Nvidia may pull back its backing, leaving these providers facing a difficult and uncertain 2027. Because these neoclouds carry heavy debts tied to expensive hardware, any loss of support could trigger financial strain or consolidation across the sector. For readers, this illustrates how fragile parts of the AI 'supply chain' can be, and how the cost and availability of computing power ultimately shapes which AI services reach users and governments.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 30 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "According to a New York Times report, Meta's AI chief Alexandr Wang, aged 29, told a private gathering of startup founders that AI would 'obviously' surpass human abilities at some point, and used crude, dismissive language about human intelligence. In a recording obtained by the paper, he described a future in which advanced AI could lead to a society where humans no longer need to work. The remarks drew attention both for their bluntness and for coming from a senior figure at one of the world's largest technology companies. While such predictions are speculative and not shared by all experts, they reflect a mindset among some AI leaders that is worth understanding. For institutions focused on workforce development, comments like these underline the importance of grounded, evidence-based planning around how AI may change jobs — rather than accepting sweeping claims about a 'post-work' future.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 30 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "broadcast_text": "AI Pulse — Weekly AI News Digest\nWednesday, 30 December 2026\n============================================================\nThis edition looks at the economics and stability of the AI industry — from falling usage costs and strained infrastructure providers to the growing challenge of keeping AI systems secure and measurable. We also share a candid, and at times uncomfortable, glimpse into how some AI leaders talk about the technology's future and the place of human work within it. Our aim, as always, is to help you understand the forces shaping AI so you can consider what they may mean for Tamkeen's mission.\n\n1. AI will get cheaper to use, and pricier to build, in 2027\n   https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/\n   Industry investors and founders are predicting that during 2027 the cost of using AI tools will keep falling, even as the cost of building the most advanced AI systems rises sharply. The reason is a growing split in the market: everyday AI services are becoming cheaper and more plentiful, while the 'frontier' labs that build cutting-edge models face enormous bills for chips, data centres and electricity. This is expected to squeeze the pricing power of leading labs and push smaller players to merge or consolidate. For organisations and governments that buy AI services, cheaper access could make tools more affordable to deploy at scale across public services and training programmes. The flip side is that the field may become concentrated among a few well-funded companies, which raises longer-term questions about competition and dependence.\n   (TechCrunch — AI · 29 Dec 2026)\n\n2. The year AI hacked it all\n   https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic\n   The Verge describes 2026 as a landmark year for AI security problems, with new breaches, flaws and disclosures appearing almost every month from April onward. Major AI providers and platforms — including Hugging Face, OpenAI and Anthropic — were caught up in incidents, highlighting how quickly vulnerabilities can emerge as AI tools spread into everyday systems. The article also profiles the researchers and security teams working to identify and fix these weaknesses before they cause harm. For non-technical readers, the key lesson is that AI is now part of critical digital infrastructure, so its security matters as much as its capabilities. This is especially relevant for public-sector bodies, which must weigh convenience against the need to protect sensitive data and services when adopting new AI tools.\n   (The Verge — AI · 30 Dec 2026)\n\n3. Can a word-guessing game keep AI under control?\n   https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/\n   This story examines an idea, discussed by OpenAI, of using a word-guessing game called Perplexity as a way to measure how capable an AI model really is — potentially acting as a kind of 'speed limit' to track and control progress. Perplexity is a technical score that reflects how well a model predicts language, and supporters suggest it could give a consistent yardstick for comparing systems. However, researchers point out significant blind spots: a single number cannot fully capture reasoning, safety, or real-world performance, and models can score well without being genuinely safe or reliable. The debate matters because policymakers and regulators are searching for simple, trustworthy ways to monitor AI development. It is a useful reminder that measuring AI capability is far harder than it first appears, and no single metric should be relied on alone.\n   (TechCrunch — AI · 29 Dec 2026)\n\n4. Nvidia funded an explosion of AI companies — now it might leave them hanging\n   https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing\n   The chipmaker Nvidia helped fuel the rise of so-called 'neoclouds' — companies such as CoreWeave, Crusoe and Lambda that buy large quantities of Nvidia's AI chips and rent out that computing power to other firms. Nvidia supported many of these businesses through investment, helping create a fast-growing new layer of the AI industry. Now, reporting suggests Nvidia may pull back its backing, leaving these providers facing a difficult and uncertain 2027. Because these neoclouds carry heavy debts tied to expensive hardware, any loss of support could trigger financial strain or consolidation across the sector. For readers, this illustrates how fragile parts of the AI 'supply chain' can be, and how the cost and availability of computing power ultimately shapes which AI services reach users and governments.\n   (The Verge — AI · 30 Dec 2026)\n\n5. Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work\n   https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording\n   According to a New York Times report, Meta's AI chief Alexandr Wang, aged 29, told a private gathering of startup founders that AI would 'obviously' surpass human abilities at some point, and used crude, dismissive language about human intelligence. In a recording obtained by the paper, he described a future in which advanced AI could lead to a society where humans no longer need to work. The remarks drew attention both for their bluntness and for coming from a senior figure at one of the world's largest technology companies. While such predictions are speculative and not shared by all experts, they reflect a mindset among some AI leaders that is worth understanding. For institutions focused on workforce development, comments like these underline the importance of grounded, evidence-based planning around how AI may change jobs — rather than accepting sweeping claims about a 'post-work' future.\n   (The Verge — AI · 30 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy."
+}
