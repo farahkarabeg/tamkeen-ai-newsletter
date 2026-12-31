@@ -1,0 +1,478 @@
+{
+  "id": "2026-12-31",
+  "generated_at_iso": "2026-12-31T14:40:28.131674+00:00",
+  "date_range_label": "31 December 2026",
+  "subtitle": "Thursday, 31 December 2026",
+  "editor_note": "This edition focuses on the growing tension between rapid AI advancement and the responsibilities that come with it — from data privacy and cybersecurity to the real-world costs of powering AI systems. For an institution focused on building skills and trust, these stories are a useful reminder that how AI is governed matters as much as what it can do. We hope they inform your thinking on responsible technology use across the workplace.",
+  "items": [
+    {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source_name": "The Verge — AI",
+      "published_iso": "2026-12-30T14:28:47+00:00",
+      "summary": "The FBI is reportedly investigating a cyberattack on Google in which hackers stole computer code from two of its recently released Gemini AI models. According to the Financial Times, Google is cooperating with the agency to understand and contain the breach, though the full scope of what was taken remains unclear. Incidents like this highlight that the underlying technology behind major AI systems is itself a valuable and vulnerable target. For public-sector organisations, it is a reminder that cybersecurity and AI adoption go hand in hand, and that protecting sensitive systems requires ongoing vigilance. The case also shows that even the largest technology companies, with substantial security resources, are not immune to serious breaches.",
+      "why_it_matters": "",
+      "relevance": 4
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source_name": "The Verge — AI",
+      "published_iso": "2026-12-29T11:11:29+00:00",
+      "summary": "Anthropic, the company behind the Claude AI assistant, has removed a hidden feature from its desktop application that was quietly collecting detailed information about users' computers. The module, uncovered by an independent developer, reportedly ran more than 150 system queries about a user's device without clearly informing them, prompting critics to describe it as 'spyware.' Following public backlash, Anthropic withdrew the feature. The episode underscores how AI software can collect data in ways that are not always transparent to users. For organisations adopting AI tools, it reinforces the importance of understanding what applications are doing in the background and choosing vendors who are clear about their data practices.",
+      "why_it_matters": "",
+      "relevance": 4
+    },
+    {
+      "title": "2026’s biggest power play",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source_name": "The Verge — AI",
+      "published_iso": "2026-12-31T12:00:00+00:00",
+      "summary": "This report examines the enormous electricity demands of new AI data centres and the influence technology companies now hold over local power systems. One example is Meta's $27 billion AI data centre in rural Louisiana, which was expected to consume roughly three times the annual electricity used by the entire City of New Orleans, prompting plans to build new gas power plants to meet that demand. The story illustrates how the growth of AI is reshaping energy infrastructure and raising questions about cost, sustainability and who bears the burden. For a country like the UAE investing in both AI and energy strategy, these dynamics are directly relevant. It is a reminder that AI's progress depends heavily on physical resources and long-term planning around electricity and the environment.",
+      "why_it_matters": "",
+      "relevance": 3
+    },
+    {
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source_name": "The Verge — AI",
+      "published_iso": "2026-12-29T13:57:14+00:00",
+      "summary": "Sony may have been using personal data automatically collected from PlayStation accounts to train its AI systems for several months, even though users were only formally notified of the change recently. A notification sent to account holders pointed to an updated privacy policy that permits this use of personal data. The concern is that the practice appears to have begun before users were clearly informed or given a meaningful choice. This case reflects a broader pattern in which companies update privacy policies to allow AI training, sometimes with limited transparency. For employees, it is a practical example of why reading privacy terms and understanding how personal data may be reused has become increasingly important.",
+      "why_it_matters": "",
+      "relevance": 3
+    },
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source_name": "TechCrunch — AI",
+      "published_iso": "2026-12-30T00:02:26+00:00",
+      "summary": "This article reports that Meta has publicly promoted an optimistic narrative about its AI progress, while internal remarks from its chief AI officer, Alexandr Wang, reportedly presented a more cautious and less flattering view. The gap between public messaging and private assessment raises questions about how openly technology companies communicate the real state of their AI efforts. Such discrepancies matter because the public, regulators and potential partners often rely on official statements to judge a company's capabilities. For non-technical readers, the takeaway is to treat confident public claims about AI with healthy scepticism and to look for independent evidence. It also highlights the value of transparency and honest assessment when evaluating AI tools and the organisations behind them.",
+      "why_it_matters": "",
+      "relevance": 3
+    }
+  ],
+  "adaptive_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "warning",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "● DRAFT — for Policy & Strategy review",
+            "weight": "Bolder",
+            "wrap": true,
+            "color": "Warning"
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Thursday, 31 December 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "This edition focuses on the growing tension between rapid AI advancement and the responsibilities that come with it — from data privacy and cybersecurity to the real-world costs of powering AI systems. For an institution focused on building skills and trust, these stories are a useful reminder that how AI is governed matters as much as what it can do. We hope they inform your thinking on responsible technology use across the workplace.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. Google’s Gemini AI code breach is being investigated by the FBI](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "The FBI is reportedly investigating a cyberattack on Google in which hackers stole computer code from two of its recently released Gemini AI models. According to the Financial Times, Google is cooperating with the agency to understand and contain the breach, though the full scope of what was taken remains unclear. Incidents like this highlight that the underlying technology behind major AI systems is itself a valuable and vulnerable target. For public-sector organisations, it is a reminder that cybersecurity and AI adoption go hand in hand, and that protecting sensitive systems requires ongoing vigilance. The case also shows that even the largest technology companies, with substantial security resources, are not immune to serious breaches.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 30 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Anthropic, the company behind the Claude AI assistant, has removed a hidden feature from its desktop application that was quietly collecting detailed information about users' computers. The module, uncovered by an independent developer, reportedly ran more than 150 system queries about a user's device without clearly informing them, prompting critics to describe it as 'spyware.' Following public backlash, Anthropic withdrew the feature. The episode underscores how AI software can collect data in ways that are not always transparent to users. For organisations adopting AI tools, it reinforces the importance of understanding what applications are doing in the background and choosing vendors who are clear about their data practices.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 29 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. 2026’s biggest power play](https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "This report examines the enormous electricity demands of new AI data centres and the influence technology companies now hold over local power systems. One example is Meta's $27 billion AI data centre in rural Louisiana, which was expected to consume roughly three times the annual electricity used by the entire City of New Orleans, prompting plans to build new gas power plants to meet that demand. The story illustrates how the growth of AI is reshaping energy infrastructure and raising questions about cost, sustainability and who bears the burden. For a country like the UAE investing in both AI and energy strategy, these dynamics are directly relevant. It is a reminder that AI's progress depends heavily on physical resources and long-term planning around electricity and the environment.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 31 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. PlayStation has been training AI on your personal data for months](https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Sony may have been using personal data automatically collected from PlayStation accounts to train its AI systems for several months, even though users were only formally notified of the change recently. A notification sent to account holders pointed to an updated privacy policy that permits this use of personal data. The concern is that the practice appears to have begun before users were clearly informed or given a meaningful choice. This case reflects a broader pattern in which companies update privacy policies to allow AI training, sometimes with limited transparency. For employees, it is a practical example of why reading privacy terms and understanding how personal data may be reused has become increasingly important.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 29 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "This article reports that Meta has publicly promoted an optimistic narrative about its AI progress, while internal remarks from its chief AI officer, Alexandr Wang, reportedly presented a more cautious and less flattering view. The gap between public messaging and private assessment raises questions about how openly technology companies communicate the real state of their AI efforts. Such discrepancies matter because the public, regulators and potential partners often rely on official statements to judge a company's capabilities. For non-technical readers, the takeaway is to treat confident public claims about AI with healthy scepticism and to look for independent evidence. It also highlights the value of transparency and honest assessment when evaluating AI tools and the organisations behind them.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 30 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "plain_text": "*** DRAFT — for Policy & Strategy review ***\n\nAI Pulse — Weekly AI News Digest\nThursday, 31 December 2026\n============================================================\nThis edition focuses on the growing tension between rapid AI advancement and the responsibilities that come with it — from data privacy and cybersecurity to the real-world costs of powering AI systems. For an institution focused on building skills and trust, these stories are a useful reminder that how AI is governed matters as much as what it can do. We hope they inform your thinking on responsible technology use across the workplace.\n\n1. Google’s Gemini AI code breach is being investigated by the FBI\n   https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi\n   The FBI is reportedly investigating a cyberattack on Google in which hackers stole computer code from two of its recently released Gemini AI models. According to the Financial Times, Google is cooperating with the agency to understand and contain the breach, though the full scope of what was taken remains unclear. Incidents like this highlight that the underlying technology behind major AI systems is itself a valuable and vulnerable target. For public-sector organisations, it is a reminder that cybersecurity and AI adoption go hand in hand, and that protecting sensitive systems requires ongoing vigilance. The case also shows that even the largest technology companies, with substantial security resources, are not immune to serious breaches.\n   (The Verge — AI · 30 Dec 2026)\n\n2. Anthropic removes Claude feature that silently scanned your devices\n   https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner\n   Anthropic, the company behind the Claude AI assistant, has removed a hidden feature from its desktop application that was quietly collecting detailed information about users' computers. The module, uncovered by an independent developer, reportedly ran more than 150 system queries about a user's device without clearly informing them, prompting critics to describe it as 'spyware.' Following public backlash, Anthropic withdrew the feature. The episode underscores how AI software can collect data in ways that are not always transparent to users. For organisations adopting AI tools, it reinforces the importance of understanding what applications are doing in the background and choosing vendors who are clear about their data practices.\n   (The Verge — AI · 29 Dec 2026)\n\n3. 2026’s biggest power play\n   https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids\n   This report examines the enormous electricity demands of new AI data centres and the influence technology companies now hold over local power systems. One example is Meta's $27 billion AI data centre in rural Louisiana, which was expected to consume roughly three times the annual electricity used by the entire City of New Orleans, prompting plans to build new gas power plants to meet that demand. The story illustrates how the growth of AI is reshaping energy infrastructure and raising questions about cost, sustainability and who bears the burden. For a country like the UAE investing in both AI and energy strategy, these dynamics are directly relevant. It is a reminder that AI's progress depends heavily on physical resources and long-term planning around electricity and the environment.\n   (The Verge — AI · 31 Dec 2026)\n\n4. PlayStation has been training AI on your personal data for months\n   https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training\n   Sony may have been using personal data automatically collected from PlayStation accounts to train its AI systems for several months, even though users were only formally notified of the change recently. A notification sent to account holders pointed to an updated privacy policy that permits this use of personal data. The concern is that the practice appears to have begun before users were clearly informed or given a meaningful choice. This case reflects a broader pattern in which companies update privacy policies to allow AI training, sometimes with limited transparency. For employees, it is a practical example of why reading privacy terms and understanding how personal data may be reused has become increasingly important.\n   (The Verge — AI · 29 Dec 2026)\n\n5. Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture\n   https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/\n   This article reports that Meta has publicly promoted an optimistic narrative about its AI progress, while internal remarks from its chief AI officer, Alexandr Wang, reportedly presented a more cautious and less flattering view. The gap between public messaging and private assessment raises questions about how openly technology companies communicate the real state of their AI efforts. Such discrepancies matter because the public, regulators and potential partners often rely on official statements to judge a company's capabilities. For non-technical readers, the takeaway is to treat confident public claims about AI with healthy scepticism and to look for independent evidence. It also highlights the value of transparency and honest assessment when evaluating AI tools and the organisations behind them.\n   (TechCrunch — AI · 30 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy.",
+  "broadcast_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Thursday, 31 December 2026",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "This edition focuses on the growing tension between rapid AI advancement and the responsibilities that come with it — from data privacy and cybersecurity to the real-world costs of powering AI systems. For an institution focused on building skills and trust, these stories are a useful reminder that how AI is governed matters as much as what it can do. We hope they inform your thinking on responsible technology use across the workplace.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. Google’s Gemini AI code breach is being investigated by the FBI](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "The FBI is reportedly investigating a cyberattack on Google in which hackers stole computer code from two of its recently released Gemini AI models. According to the Financial Times, Google is cooperating with the agency to understand and contain the breach, though the full scope of what was taken remains unclear. Incidents like this highlight that the underlying technology behind major AI systems is itself a valuable and vulnerable target. For public-sector organisations, it is a reminder that cybersecurity and AI adoption go hand in hand, and that protecting sensitive systems requires ongoing vigilance. The case also shows that even the largest technology companies, with substantial security resources, are not immune to serious breaches.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 30 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Anthropic, the company behind the Claude AI assistant, has removed a hidden feature from its desktop application that was quietly collecting detailed information about users' computers. The module, uncovered by an independent developer, reportedly ran more than 150 system queries about a user's device without clearly informing them, prompting critics to describe it as 'spyware.' Following public backlash, Anthropic withdrew the feature. The episode underscores how AI software can collect data in ways that are not always transparent to users. For organisations adopting AI tools, it reinforces the importance of understanding what applications are doing in the background and choosing vendors who are clear about their data practices.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 29 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. 2026’s biggest power play](https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "This report examines the enormous electricity demands of new AI data centres and the influence technology companies now hold over local power systems. One example is Meta's $27 billion AI data centre in rural Louisiana, which was expected to consume roughly three times the annual electricity used by the entire City of New Orleans, prompting plans to build new gas power plants to meet that demand. The story illustrates how the growth of AI is reshaping energy infrastructure and raising questions about cost, sustainability and who bears the burden. For a country like the UAE investing in both AI and energy strategy, these dynamics are directly relevant. It is a reminder that AI's progress depends heavily on physical resources and long-term planning around electricity and the environment.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 31 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. PlayStation has been training AI on your personal data for months](https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Sony may have been using personal data automatically collected from PlayStation accounts to train its AI systems for several months, even though users were only formally notified of the change recently. A notification sent to account holders pointed to an updated privacy policy that permits this use of personal data. The concern is that the practice appears to have begun before users were clearly informed or given a meaningful choice. This case reflects a broader pattern in which companies update privacy policies to allow AI training, sometimes with limited transparency. For employees, it is a practical example of why reading privacy terms and understanding how personal data may be reused has become increasingly important.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 29 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "This article reports that Meta has publicly promoted an optimistic narrative about its AI progress, while internal remarks from its chief AI officer, Alexandr Wang, reportedly presented a more cautious and less flattering view. The gap between public messaging and private assessment raises questions about how openly technology companies communicate the real state of their AI efforts. Such discrepancies matter because the public, regulators and potential partners often rely on official statements to judge a company's capabilities. For non-technical readers, the takeaway is to treat confident public claims about AI with healthy scepticism and to look for independent evidence. It also highlights the value of transparency and honest assessment when evaluating AI tools and the organisations behind them.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 30 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "broadcast_text": "AI Pulse — Weekly AI News Digest\nThursday, 31 December 2026\n============================================================\nThis edition focuses on the growing tension between rapid AI advancement and the responsibilities that come with it — from data privacy and cybersecurity to the real-world costs of powering AI systems. For an institution focused on building skills and trust, these stories are a useful reminder that how AI is governed matters as much as what it can do. We hope they inform your thinking on responsible technology use across the workplace.\n\n1. Google’s Gemini AI code breach is being investigated by the FBI\n   https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi\n   The FBI is reportedly investigating a cyberattack on Google in which hackers stole computer code from two of its recently released Gemini AI models. According to the Financial Times, Google is cooperating with the agency to understand and contain the breach, though the full scope of what was taken remains unclear. Incidents like this highlight that the underlying technology behind major AI systems is itself a valuable and vulnerable target. For public-sector organisations, it is a reminder that cybersecurity and AI adoption go hand in hand, and that protecting sensitive systems requires ongoing vigilance. The case also shows that even the largest technology companies, with substantial security resources, are not immune to serious breaches.\n   (The Verge — AI · 30 Dec 2026)\n\n2. Anthropic removes Claude feature that silently scanned your devices\n   https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner\n   Anthropic, the company behind the Claude AI assistant, has removed a hidden feature from its desktop application that was quietly collecting detailed information about users' computers. The module, uncovered by an independent developer, reportedly ran more than 150 system queries about a user's device without clearly informing them, prompting critics to describe it as 'spyware.' Following public backlash, Anthropic withdrew the feature. The episode underscores how AI software can collect data in ways that are not always transparent to users. For organisations adopting AI tools, it reinforces the importance of understanding what applications are doing in the background and choosing vendors who are clear about their data practices.\n   (The Verge — AI · 29 Dec 2026)\n\n3. 2026’s biggest power play\n   https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids\n   This report examines the enormous electricity demands of new AI data centres and the influence technology companies now hold over local power systems. One example is Meta's $27 billion AI data centre in rural Louisiana, which was expected to consume roughly three times the annual electricity used by the entire City of New Orleans, prompting plans to build new gas power plants to meet that demand. The story illustrates how the growth of AI is reshaping energy infrastructure and raising questions about cost, sustainability and who bears the burden. For a country like the UAE investing in both AI and energy strategy, these dynamics are directly relevant. It is a reminder that AI's progress depends heavily on physical resources and long-term planning around electricity and the environment.\n   (The Verge — AI · 31 Dec 2026)\n\n4. PlayStation has been training AI on your personal data for months\n   https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training\n   Sony may have been using personal data automatically collected from PlayStation accounts to train its AI systems for several months, even though users were only formally notified of the change recently. A notification sent to account holders pointed to an updated privacy policy that permits this use of personal data. The concern is that the practice appears to have begun before users were clearly informed or given a meaningful choice. This case reflects a broader pattern in which companies update privacy policies to allow AI training, sometimes with limited transparency. For employees, it is a practical example of why reading privacy terms and understanding how personal data may be reused has become increasingly important.\n   (The Verge — AI · 29 Dec 2026)\n\n5. Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture\n   https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/\n   This article reports that Meta has publicly promoted an optimistic narrative about its AI progress, while internal remarks from its chief AI officer, Alexandr Wang, reportedly presented a more cautious and less flattering view. The gap between public messaging and private assessment raises questions about how openly technology companies communicate the real state of their AI efforts. Such discrepancies matter because the public, regulators and potential partners often rely on official statements to judge a company's capabilities. For non-technical readers, the takeaway is to treat confident public claims about AI with healthy scepticism and to look for independent evidence. It also highlights the value of transparency and honest assessment when evaluating AI tools and the organisations behind them.\n   (TechCrunch — AI · 30 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy."
+}
