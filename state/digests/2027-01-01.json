@@ -1,0 +1,478 @@
+{
+  "id": "2027-01-01",
+  "generated_at_iso": "2027-01-01T15:04:26.005483+00:00",
+  "date_range_label": "1 January 2027",
+  "subtitle": "Friday, 1 January 2027",
+  "editor_note": "Welcome to this edition of our AI digest. This round covers how governments are turning AI rules into law, new efforts to connect AI systems to open public data, and a candid look at where AI is succeeding and falling short — from surprising scientific discoveries to high-profile projects that did not pan out. Our aim, as always, is to keep you informed about developments that shape education, workforce, and public-service priorities.",
+  "items": [
+    {
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source_name": "The Verge — AI",
+      "published_iso": "2027-01-01T13:00:00+00:00",
+      "summary": "As of the start of 2027, a wave of new technology laws has taken effect across many U.S. states, aimed at reducing online harms linked to AI and social media. The measures include bans on algorithm-driven social media feeds for children, new transparency requirements for companies building the most advanced ('frontier') AI models, and rules requiring that AI-generated deepfakes be disclosed. Some laws also address concerns such as the rising energy costs associated with running large AI data centres. Because the United States lacks a single national framework, these rules vary from state to state, creating a patchwork that companies must navigate. For public-sector bodies like Tamkeen, this is a useful example of how governments are beginning to translate AI concerns into concrete, enforceable policy — and of the practical trade-offs involved in protecting citizens while supporting innovation.",
+      "why_it_matters": "",
+      "relevance": 5
+    },
+    {
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source_name": "Hugging Face Blog",
+      "published_iso": "2026-12-30T00:00:00+00:00",
+      "summary": "Hugging Face, a widely used platform for sharing AI tools and data, has introduced 'Agentic Resource Discovery 1.0' alongside a system called Banyan, designed to help AI 'agents' find and use the world's openly available data. AI agents are programs that can carry out multi-step tasks with limited human supervision, and to do useful work they need reliable ways to locate trustworthy information. This new standard acts like a directory, allowing agents to discover open datasets and connect to them in a consistent way. The goal is to make public and open data easier for AI systems to access responsibly, rather than relying on closed or proprietary sources. For institutions focused on education and human capital, this points to a future where well-organised, openly shared data becomes increasingly valuable, and where data quality and governance matter more than ever.",
+      "why_it_matters": "",
+      "relevance": 3
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source_name": "TechCrunch — AI",
+      "published_iso": "2026-12-31T19:27:58+00:00",
+      "summary": "Researchers report that advanced AI systems are beginning to generate genuinely novel mathematical ideas — some so unusual that even expert mathematicians find them difficult to interpret. Rather than simply solving problems humans already understand, these systems are proposing new approaches and patterns that do not resemble conventional human reasoning. This marks a notable shift, suggesting AI may contribute original insights in specialised fields rather than only automating existing knowledge. At the same time, it raises practical challenges: if humans cannot easily follow or verify what the AI produces, trusting and applying those results becomes harder. For a workforce-development context, this underscores why deep human expertise remains essential — to evaluate, question, and make sense of what AI generates, especially in technical and scientific domains.",
+      "why_it_matters": "",
+      "relevance": 3
+    },
+    {
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source_name": "TechCrunch — AI",
+      "published_iso": "2026-12-29T16:05:00+00:00",
+      "summary": "Nvidia, the chipmaker whose hardware powers much of today's AI, has invested in more than 100 AI startups since 2023, and this report reviews its largest bets. Its investments span AI research labs, robotics companies, and firms building tools across the AI industry. Because Nvidia supplies the specialised chips most AI developers depend on, these investments deepen its influence over the direction of the entire field. The scale of this spending reflects both the enormous capital now flowing into AI and the concentration of power among a small number of dominant players. For public-sector observers, it is a reminder that much of the AI landscape is shaped by a few large commercial interests — a factor worth considering when planning national strategies around technology and skills.",
+      "why_it_matters": "",
+      "relevance": 3
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source_name": "TechCrunch — AI",
+      "published_iso": "2026-12-31T18:30:00+00:00",
+      "summary": "This report compiles a running list of AI projects and startups that have shut down, stalled, or failed to meet expectations, offering a useful counterbalance to the field's frequent hype. Examples include Apple's repeatedly delayed AI upgrade to its Siri assistant and OpenAI's troubled launch of an ambitious 'super app.' The broader message is that not every AI initiative succeeds — many promising products underdeliver, run into technical limits, or simply fail to find a market. This matters because it encourages realistic expectations when organisations consider adopting AI tools or partnering with AI companies. For institutions investing in technology and training, the lesson is to evaluate AI projects carefully, plan for setbacks, and avoid assuming that every announced breakthrough will deliver on its promise.",
+      "why_it_matters": "",
+      "relevance": 2
+    }
+  ],
+  "adaptive_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "warning",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "● DRAFT — for Policy & Strategy review",
+            "weight": "Bolder",
+            "wrap": true,
+            "color": "Warning"
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Friday, 1 January 2027",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "Welcome to this edition of our AI digest. This round covers how governments are turning AI rules into law, new efforts to connect AI systems to open public data, and a candid look at where AI is succeeding and falling short — from surprising scientific discoveries to high-profile projects that did not pan out. Our aim, as always, is to keep you informed about developments that shape education, workforce, and public-service priorities.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. Meet the new tech laws of 2027](https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "As of the start of 2027, a wave of new technology laws has taken effect across many U.S. states, aimed at reducing online harms linked to AI and social media. The measures include bans on algorithm-driven social media feeds for children, new transparency requirements for companies building the most advanced ('frontier') AI models, and rules requiring that AI-generated deepfakes be disclosed. Some laws also address concerns such as the rising energy costs associated with running large AI data centres. Because the United States lacks a single national framework, these rules vary from state to state, creating a patchwork that companies must navigate. For public-sector bodies like Tamkeen, this is a useful example of how governments are beginning to translate AI concerns into concrete, enforceable policy — and of the practical trade-offs involved in protecting citizens while supporting innovation.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 01 Jan 2027",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Hugging Face, a widely used platform for sharing AI tools and data, has introduced 'Agentic Resource Discovery 1.0' alongside a system called Banyan, designed to help AI 'agents' find and use the world's openly available data. AI agents are programs that can carry out multi-step tasks with limited human supervision, and to do useful work they need reliable ways to locate trustworthy information. This new standard acts like a directory, allowing agents to discover open datasets and connect to them in a consistent way. The goal is to make public and open data easier for AI systems to access responsibly, rather than relying on closed or proprietary sources. For institutions focused on education and human capital, this points to a future where well-organised, openly shared data becomes increasingly valuable, and where data quality and governance matter more than ever.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "Hugging Face Blog · 30 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. AI is coming up with math that even experts find strange](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Researchers report that advanced AI systems are beginning to generate genuinely novel mathematical ideas — some so unusual that even expert mathematicians find them difficult to interpret. Rather than simply solving problems humans already understand, these systems are proposing new approaches and patterns that do not resemble conventional human reasoning. This marks a notable shift, suggesting AI may contribute original insights in specialised fields rather than only automating existing knowledge. At the same time, it raises practical challenges: if humans cannot easily follow or verify what the AI produces, trusting and applying those results becomes harder. For a workforce-development context, this underscores why deep human expertise remains essential — to evaluate, question, and make sense of what AI generates, especially in technical and scientific domains.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 31 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. Nvidia’s biggest startup bets since 2023, from AI labs to robots](https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Nvidia, the chipmaker whose hardware powers much of today's AI, has invested in more than 100 AI startups since 2023, and this report reviews its largest bets. Its investments span AI research labs, robotics companies, and firms building tools across the AI industry. Because Nvidia supplies the specialised chips most AI developers depend on, these investments deepen its influence over the direction of the entire field. The scale of this spending reflects both the enormous capital now flowing into AI and the concentration of power among a small number of dominant players. For public-sector observers, it is a reminder that much of the AI landscape is shaped by a few large commercial interests — a factor worth considering when planning national strategies around technology and skills.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 29 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. The AI graveyard: a running list of projects and startups that didn’t make it](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "This report compiles a running list of AI projects and startups that have shut down, stalled, or failed to meet expectations, offering a useful counterbalance to the field's frequent hype. Examples include Apple's repeatedly delayed AI upgrade to its Siri assistant and OpenAI's troubled launch of an ambitious 'super app.' The broader message is that not every AI initiative succeeds — many promising products underdeliver, run into technical limits, or simply fail to find a market. This matters because it encourages realistic expectations when organisations consider adopting AI tools or partnering with AI companies. For institutions investing in technology and training, the lesson is to evaluate AI projects carefully, plan for setbacks, and avoid assuming that every announced breakthrough will deliver on its promise.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 31 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "plain_text": "*** DRAFT — for Policy & Strategy review ***\n\nAI Pulse — Weekly AI News Digest\nFriday, 1 January 2027\n============================================================\nWelcome to this edition of our AI digest. This round covers how governments are turning AI rules into law, new efforts to connect AI systems to open public data, and a candid look at where AI is succeeding and falling short — from surprising scientific discoveries to high-profile projects that did not pan out. Our aim, as always, is to keep you informed about developments that shape education, workforce, and public-service priorities.\n\n1. Meet the new tech laws of 2027\n   https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027\n   As of the start of 2027, a wave of new technology laws has taken effect across many U.S. states, aimed at reducing online harms linked to AI and social media. The measures include bans on algorithm-driven social media feeds for children, new transparency requirements for companies building the most advanced ('frontier') AI models, and rules requiring that AI-generated deepfakes be disclosed. Some laws also address concerns such as the rising energy costs associated with running large AI data centres. Because the United States lacks a single national framework, these rules vary from state to state, creating a patchwork that companies must navigate. For public-sector bodies like Tamkeen, this is a useful example of how governments are beginning to translate AI concerns into concrete, enforceable policy — and of the practical trade-offs involved in protecting citizens while supporting innovation.\n   (The Verge — AI · 01 Jan 2027)\n\n2. Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data\n   https://huggingface.co/blog/agentic-resource-discovery\n   Hugging Face, a widely used platform for sharing AI tools and data, has introduced 'Agentic Resource Discovery 1.0' alongside a system called Banyan, designed to help AI 'agents' find and use the world's openly available data. AI agents are programs that can carry out multi-step tasks with limited human supervision, and to do useful work they need reliable ways to locate trustworthy information. This new standard acts like a directory, allowing agents to discover open datasets and connect to them in a consistent way. The goal is to make public and open data easier for AI systems to access responsibly, rather than relying on closed or proprietary sources. For institutions focused on education and human capital, this points to a future where well-organised, openly shared data becomes increasingly valuable, and where data quality and governance matter more than ever.\n   (Hugging Face Blog · 30 Dec 2026)\n\n3. AI is coming up with math that even experts find strange\n   https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/\n   Researchers report that advanced AI systems are beginning to generate genuinely novel mathematical ideas — some so unusual that even expert mathematicians find them difficult to interpret. Rather than simply solving problems humans already understand, these systems are proposing new approaches and patterns that do not resemble conventional human reasoning. This marks a notable shift, suggesting AI may contribute original insights in specialised fields rather than only automating existing knowledge. At the same time, it raises practical challenges: if humans cannot easily follow or verify what the AI produces, trusting and applying those results becomes harder. For a workforce-development context, this underscores why deep human expertise remains essential — to evaluate, question, and make sense of what AI generates, especially in technical and scientific domains.\n   (TechCrunch — AI · 31 Dec 2026)\n\n4. Nvidia’s biggest startup bets since 2023, from AI labs to robots\n   https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/\n   Nvidia, the chipmaker whose hardware powers much of today's AI, has invested in more than 100 AI startups since 2023, and this report reviews its largest bets. Its investments span AI research labs, robotics companies, and firms building tools across the AI industry. Because Nvidia supplies the specialised chips most AI developers depend on, these investments deepen its influence over the direction of the entire field. The scale of this spending reflects both the enormous capital now flowing into AI and the concentration of power among a small number of dominant players. For public-sector observers, it is a reminder that much of the AI landscape is shaped by a few large commercial interests — a factor worth considering when planning national strategies around technology and skills.\n   (TechCrunch — AI · 29 Dec 2026)\n\n5. The AI graveyard: a running list of projects and startups that didn’t make it\n   https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\n   This report compiles a running list of AI projects and startups that have shut down, stalled, or failed to meet expectations, offering a useful counterbalance to the field's frequent hype. Examples include Apple's repeatedly delayed AI upgrade to its Siri assistant and OpenAI's troubled launch of an ambitious 'super app.' The broader message is that not every AI initiative succeeds — many promising products underdeliver, run into technical limits, or simply fail to find a market. This matters because it encourages realistic expectations when organisations consider adopting AI tools or partnering with AI companies. For institutions investing in technology and training, the lesson is to evaluate AI projects carefully, plan for setbacks, and avoid assuming that every announced breakthrough will deliver on its promise.\n   (TechCrunch — AI · 31 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy.",
+  "broadcast_card": {
+    "type": "AdaptiveCard",
+    "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+    "version": "1.5",
+    "body": [
+      {
+        "type": "Container",
+        "style": "emphasis",
+        "bleed": true,
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "AI Pulse — Weekly AI News Digest",
+            "size": "ExtraLarge",
+            "weight": "Bolder",
+            "color": "Good",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Friday, 1 January 2027",
+            "isSubtle": true,
+            "spacing": "None",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "TextBlock",
+        "text": "Welcome to this edition of our AI digest. This round covers how governments are turning AI rules into law, new efforts to connect AI systems to open public data, and a candid look at where AI is succeeding and falling short — from surprising scientific discoveries to high-profile projects that did not pan out. Our aim, as always, is to keep you informed about developments that shape education, workforce, and public-service priorities.",
+        "wrap": true,
+        "spacing": "Medium"
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[1. Meet the new tech laws of 2027](https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "As of the start of 2027, a wave of new technology laws has taken effect across many U.S. states, aimed at reducing online harms linked to AI and social media. The measures include bans on algorithm-driven social media feeds for children, new transparency requirements for companies building the most advanced ('frontier') AI models, and rules requiring that AI-generated deepfakes be disclosed. Some laws also address concerns such as the rising energy costs associated with running large AI data centres. Because the United States lacks a single national framework, these rules vary from state to state, creating a patchwork that companies must navigate. For public-sector bodies like Tamkeen, this is a useful example of how governments are beginning to translate AI concerns into concrete, enforceable policy — and of the practical trade-offs involved in protecting citizens while supporting innovation.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "The Verge — AI · 01 Jan 2027",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[2. Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Hugging Face, a widely used platform for sharing AI tools and data, has introduced 'Agentic Resource Discovery 1.0' alongside a system called Banyan, designed to help AI 'agents' find and use the world's openly available data. AI agents are programs that can carry out multi-step tasks with limited human supervision, and to do useful work they need reliable ways to locate trustworthy information. This new standard acts like a directory, allowing agents to discover open datasets and connect to them in a consistent way. The goal is to make public and open data easier for AI systems to access responsibly, rather than relying on closed or proprietary sources. For institutions focused on education and human capital, this points to a future where well-organised, openly shared data becomes increasingly valuable, and where data quality and governance matter more than ever.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "Hugging Face Blog · 30 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[3. AI is coming up with math that even experts find strange](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Researchers report that advanced AI systems are beginning to generate genuinely novel mathematical ideas — some so unusual that even expert mathematicians find them difficult to interpret. Rather than simply solving problems humans already understand, these systems are proposing new approaches and patterns that do not resemble conventional human reasoning. This marks a notable shift, suggesting AI may contribute original insights in specialised fields rather than only automating existing knowledge. At the same time, it raises practical challenges: if humans cannot easily follow or verify what the AI produces, trusting and applying those results becomes harder. For a workforce-development context, this underscores why deep human expertise remains essential — to evaluate, question, and make sense of what AI generates, especially in technical and scientific domains.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 31 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[4. Nvidia’s biggest startup bets since 2023, from AI labs to robots](https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "Nvidia, the chipmaker whose hardware powers much of today's AI, has invested in more than 100 AI startups since 2023, and this report reviews its largest bets. Its investments span AI research labs, robotics companies, and firms building tools across the AI industry. Because Nvidia supplies the specialised chips most AI developers depend on, these investments deepen its influence over the direction of the entire field. The scale of this spending reflects both the enormous capital now flowing into AI and the concentration of power among a small number of dominant players. For public-sector observers, it is a reminder that much of the AI landscape is shaped by a few large commercial interests — a factor worth considering when planning national strategies around technology and skills.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 29 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Medium",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "[5. The AI graveyard: a running list of projects and startups that didn’t make it](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/)",
+            "weight": "Bolder",
+            "size": "Medium",
+            "color": "Accent",
+            "wrap": true
+          },
+          {
+            "type": "TextBlock",
+            "text": "This report compiles a running list of AI projects and startups that have shut down, stalled, or failed to meet expectations, offering a useful counterbalance to the field's frequent hype. Examples include Apple's repeatedly delayed AI upgrade to its Siri assistant and OpenAI's troubled launch of an ambitious 'super app.' The broader message is that not every AI initiative succeeds — many promising products underdeliver, run into technical limits, or simply fail to find a market. This matters because it encourages realistic expectations when organisations consider adopting AI tools or partnering with AI companies. For institutions investing in technology and training, the lesson is to evaluate AI projects carefully, plan for setbacks, and avoid assuming that every announced breakthrough will deliver on its promise.",
+            "wrap": true,
+            "spacing": "Small"
+          },
+          {
+            "type": "TextBlock",
+            "text": "TechCrunch — AI · 31 Dec 2026",
+            "isSubtle": true,
+            "size": "Small",
+            "spacing": "Small",
+            "wrap": true
+          }
+        ]
+      },
+      {
+        "type": "Container",
+        "separator": true,
+        "spacing": "Large",
+        "items": [
+          {
+            "type": "TextBlock",
+            "text": "Automated digest curated for Tamkeen by Policy & Strategy.",
+            "isSubtle": true,
+            "size": "Small",
+            "wrap": true,
+            "horizontalAlignment": "Center"
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "brand": {
+        "primary": "#006A4E",
+        "accent": "#C0921E"
+      }
+    },
+    "msteams": {
+      "width": "Full"
+    }
+  },
+  "broadcast_text": "AI Pulse — Weekly AI News Digest\nFriday, 1 January 2027\n============================================================\nWelcome to this edition of our AI digest. This round covers how governments are turning AI rules into law, new efforts to connect AI systems to open public data, and a candid look at where AI is succeeding and falling short — from surprising scientific discoveries to high-profile projects that did not pan out. Our aim, as always, is to keep you informed about developments that shape education, workforce, and public-service priorities.\n\n1. Meet the new tech laws of 2027\n   https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027\n   As of the start of 2027, a wave of new technology laws has taken effect across many U.S. states, aimed at reducing online harms linked to AI and social media. The measures include bans on algorithm-driven social media feeds for children, new transparency requirements for companies building the most advanced ('frontier') AI models, and rules requiring that AI-generated deepfakes be disclosed. Some laws also address concerns such as the rising energy costs associated with running large AI data centres. Because the United States lacks a single national framework, these rules vary from state to state, creating a patchwork that companies must navigate. For public-sector bodies like Tamkeen, this is a useful example of how governments are beginning to translate AI concerns into concrete, enforceable policy — and of the practical trade-offs involved in protecting citizens while supporting innovation.\n   (The Verge — AI · 01 Jan 2027)\n\n2. Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data\n   https://huggingface.co/blog/agentic-resource-discovery\n   Hugging Face, a widely used platform for sharing AI tools and data, has introduced 'Agentic Resource Discovery 1.0' alongside a system called Banyan, designed to help AI 'agents' find and use the world's openly available data. AI agents are programs that can carry out multi-step tasks with limited human supervision, and to do useful work they need reliable ways to locate trustworthy information. This new standard acts like a directory, allowing agents to discover open datasets and connect to them in a consistent way. The goal is to make public and open data easier for AI systems to access responsibly, rather than relying on closed or proprietary sources. For institutions focused on education and human capital, this points to a future where well-organised, openly shared data becomes increasingly valuable, and where data quality and governance matter more than ever.\n   (Hugging Face Blog · 30 Dec 2026)\n\n3. AI is coming up with math that even experts find strange\n   https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/\n   Researchers report that advanced AI systems are beginning to generate genuinely novel mathematical ideas — some so unusual that even expert mathematicians find them difficult to interpret. Rather than simply solving problems humans already understand, these systems are proposing new approaches and patterns that do not resemble conventional human reasoning. This marks a notable shift, suggesting AI may contribute original insights in specialised fields rather than only automating existing knowledge. At the same time, it raises practical challenges: if humans cannot easily follow or verify what the AI produces, trusting and applying those results becomes harder. For a workforce-development context, this underscores why deep human expertise remains essential — to evaluate, question, and make sense of what AI generates, especially in technical and scientific domains.\n   (TechCrunch — AI · 31 Dec 2026)\n\n4. Nvidia’s biggest startup bets since 2023, from AI labs to robots\n   https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/\n   Nvidia, the chipmaker whose hardware powers much of today's AI, has invested in more than 100 AI startups since 2023, and this report reviews its largest bets. Its investments span AI research labs, robotics companies, and firms building tools across the AI industry. Because Nvidia supplies the specialised chips most AI developers depend on, these investments deepen its influence over the direction of the entire field. The scale of this spending reflects both the enormous capital now flowing into AI and the concentration of power among a small number of dominant players. For public-sector observers, it is a reminder that much of the AI landscape is shaped by a few large commercial interests — a factor worth considering when planning national strategies around technology and skills.\n   (TechCrunch — AI · 29 Dec 2026)\n\n5. The AI graveyard: a running list of projects and startups that didn’t make it\n   https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\n   This report compiles a running list of AI projects and startups that have shut down, stalled, or failed to meet expectations, offering a useful counterbalance to the field's frequent hype. Examples include Apple's repeatedly delayed AI upgrade to its Siri assistant and OpenAI's troubled launch of an ambitious 'super app.' The broader message is that not every AI initiative succeeds — many promising products underdeliver, run into technical limits, or simply fail to find a market. This matters because it encourages realistic expectations when organisations consider adopting AI tools or partnering with AI companies. For institutions investing in technology and training, the lesson is to evaluate AI projects carefully, plan for setbacks, and avoid assuming that every announced breakthrough will deliver on its promise.\n   (TechCrunch — AI · 31 Dec 2026)\n\n------------------------------------------------------------\nAutomated digest curated for Tamkeen by Policy & Strategy."
+}
